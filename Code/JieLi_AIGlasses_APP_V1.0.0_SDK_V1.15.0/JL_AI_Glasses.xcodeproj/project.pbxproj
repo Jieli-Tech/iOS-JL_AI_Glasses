@@ -1,0 +1,1267 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06FAC6E2440312461874AB25 /* JL_AdvParse.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D436807420AF33A30BFE0C4F /* JL_AdvParse.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		14375A57E217CE780C317C7D /* JLLogHelper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EC4005AEBFC5BC3140DBD093 /* JLLogHelper.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		1C6507EC63A85EA0D86E21FA /* Pods_AITranslateDemoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4438426D15F76B60C333B0A6 /* Pods_AITranslateDemoTests.framework */; };
+		1D2A9F5F302ACB9100FC1D41 /* JLAudioUnitKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D2A9F4E302AB21400FC1D41 /* JLAudioUnitKit.xcframework */; };
+		1D2A9F60302ACB9100FC1D41 /* JLAudioUnitKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1D2A9F4E302AB21400FC1D41 /* JLAudioUnitKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1D982C7A2FC41ED70020E33F /* JLVideoTool.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D982C762FC41EB00020E33F /* JLVideoTool.xcframework */; };
+		1D982C7B2FC41ED70020E33F /* JLVideoTool.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1D982C762FC41EB00020E33F /* JLVideoTool.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		291F8C6112233EA445895DC2 /* Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C168361F6AB31B0D5D23D9A /* Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework */; };
+		3DD0F01E504CD0315772C04C /* JL_BLEKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53114CFA8FF219FCD717546C /* JL_BLEKit.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		45B7049824224AEAE5F7E070 /* JLBmpConvertKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3F1665D1EDD1D14B6EC072D7 /* JLBmpConvertKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		4C21E9DE2ED50A590554B7A6 /* JL_HashPair.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 6846CED254FC1806AB944F96 /* JL_HashPair.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		55932285B851F666E7937D23 /* JL_BLEKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 53114CFA8FF219FCD717546C /* JL_BLEKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		63313F2CCF699D282516FF8B /* JL_OTALib.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 766E837A51E652C15598EE14 /* JL_OTALib.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6F3AA80680A07C62E0050C98 /* Pods_JL_AI_GlassesTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 315508051ED895984EB4D525 /* Pods_JL_AI_GlassesTests.framework */; };
+		91DC6DC3FBDBE4FFC3C39915 /* JLDialUnit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4C8F60EE75E27D39E796EF29 /* JLDialUnit.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		9E73CD3942E9772E58BE0C2A /* JL_HashPair.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6846CED254FC1806AB944F96 /* JL_HashPair.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		AD52279A4F27E2F90E62CF28 /* JLBmpConvertKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F1665D1EDD1D14B6EC072D7 /* JLBmpConvertKit.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		C37A07EEB45FC0952DE952DD /* JLDialUnit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 4C8F60EE75E27D39E796EF29 /* JLDialUnit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		C3D66E146FB8AFD8BEFA6AA8 /* Pods_JL_AI_Glasses.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 605C3578B1E1BEBCE73D8334 /* Pods_JL_AI_Glasses.framework */; };
+		CB352658CB972749BDF7BEC0 /* Pods_JL_AI_Glasses_AITranslateDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 070F8C967081C4E43DB67D5A /* Pods_JL_AI_Glasses_AITranslateDemo.framework */; };
+		D29C61C23FD995EE7F7634EC /* JL_OTALib.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 766E837A51E652C15598EE14 /* JL_OTALib.xcframework */; settings = {ATTRIBUTES = (Required, ); }; };
+		E5F2066EC5033CD560E859BE /* JLLogHelper.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EC4005AEBFC5BC3140DBD093 /* JLLogHelper.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		EEEE8CEF0E41DE90D903BADF /* JL_AdvParse.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D436807420AF33A30BFE0C4F /* JL_AdvParse.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1D2A92823019EAA900FC1D41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1DEE31552FB2C8A200616774 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1DB81D91301318260065DF3B;
+			remoteInfo = AITranslateDemo;
+		};
+		1DEE31742FB2C8A400616774 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1DEE31552FB2C8A200616774 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1DEE315C2FB2C8A200616774;
+			remoteInfo = JL_AI_Glasses;
+		};
+		1DEE317E2FB2C8A400616774 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1DEE31552FB2C8A200616774 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1DEE315C2FB2C8A200616774;
+			remoteInfo = JL_AI_Glasses;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1D6402A12FB2F91600615C68 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				1D2A9F60302ACB9100FC1D41 /* JLAudioUnitKit.xcframework in Embed Frameworks */,
+				1D982C7B2FC41ED70020E33F /* JLVideoTool.xcframework in Embed Frameworks */,
+				55932285B851F666E7937D23 /* JL_BLEKit.xcframework in Embed Frameworks */,
+				EEEE8CEF0E41DE90D903BADF /* JL_AdvParse.xcframework in Embed Frameworks */,
+				4C21E9DE2ED50A590554B7A6 /* JL_HashPair.xcframework in Embed Frameworks */,
+				63313F2CCF699D282516FF8B /* JL_OTALib.xcframework in Embed Frameworks */,
+				E5F2066EC5033CD560E859BE /* JLLogHelper.xcframework in Embed Frameworks */,
+				C37A07EEB45FC0952DE952DD /* JLDialUnit.xcframework in Embed Frameworks */,
+				45B7049824224AEAE5F7E070 /* JLBmpConvertKit.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D6402A42FB2F91A00615C68 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D6402A72FB2F91E00615C68 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		070F8C967081C4E43DB67D5A /* Pods_JL_AI_Glasses_AITranslateDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JL_AI_Glasses_AITranslateDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C38F0D064D3115C8331C425 /* Pods-JL_AI_Glasses-AITranslateDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses-AITranslateDemo.debug.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses-AITranslateDemo/Pods-JL_AI_Glasses-AITranslateDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		1D2A927E3019EAA900FC1D41 /* AITranslateDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AITranslateDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D2A9F4E302AB21400FC1D41 /* JLAudioUnitKit.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = JLAudioUnitKit.xcframework; path = Frameworks/JLAudioUnitKit.xcframework; sourceTree = "<group>"; };
+		1D982C762FC41EB00020E33F /* JLVideoTool.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = JLVideoTool.xcframework; path = Frameworks/JLVideoTool.xcframework; sourceTree = "<group>"; };
+		1DB81D92301318260065DF3B /* AITranslateDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AITranslateDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DEE315D2FB2C8A200616774 /* JL_AI_Glasses.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JL_AI_Glasses.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DEE31732FB2C8A400616774 /* JL_AI_GlassesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JL_AI_GlassesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DEE317D2FB2C8A400616774 /* JL_AI_GlassesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JL_AI_GlassesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		315508051ED895984EB4D525 /* Pods_JL_AI_GlassesTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JL_AI_GlassesTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		35F9629CCAA3C8A1F322B88B /* Pods-JL_AI_GlassesTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_GlassesTests.debug.xcconfig"; path = "Target Support Files/Pods-JL_AI_GlassesTests/Pods-JL_AI_GlassesTests.debug.xcconfig"; sourceTree = "<group>"; };
+		3D9D37521795851BE904F236 /* Pods-AITranslateDemoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AITranslateDemoTests.release.xcconfig"; path = "Target Support Files/Pods-AITranslateDemoTests/Pods-AITranslateDemoTests.release.xcconfig"; sourceTree = "<group>"; };
+		3F1665D1EDD1D14B6EC072D7 /* JLBmpConvertKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JLBmpConvertKit.xcframework; path = Frameworks/JLBmpConvertKit.xcframework; sourceTree = "<group>"; };
+		3F52832D1D3C4D3E6372304F /* Pods-JL_AI_GlassesTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_GlassesTests.release.xcconfig"; path = "Target Support Files/Pods-JL_AI_GlassesTests/Pods-JL_AI_GlassesTests.release.xcconfig"; sourceTree = "<group>"; };
+		4438426D15F76B60C333B0A6 /* Pods_AITranslateDemoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AITranslateDemoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		476AE3B20B28D4465ACF7CCB /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses-JL_AI_GlassesUITests.release.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses-JL_AI_GlassesUITests/Pods-JL_AI_Glasses-JL_AI_GlassesUITests.release.xcconfig"; sourceTree = "<group>"; };
+		4C8F60EE75E27D39E796EF29 /* JLDialUnit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JLDialUnit.xcframework; path = Frameworks/JLDialUnit.xcframework; sourceTree = "<group>"; };
+		53114CFA8FF219FCD717546C /* JL_BLEKit.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JL_BLEKit.xcframework; path = Frameworks/JL_BLEKit.xcframework; sourceTree = "<group>"; };
+		5D649911F33E2828C7164169 /* Pods-AITranslateDemoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AITranslateDemoTests.debug.xcconfig"; path = "Target Support Files/Pods-AITranslateDemoTests/Pods-AITranslateDemoTests.debug.xcconfig"; sourceTree = "<group>"; };
+		605C3578B1E1BEBCE73D8334 /* Pods_JL_AI_Glasses.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JL_AI_Glasses.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6846CED254FC1806AB944F96 /* JL_HashPair.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JL_HashPair.xcframework; path = Frameworks/JL_HashPair.xcframework; sourceTree = "<group>"; };
+		766E837A51E652C15598EE14 /* JL_OTALib.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JL_OTALib.xcframework; path = Frameworks/JL_OTALib.xcframework; sourceTree = "<group>"; };
+		7F8B830CC96F974F4BCC35B9 /* Pods-AITranslateDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AITranslateDemo.release.xcconfig"; path = "Target Support Files/Pods-AITranslateDemo/Pods-AITranslateDemo.release.xcconfig"; sourceTree = "<group>"; };
+		8C168361F6AB31B0D5D23D9A /* Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9EF7A233F21B9FEAC6F294D6 /* Pods-JL_AI_Glasses-AITranslateDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses-AITranslateDemo.release.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses-AITranslateDemo/Pods-JL_AI_Glasses-AITranslateDemo.release.xcconfig"; sourceTree = "<group>"; };
+		A379B71D654786DC88A6EC23 /* JLDialUnit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = JLDialUnit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C2221C6F7DBE8F7EA97E8161 /* Pods-JL_AI_Glasses.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses.debug.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses/Pods-JL_AI_Glasses.debug.xcconfig"; sourceTree = "<group>"; };
+		C324B73604F80839806E09F4 /* Pods-JL_AI_Glasses.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses.release.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses/Pods-JL_AI_Glasses.release.xcconfig"; sourceTree = "<group>"; };
+		C7D075D60945D3A45EA85B1B /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JL_AI_Glasses-JL_AI_GlassesUITests.debug.xcconfig"; path = "Target Support Files/Pods-JL_AI_Glasses-JL_AI_GlassesUITests/Pods-JL_AI_Glasses-JL_AI_GlassesUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		D436807420AF33A30BFE0C4F /* JL_AdvParse.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JL_AdvParse.xcframework; path = Frameworks/JL_AdvParse.xcframework; sourceTree = "<group>"; };
+		E742A08ABD44E890D9A5D3C6 /* Pods-AITranslateDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AITranslateDemo.debug.xcconfig"; path = "Target Support Files/Pods-AITranslateDemo/Pods-AITranslateDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		EC4005AEBFC5BC3140DBD093 /* JLLogHelper.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = JLLogHelper.xcframework; path = Frameworks/JLLogHelper.xcframework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1DEE31852FB2C8A400616774 /* Exceptions for "JL_AI_Glasses" folder in "JL_AI_Glasses" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1DEE315C2FB2C8A200616774 /* JL_AI_Glasses */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1D2A927F3019EAA900FC1D41 /* AITranslateDemoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = AITranslateDemoTests;
+			sourceTree = "<group>";
+		};
+		1DB81D93301318260065DF3B /* AITranslateDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = AITranslateDemo;
+			sourceTree = "<group>";
+		};
+		1DEE315F2FB2C8A200616774 /* JL_AI_Glasses */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1DEE31852FB2C8A400616774 /* Exceptions for "JL_AI_Glasses" folder in "JL_AI_Glasses" target */,
+			);
+			path = JL_AI_Glasses;
+			sourceTree = "<group>";
+		};
+		1DEE31762FB2C8A400616774 /* JL_AI_GlassesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = JL_AI_GlassesTests;
+			sourceTree = "<group>";
+		};
+		1DEE31802FB2C8A400616774 /* JL_AI_GlassesUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = JL_AI_GlassesUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D2A927B3019EAA900FC1D41 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C6507EC63A85EA0D86E21FA /* Pods_AITranslateDemoTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DB81D8F301318260065DF3B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB352658CB972749BDF7BEC0 /* Pods_JL_AI_Glasses_AITranslateDemo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE315A2FB2C8A200616774 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D2A9F5F302ACB9100FC1D41 /* JLAudioUnitKit.xcframework in Frameworks */,
+				C3D66E146FB8AFD8BEFA6AA8 /* Pods_JL_AI_Glasses.framework in Frameworks */,
+				1D982C7A2FC41ED70020E33F /* JLVideoTool.xcframework in Frameworks */,
+				3DD0F01E504CD0315772C04C /* JL_BLEKit.xcframework in Frameworks */,
+				06FAC6E2440312461874AB25 /* JL_AdvParse.xcframework in Frameworks */,
+				9E73CD3942E9772E58BE0C2A /* JL_HashPair.xcframework in Frameworks */,
+				D29C61C23FD995EE7F7634EC /* JL_OTALib.xcframework in Frameworks */,
+				14375A57E217CE780C317C7D /* JLLogHelper.xcframework in Frameworks */,
+				91DC6DC3FBDBE4FFC3C39915 /* JLDialUnit.xcframework in Frameworks */,
+				AD52279A4F27E2F90E62CF28 /* JLBmpConvertKit.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE31702FB2C8A400616774 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F3AA80680A07C62E0050C98 /* Pods_JL_AI_GlassesTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE317A2FB2C8A400616774 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				291F8C6112233EA445895DC2 /* Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D2A8BAA3018D1AB00FC1D41 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				A379B71D654786DC88A6EC23 /* JLDialUnit.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		1DEE31542FB2C8A200616774 = {
+			isa = PBXGroup;
+			children = (
+				1DEE315F2FB2C8A200616774 /* JL_AI_Glasses */,
+				1DEE31762FB2C8A400616774 /* JL_AI_GlassesTests */,
+				1DEE31802FB2C8A400616774 /* JL_AI_GlassesUITests */,
+				1DB81D93301318260065DF3B /* AITranslateDemo */,
+				1D2A927F3019EAA900FC1D41 /* AITranslateDemoTests */,
+				1DEE315E2FB2C8A200616774 /* Products */,
+				FD9C5BCA7382FAE94A6AA4CE /* Pods */,
+				FFAC4C38045565263415D671 /* Frameworks */,
+				1D2A8BAA3018D1AB00FC1D41 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		1DEE315E2FB2C8A200616774 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DEE315D2FB2C8A200616774 /* JL_AI_Glasses.app */,
+				1DEE31732FB2C8A400616774 /* JL_AI_GlassesTests.xctest */,
+				1DEE317D2FB2C8A400616774 /* JL_AI_GlassesUITests.xctest */,
+				1DB81D92301318260065DF3B /* AITranslateDemo.app */,
+				1D2A927E3019EAA900FC1D41 /* AITranslateDemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FD9C5BCA7382FAE94A6AA4CE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C2221C6F7DBE8F7EA97E8161 /* Pods-JL_AI_Glasses.debug.xcconfig */,
+				C324B73604F80839806E09F4 /* Pods-JL_AI_Glasses.release.xcconfig */,
+				C7D075D60945D3A45EA85B1B /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.debug.xcconfig */,
+				476AE3B20B28D4465ACF7CCB /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.release.xcconfig */,
+				35F9629CCAA3C8A1F322B88B /* Pods-JL_AI_GlassesTests.debug.xcconfig */,
+				3F52832D1D3C4D3E6372304F /* Pods-JL_AI_GlassesTests.release.xcconfig */,
+				E742A08ABD44E890D9A5D3C6 /* Pods-AITranslateDemo.debug.xcconfig */,
+				7F8B830CC96F974F4BCC35B9 /* Pods-AITranslateDemo.release.xcconfig */,
+				1C38F0D064D3115C8331C425 /* Pods-JL_AI_Glasses-AITranslateDemo.debug.xcconfig */,
+				9EF7A233F21B9FEAC6F294D6 /* Pods-JL_AI_Glasses-AITranslateDemo.release.xcconfig */,
+				5D649911F33E2828C7164169 /* Pods-AITranslateDemoTests.debug.xcconfig */,
+				3D9D37521795851BE904F236 /* Pods-AITranslateDemoTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FFAC4C38045565263415D671 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1D2A9F4E302AB21400FC1D41 /* JLAudioUnitKit.xcframework */,
+				1D982C762FC41EB00020E33F /* JLVideoTool.xcframework */,
+				605C3578B1E1BEBCE73D8334 /* Pods_JL_AI_Glasses.framework */,
+				8C168361F6AB31B0D5D23D9A /* Pods_JL_AI_Glasses_JL_AI_GlassesUITests.framework */,
+				315508051ED895984EB4D525 /* Pods_JL_AI_GlassesTests.framework */,
+				070F8C967081C4E43DB67D5A /* Pods_JL_AI_Glasses_AITranslateDemo.framework */,
+				4438426D15F76B60C333B0A6 /* Pods_AITranslateDemoTests.framework */,
+				53114CFA8FF219FCD717546C /* JL_BLEKit.xcframework */,
+				D436807420AF33A30BFE0C4F /* JL_AdvParse.xcframework */,
+				6846CED254FC1806AB944F96 /* JL_HashPair.xcframework */,
+				766E837A51E652C15598EE14 /* JL_OTALib.xcframework */,
+				EC4005AEBFC5BC3140DBD093 /* JLLogHelper.xcframework */,
+				4C8F60EE75E27D39E796EF29 /* JLDialUnit.xcframework */,
+				3F1665D1EDD1D14B6EC072D7 /* JLBmpConvertKit.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D2A927D3019EAA900FC1D41 /* AITranslateDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D2A92843019EAA900FC1D41 /* Build configuration list for PBXNativeTarget "AITranslateDemoTests" */;
+			buildPhases = (
+				60B681DD66048D2C0012F861 /* [CP] Check Pods Manifest.lock */,
+				1D2A927A3019EAA900FC1D41 /* Sources */,
+				1D2A927B3019EAA900FC1D41 /* Frameworks */,
+				1D2A927C3019EAA900FC1D41 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1D2A92833019EAA900FC1D41 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1D2A927F3019EAA900FC1D41 /* AITranslateDemoTests */,
+			);
+			name = AITranslateDemoTests;
+			productName = AITranslateDemoTests;
+			productReference = 1D2A927E3019EAA900FC1D41 /* AITranslateDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1DB81D91301318260065DF3B /* AITranslateDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DB81D9A301318270065DF3B /* Build configuration list for PBXNativeTarget "AITranslateDemo" */;
+			buildPhases = (
+				7323D518C0CFBF72A53083C2 /* [CP] Check Pods Manifest.lock */,
+				1DB81D8E301318260065DF3B /* Sources */,
+				1DB81D8F301318260065DF3B /* Frameworks */,
+				1DB81D90301318260065DF3B /* Resources */,
+				BFE949230D13202DCE8691B5 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1DB81D93301318260065DF3B /* AITranslateDemo */,
+			);
+			name = AITranslateDemo;
+			productName = AITranslateDemo;
+			productReference = 1DB81D92301318260065DF3B /* AITranslateDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1DEE315C2FB2C8A200616774 /* JL_AI_Glasses */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEE31862FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_Glasses" */;
+			buildPhases = (
+				CBF8C75C169DD2776067FF2C /* [CP] Check Pods Manifest.lock */,
+				1D64025F2FB2D1B100615C68 /* ShellScript */,
+				1DEE31592FB2C8A200616774 /* Sources */,
+				1DEE315A2FB2C8A200616774 /* Frameworks */,
+				1DEE315B2FB2C8A200616774 /* Resources */,
+				524557DF915BADCAB39695A4 /* [CP] Embed Pods Frameworks */,
+				1D6402A12FB2F91600615C68 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1DEE315F2FB2C8A200616774 /* JL_AI_Glasses */,
+			);
+			name = JL_AI_Glasses;
+			productName = JL_AI_Glasses;
+			productReference = 1DEE315D2FB2C8A200616774 /* JL_AI_Glasses.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1DEE31722FB2C8A400616774 /* JL_AI_GlassesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEE318B2FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_GlassesTests" */;
+			buildPhases = (
+				8E24638080B34E1E42EB2204 /* [CP] Check Pods Manifest.lock */,
+				1DEE316F2FB2C8A400616774 /* Sources */,
+				1DEE31702FB2C8A400616774 /* Frameworks */,
+				1DEE31712FB2C8A400616774 /* Resources */,
+				1D6402A42FB2F91A00615C68 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1DEE31752FB2C8A400616774 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1DEE31762FB2C8A400616774 /* JL_AI_GlassesTests */,
+			);
+			name = JL_AI_GlassesTests;
+			productName = JL_AI_GlassesTests;
+			productReference = 1DEE31732FB2C8A400616774 /* JL_AI_GlassesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1DEE317C2FB2C8A400616774 /* JL_AI_GlassesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEE318E2FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_GlassesUITests" */;
+			buildPhases = (
+				66F08EF62A401124F3BC6B15 /* [CP] Check Pods Manifest.lock */,
+				1DEE31792FB2C8A400616774 /* Sources */,
+				1DEE317A2FB2C8A400616774 /* Frameworks */,
+				1DEE317B2FB2C8A400616774 /* Resources */,
+				49419016AFE657DDE15C09BD /* [CP] Embed Pods Frameworks */,
+				1D6402A72FB2F91E00615C68 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1DEE317F2FB2C8A400616774 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1DEE31802FB2C8A400616774 /* JL_AI_GlassesUITests */,
+			);
+			name = JL_AI_GlassesUITests;
+			productName = JL_AI_GlassesUITests;
+			productReference = 1DEE317D2FB2C8A400616774 /* JL_AI_GlassesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1DEE31552FB2C8A200616774 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2630;
+				ORGANIZATIONNAME = "www.zh-jieli.com";
+				TargetAttributes = {
+					1D2A927D3019EAA900FC1D41 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 1DB81D91301318260065DF3B;
+					};
+					1DB81D91301318260065DF3B = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					1DEE315C2FB2C8A200616774 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					1DEE31722FB2C8A400616774 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 1DEE315C2FB2C8A200616774;
+					};
+					1DEE317C2FB2C8A400616774 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 1DEE315C2FB2C8A200616774;
+					};
+				};
+			};
+			buildConfigurationList = 1DEE31582FB2C8A200616774 /* Build configuration list for PBXProject "JL_AI_Glasses" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+				en,
+			);
+			mainGroup = 1DEE31542FB2C8A200616774;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1DEE315E2FB2C8A200616774 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1DEE315C2FB2C8A200616774 /* JL_AI_Glasses */,
+				1DEE31722FB2C8A400616774 /* JL_AI_GlassesTests */,
+				1DEE317C2FB2C8A400616774 /* JL_AI_GlassesUITests */,
+				1DB81D91301318260065DF3B /* AITranslateDemo */,
+				1D2A927D3019EAA900FC1D41 /* AITranslateDemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D2A927C3019EAA900FC1D41 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DB81D90301318260065DF3B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE315B2FB2C8A200616774 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE31712FB2C8A400616774 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE317B2FB2C8A400616774 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1D64025F2FB2D1B100615C68 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				$SRCROOT/JL_AI_Glasses/Sources/R.generated.swift,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/R.swift/rswift\" generate \"$SRCROOT/JL_AI_Glasses/Sources/R.generated.swift\"\n";
+		};
+		49419016AFE657DDE15C09BD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-JL_AI_GlassesUITests/Pods-JL_AI_Glasses-JL_AI_GlassesUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-JL_AI_GlassesUITests/Pods-JL_AI_Glasses-JL_AI_GlassesUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-JL_AI_GlassesUITests/Pods-JL_AI_Glasses-JL_AI_GlassesUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		524557DF915BADCAB39695A4 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses/Pods-JL_AI_Glasses-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses/Pods-JL_AI_Glasses-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses/Pods-JL_AI_Glasses-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		60B681DD66048D2C0012F861 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AITranslateDemoTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		66F08EF62A401124F3BC6B15 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JL_AI_Glasses-JL_AI_GlassesUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7323D518C0CFBF72A53083C2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JL_AI_Glasses-AITranslateDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8E24638080B34E1E42EB2204 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JL_AI_GlassesTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BFE949230D13202DCE8691B5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-AITranslateDemo/Pods-JL_AI_Glasses-AITranslateDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-AITranslateDemo/Pods-JL_AI_Glasses-AITranslateDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JL_AI_Glasses-AITranslateDemo/Pods-JL_AI_Glasses-AITranslateDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CBF8C75C169DD2776067FF2C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JL_AI_Glasses-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D2A927A3019EAA900FC1D41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DB81D8E301318260065DF3B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE31592FB2C8A200616774 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE316F2FB2C8A400616774 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEE31792FB2C8A400616774 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1D2A92833019EAA900FC1D41 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1DB81D91301318260065DF3B /* AITranslateDemo */;
+			targetProxy = 1D2A92823019EAA900FC1D41 /* PBXContainerItemProxy */;
+		};
+		1DEE31752FB2C8A400616774 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1DEE315C2FB2C8A200616774 /* JL_AI_Glasses */;
+			targetProxy = 1DEE31742FB2C8A400616774 /* PBXContainerItemProxy */;
+		};
+		1DEE317F2FB2C8A400616774 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1DEE315C2FB2C8A200616774 /* JL_AI_Glasses */;
+			targetProxy = 1DEE317E2FB2C8A400616774 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D2A92853019EAA900FC1D41 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5D649911F33E2828C7164169 /* Pods-AITranslateDemoTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jieli..AITranslateDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AITranslateDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AITranslateDemo";
+			};
+			name = Debug;
+		};
+		1D2A92863019EAA900FC1D41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3D9D37521795851BE904F236 /* Pods-AITranslateDemoTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jieli..AITranslateDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AITranslateDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AITranslateDemo";
+			};
+			name = Release;
+		};
+		1DB81D9B301318270065DF3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1C38F0D064D3115C8331C425 /* Pods-JL_AI_Glasses-AITranslateDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于录音";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jieli..AITranslateDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1DB81D9C301318270065DF3B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9EF7A233F21B9FEAC6F294D6 /* Pods-JL_AI_Glasses-AITranslateDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于录音";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jieli..AITranslateDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1DEE31872FB2C8A400616774 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C2221C6F7DBE8F7EA97E8161 /* Pods-JL_AI_Glasses.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 21;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JL_AI_Glasses/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "杰理 AI 眼镜";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "用于配对连接眼镜";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "用于配对连接眼镜";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄头像、意见反馈图片/视频及扫描 AI 认证二维码";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于录制意见反馈视频、语音翻译及 AI 语音对话";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将图片和视频保存到系统相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于选择头像和意见反馈的图片/视频";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "需要访问您的提醒事项以同步 AI 生成的日程";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "需要访问您的提醒事项以同步 AI 生成的日程";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-Glasses";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1DEE31882FB2C8A400616774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C324B73604F80839806E09F4 /* Pods-JL_AI_Glasses.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 21;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JL_AI_Glasses/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "杰理 AI 眼镜";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "用于配对连接眼镜";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "用于配对连接眼镜";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄头像、意见反馈图片/视频及扫描 AI 认证二维码";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于录制意见反馈视频、语音翻译及 AI 语音对话";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将图片和视频保存到系统相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于选择头像和意见反馈的图片/视频";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "需要访问您的提醒事项以同步 AI 生成的日程";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "需要访问您的提醒事项以同步 AI 生成的日程";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-Glasses";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1DEE31892FB2C8A400616774 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1DEE318A2FB2C8A400616774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1DEE318C2FB2C8A400616774 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 35F9629CCAA3C8A1F322B88B /* Pods-JL_AI_GlassesTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-GlassesTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JL_AI_Glasses.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JL_AI_Glasses";
+			};
+			name = Debug;
+		};
+		1DEE318D2FB2C8A400616774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F52832D1D3C4D3E6372304F /* Pods-JL_AI_GlassesTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-GlassesTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JL_AI_Glasses.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JL_AI_Glasses";
+			};
+			name = Release;
+		};
+		1DEE318F2FB2C8A400616774 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C7D075D60945D3A45EA85B1B /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-GlassesUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JL_AI_Glasses;
+			};
+			name = Debug;
+		};
+		1DEE31902FB2C8A400616774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 476AE3B20B28D4465ACF7CCB /* Pods-JL_AI_Glasses-JL_AI_GlassesUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J8GU9SL7NG;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jieli.ai.glasses.JL-AI-GlassesUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JL_AI_Glasses;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D2A92843019EAA900FC1D41 /* Build configuration list for PBXNativeTarget "AITranslateDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D2A92853019EAA900FC1D41 /* Debug */,
+				1D2A92863019EAA900FC1D41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DB81D9A301318270065DF3B /* Build configuration list for PBXNativeTarget "AITranslateDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DB81D9B301318270065DF3B /* Debug */,
+				1DB81D9C301318270065DF3B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEE31582FB2C8A200616774 /* Build configuration list for PBXProject "JL_AI_Glasses" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEE31892FB2C8A400616774 /* Debug */,
+				1DEE318A2FB2C8A400616774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEE31862FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_Glasses" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEE31872FB2C8A400616774 /* Debug */,
+				1DEE31882FB2C8A400616774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEE318B2FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_GlassesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEE318C2FB2C8A400616774 /* Debug */,
+				1DEE318D2FB2C8A400616774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEE318E2FB2C8A400616774 /* Build configuration list for PBXNativeTarget "JL_AI_GlassesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEE318F2FB2C8A400616774 /* Debug */,
+				1DEE31902FB2C8A400616774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1DEE31552FB2C8A200616774 /* Project object */;
+}

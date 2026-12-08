@@ -1,0 +1,321 @@
+# 2.25 AI 对话（JLAIChatManager）
+
+## 2.25.1 功能描述
+
+`JLAIChatManager` 负责 AI 对话模式的进入/退出协商、状态通报与传输操作通知，是 App 编排 AI 对话会话的命令通道。
+
+完整业务链路：
+
+```mermaid
+flowchart LR
+    Dev[眼镜设备] -->|Opus 音频| Dec[JLOpusDecoder]
+    Dec --> ASR[云端 ASR]
+    ASR --> LLM[LLM]
+    LLM -->|文本| BigData[BigData 文本]
+    LLM -->|工具调用| Photo[拍照/录像/录音]
+    LLM --> TTS[TTS]
+    TTS -->|PCM| Enc[JLOpusEncoder]
+    Enc -->|Opus| BigDataTTS[BigData TTS]
+    BigData --> Dev
+    BigDataTTS --> Dev
+```
+
+> 所属层：业务流程层 ｜ 前置阅读：[2.24 设备能力配置](cmd_device_config.md)
+
+---
+
+## 2.25.2 核心类型
+
+| 类型 | 说明 |
+|------|------|
+| `JLAIChatManager` | 对话管理器 |
+| `JLAIChatManagerDelegate` | 进入/退出请求、状态变化 |
+| `JLAIChatConfig` | 对话配置 |
+| `JLAIChatStatus` | 会话状态 |
+| `JLAIChatState` | 状态枚举 |
+| `JLAIChatExitReason` | 退出原因 |
+| `JLAIChatAction` | 传输操作类型 |
+
+---
+
+## 2.25.3 状态
+
+```objc
+typedef NS_ENUM(UInt8, JLAIChatState) {
+    JLAIChatStateIdle       = 0,
+    JLAIChatStateWaiting    = 1,
+    JLAIChatStateRecording  = 2,
+    JLAIChatStateProcessing = 3,
+    JLAIChatStateUploading  = 4,
+    JLAIChatStatePlaying    = 5,
+    JLAIChatStateCapturing  = 6,
+};
+```
+
+| 状态 | 说明 | App 动作 |
+|------|------|----------|
+| `Idle` | 空闲/已退出 | 清理会话 |
+| `Waiting` | 等待说话 | 准备开麦 |
+| `Recording` | 拾音中 | 暂停本地播报，接收音频 |
+| `Processing` | 处理中 | 展示处理中 |
+| `Uploading` | 上传大文件 | 展示进度 |
+| `Playing` | 播报中 | 设备/本地播放控制 |
+| `Capturing` | 拍照中 | 等待资源信息 |
+
+---
+
+## 2.25.4 进入/退出
+
+```objc
+/// App 主动进入
+- (void)chatEnter:(JL_ManagerM *)manager
+        sessionId:(uint8_t)sessionId
+          timeout:(uint16_t)timeout
+           config:(nullable JLAIChatConfig *)config
+           result:(nullable JL_CMD_RESPOND)result;
+
+/// 查询状态
+- (void)chatGetState:(JL_ManagerM *)manager
+              result:(void(^)(JL_CMDStatus status,
+                              JLAIChatStatus *_Nullable chatStatus))result;
+
+/// App 主动退出
+- (void)chatExit:(JL_ManagerM *)manager result:(nullable JL_CMD_RESPOND)result;
+
+/// 回复设备进入请求
+- (void)replyEnterMode:(JL_ManagerM *)manager
+                accept:(BOOL)accept
+                config:(nullable JLAIChatConfig *)cfg
+                result:(nullable JL_CMD_RESPOND)result;
+
+/// 回复设备退出请求
+- (void)replyExitMode:(JL_ManagerM *)manager result:(nullable JL_CMD_RESPOND)result;
+
+/// 传输操作通知（START/END 必须成对）
+- (void)notifyTransferAction:(JLAIChatAction)action
+                       start:(BOOL)start
+                     manager:(JL_ManagerM *)manager
+                      result:(nullable JL_CMD_RESPOND)result;
+```
+
+---
+
+## 2.25.5 代理
+
+```objc
+@protocol JLAIChatManagerDelegate <NSObject>
+- (void)aiChatManager:(JLAIChatManager *)mgr
+ didRequestEnterWithSessionId:(uint8_t)sessionId
+               config:(JLAIChatConfig *)config;
+
+- (void)aiChatManager:(JLAIChatManager *)mgr
+ didRequestExitWithReason:(JLAIChatExitReason)reason;
+
+- (void)aiChatManager:(JLAIChatManager *)mgr
+       didChangeState:(JLAIChatStatus *)status;
+@end
+```
+
+---
+
+## 2.25.6 对话配置
+
+```objc
+@interface JLAIChatConfig : NSObject
+@property (assign) BOOL needAsrText;    // 下发识别文本
+@property (assign) BOOL needAnswerText; // 下发应答文本
+@property (assign) BOOL needTTS;        // 需要 TTS
+@property (assign) BOOL ttsToDevice;    // YES 设备播放 / NO App 播放
+@property (readonly) uint8_t rawValue;
+@end
+```
+
+创建：
+
+```objc
+JLAIChatConfig *cfg = [JLAIChatConfig configWithAsrText:YES
+                                             answerText:YES
+                                                needTTS:YES
+                                            ttsToDevice:YES];
+```
+
+Swift：
+
+```swift
+let cfg = JLAIChatConfig(asrText: true,
+                         answerText: true,
+                         needTTS: true,
+                         ttsToDevice: true)
+```
+
+---
+
+## 2.25.7 退出原因
+
+| 原因 | 说明 |
+|------|------|
+| `Manual` | 主动退出 |
+| `Timeout` | 超时 |
+| `RecordFail` | 录音失败 |
+| `NoResource` | 资源缺失 |
+| `Network` | 网络异常 |
+| `Auth` | 鉴权失败 |
+| `Cloud` | 云服务错误 |
+| `SessionMismatch` | 会话不匹配 |
+
+---
+
+## 2.25.8 设备音频
+
+对话拾音使用 `JLDevAudioManager`：
+
+```objc
+JLDevAudioManager *audio = [[JLDevAudioManager alloc] initWithManager:manager];
+audio.delegate = self;
+[audio cmdStartRecord:manager Params:params Result:nil];
+```
+
+录音参数：
+
+```objc
+JLRecordParams *params = [[JLRecordParams alloc] init];
+params.mDataType = JL_SpeakDataTypeOPUS;
+params.mSampleRate = JLRecordSampleRate16K;
+params.mVadWay = JLSpeakDownNormal;
+
+JLSpeechRecognition *speech = [[JLSpeechRecognition alloc] init];
+speech.sendText = config.needAsrText;
+speech.sendAIText = config.needAnswerText;
+speech.needPlayTTS = config.needTTS;
+params.speechRecognit = speech;
+```
+
+音频回调：
+
+```objc
+- (void)devAudioManager:(JLDevAudioManager *)manager Audio:(NSData *)data {
+    // Opus 数据，交给 JLOpusDecoder
+}
+```
+
+详见 [2.26 设备实时录音](cmd_device_dev_audio.md)。
+
+---
+
+## 2.25.9 文本与 TTS 下发
+
+### 文本
+
+```objc
+NSData *payload = [JLBDTAIPayload packAITextType:JLBDTTextTypeAnswer
+                                         supplier:JLBDTSupplierJieli
+                                             text:answer];
+
+JL_BigData *bigData = [[JL_BigData alloc] init];
+bigData.mType = 3; // AI 云数据
+bigData.mData = payload;
+[manager.mBigDataManager cmdInputBigData:bigData];
+```
+
+### TTS
+
+```objc
+NSData *payload = [JLBDTAIPayload packTTSAudio:opusData];
+JL_BigData *bigData = [[JL_BigData alloc] init];
+bigData.mType = 4; // TTS
+bigData.mData = payload;
+bigData.sendCompletion = ^(JL_BigDataStatus status) {
+    // 发送完成
+};
+[manager.mBigDataManager cmdInputBigData:bigData];
+```
+
+TTS 音频使用 `JLOpusEncoder` 的无头配置：
+
+```objc
+JLOpusEncoder *encoder = [[JLOpusEncoder alloc] initFormat:[JLOpusEncodeConfig defaultJL]
+                                                   delegate:self];
+[encoder opusEncodeData:pcm];
+```
+
+### action 包裹
+
+| action | 用途 |
+|--------|------|
+| `JLAIChatActionTransferData` | 文本/TTS |
+| `JLAIChatActionTransferFile` | 图片等大文件 |
+| `JLAIChatActionCloudProcessing` | 云端耗时处理 |
+
+---
+
+## 2.25.10 拍照理解
+
+```objc
+[av capturePhotoWithSessionId:sessionId
+                 deviceNumber:nil
+                     callBack:^(JL_CMDStatus s, uint8_t sn, NSData *d) {
+    // 命令送达结果
+}];
+```
+
+流程：
+
+1. 先结束 `CloudProcessing` 的 START；
+2. 等待设备回到 `Waiting`；
+3. 下发拍照命令；
+4. 收到资源信息（按 `operation` 过滤）；
+5. `readFileWithResourceInfo:` 回读；
+6. 上传图片并理解；
+7. 结果通过文本/TTS 下发。
+
+详见 [8. 音视频控制](../av_control_desc.md)。
+
+---
+
+## 2.25.11 完整流程
+
+```mermaid
+sequenceDiagram
+    participant Dev as 设备
+    participant SDK as JLAIChatManager
+    participant App
+    participant Cloud
+
+    Dev->>SDK: 请求进入（sessionId + config）
+    SDK->>App: didRequestEnter
+    App->>SDK: replyEnter(accept, config)
+    Dev->>SDK: Waiting
+    SDK->>App: didChangeState(.waiting)
+    App->>SDK: startRecord(OPUS)
+    Dev->>SDK: Opus 音频
+    SDK->>App: audioData
+    App->>Cloud: ASR/LLM
+    Cloud-->>App: 应答
+    App->>SDK: notifyAction(.transferData, START)
+    App->>SDK: sendAIText / sendTTSAudio
+    App->>SDK: notifyAction(.transferData, END)
+    SDK->>Dev: 播报
+    Dev->>SDK: Waiting
+```
+
+---
+
+## 2.25.12 注意事项
+
+1. 进入前必须判断 `JLGlassesAIFunc.supported && supportChat`。
+2. 必须等设备推送 `Waiting` 再开麦。
+3. `Recording` 时暂停本地播报，避免回声。
+4. 所有 `notifyTransferAction` 必须成对；漏 END 会导致设备超时。
+5. 拍照前必须先结束云端处理段。
+6. 资源信息必须按 `operation` 区分拍照/录像/录音。
+7. 多设备必须为每台设备创建独立 `JLDevAudioManager`。
+8. 断开时必须 `resetState` 并清理播放器/编码器。
+
+---
+
+## 2.25.13 相关文档
+
+- [2.24 设备能力配置](cmd_device_config.md)
+- [2.26 设备实时录音](cmd_device_dev_audio.md)
+- [2.19 设备录音传输](cmd_device_record.md)
+- [8. 音视频控制](../av_control_desc.md)

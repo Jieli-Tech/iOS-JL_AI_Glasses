@@ -1,0 +1,2142 @@
+[
+  {
+    "zh": "眼镜",
+    "en": "Glasses"
+  },
+  {
+    "zh": "AI",
+    "en": "AI"
+  },
+  {
+    "zh": "相册",
+    "en": "Album"
+  },
+  {
+    "zh": "我的",
+    "en": "My"
+  },
+  {
+    "zh": "未知错误",
+    "en": "Unknown error"
+  },
+  {
+    "zh": "网络错误: %@",
+    "en": "Network error: %@"
+  },
+  {
+    "zh": "数据解析错误: %@",
+    "en": "Data parsing error: %@"
+  },
+  {
+    "zh": "参数错误: %@",
+    "en": "Parameter error: %@"
+  },
+  {
+    "zh": "手机号不能为空",
+    "en": "Mobile number is required"
+  },
+  {
+    "zh": "短信验证码错误",
+    "en": "SMS verification code error"
+  },
+  {
+    "zh": "当前手机已经注册",
+    "en": "This mobile number is already registered"
+  },
+  {
+    "zh": "当前帐号未注册",
+    "en": "This account is not registered"
+  },
+  {
+    "zh": "账号或密码错误",
+    "en": "Invalid account or password"
+  },
+  {
+    "zh": "新密码不能为空",
+    "en": "New password is required"
+  },
+  {
+    "zh": "旧密码错误",
+    "en": "Old password is incorrect"
+  },
+  {
+    "zh": "设置错误",
+    "en": "Settings error"
+  },
+  {
+    "zh": "手机号不存在",
+    "en": "Mobile number does not exist"
+  },
+  {
+    "zh": "Token 已过期",
+    "en": "Token has expired"
+  },
+  {
+    "zh": "图片验证码错误",
+    "en": "Captcha verification error"
+  },
+  {
+    "zh": "发送过于频繁，请稍后再试",
+    "en": "Sending too frequently, please try again later"
+  },
+  {
+    "zh": "今日发送次数已达上限",
+    "en": "Daily sending limit exceeded"
+  },
+  {
+    "zh": "请求超时，请稍后重试",
+    "en": "Request timeout, please try again later"
+  },
+  {
+    "zh": "无网络连接，请检查网络设置",
+    "en": "No network connection, please check your network settings"
+  },
+  {
+    "zh": "服务器错误",
+    "en": "Server error"
+  },
+  {
+    "zh": "响应数据为空",
+    "en": "Response data is empty"
+  },
+  {
+    "zh": "验证码标识不能为空",
+    "en": "Captcha code cannot be empty"
+  },
+  {
+    "zh": "验证码值不能为空",
+    "en": "Captcha value cannot be empty"
+  },
+  {
+    "zh": "手机号格式不正确",
+    "en": "Invalid mobile number format"
+  },
+  {
+    "zh": "验证码不能为空",
+    "en": "Verification code cannot be empty"
+  },
+  {
+    "zh": "密码不能为空",
+    "en": "Password cannot be empty"
+  },
+  {
+    "zh": "密码长度不能少于6位",
+    "en": "Password must be at least 6 characters"
+  },
+  {
+    "zh": "密码长度不能超过13位",
+    "en": "Password cannot exceed 13 characters"
+  },
+  {
+    "zh": "Token 不能为空",
+    "en": "Token cannot be empty"
+  },
+  {
+    "zh": "取消所有网络请求",
+    "en": "Cancel all network requests"
+  },
+  {
+    "zh": "解析错误: %@",
+    "en": "Parse error: %@"
+  },
+  {
+    "zh": "欢迎使用杰理 AI 眼镜",
+    "en": "Welcome to JL AI Glasses"
+  },
+  {
+    "zh": "让我们开启智能眼镜体验的旅程吧",
+    "en": "Let's start the journey of smart glasses experience"
+  },
+  {
+    "zh": "配对眼镜",
+    "en": "Pair glasses with your phone"
+  },
+  {
+    "zh": "搜索设备中...",
+    "en": "Searching devices..."
+  },
+  {
+    "zh": "请选择要配对的眼镜",
+    "en": "Please select glasses to pair"
+  },
+  {
+    "zh": "准备配对",
+    "en": "Prepare pairing"
+  },
+  {
+    "zh": "配对中...",
+    "en": "Pairing..."
+  },
+  {
+    "zh": "配对成功",
+    "en": "Paired"
+  },
+  {
+    "zh": "配对失败",
+    "en": "Pair failed"
+  },
+  {
+    "zh": "取消",
+    "en": "Cancel"
+  },
+  {
+    "zh": "没有查找到设备？",
+    "en": "No device found?"
+  },
+  {
+    "zh": "手动配对",
+    "en": "Manual pair"
+  },
+  {
+    "zh": "开始配对",
+    "en": "Start pairing"
+  },
+  {
+    "zh": "完成",
+    "en": "Done"
+  },
+  {
+    "zh": "重试",
+    "en": "Retry"
+  },
+  {
+    "zh": "请将眼镜开机并确认蓝色指示灯闪烁",
+    "en": "Please turn on the glasses and confirm the blue indicator light is flashing"
+  },
+  {
+    "zh": "若眼镜开机后蓝色指示灯未闪烁，请折叠镜腿，长按按键8S直到眼镜蓝色指示灯闪烁",
+    "en": "If the blue indicator does not flash after turning on, fold the temple and long press the button for 8 seconds until the blue indicator flashes"
+  },
+  {
+    "zh": "点击下方下一步按钮",
+    "en": "Click the Next button below"
+  },
+  {
+    "zh": "蓝色指示灯已闪烁，下一步",
+    "en": "Blue light flashing, next step"
+  },
+  {
+    "zh": "点击下一步后，我们将开始搜索眼镜",
+    "en": "After clicking next, we will start searching for glasses"
+  },
+  {
+    "zh": "音效模式",
+    "en": "Sound Effect Mode"
+  },
+  {
+    "zh": "标准",
+    "en": "Standard"
+  },
+  {
+    "zh": "澎湃",
+    "en": "Powerful"
+  },
+  {
+    "zh": "轻语",
+    "en": "Whisper"
+  },
+  {
+    "zh": "设备音量",
+    "en": "Device Volume"
+  },
+  {
+    "zh": "已连接",
+    "en": "Connected"
+  },
+  {
+    "zh": "未连接",
+    "en": "Disconnected"
+  },
+  {
+    "zh": "杰理 AI 眼镜",
+    "en": "JL AI Glasses"
+  },
+  {
+    "zh": "我的设备",
+    "en": "My Devices"
+  },
+  {
+    "zh": "添加眼镜",
+    "en": "Add Glasses"
+  },
+  {
+    "zh": "解除配对",
+    "en": "Unpair"
+  },
+  {
+    "zh": "眼镜设置",
+    "en": "Glasses Settings"
+  },
+  {
+    "zh": "摘下休眠",
+    "en": "Sleep on Removal"
+  },
+  {
+    "zh": "关闭此功能，摘下眼镜后眼镜的 Wi-Fi 及蓝牙将不会被断开。若长期关闭此功能，设备可能会急速耗电。",
+    "en": "Disabling this will keep Wi-Fi & Bluetooth connected when removing glasses. Long-term disabling may cause rapid battery drain."
+  },
+  {
+    "zh": "眼镜系统升级",
+    "en": "System Upgrade"
+  },
+  {
+    "zh": "消息通知",
+    "en": "Notifications"
+  },
+  {
+    "zh": "关于本机",
+    "en": "About This Device"
+  },
+  {
+    "zh": "恢复出厂设置",
+    "en": "Factory Reset"
+  },
+  {
+    "zh": "需要蓝牙权限",
+    "en": "Bluetooth Permission Required"
+  },
+  {
+    "zh": "请在设置中开启蓝牙以发现附近设备",
+    "en": "Please enable Bluetooth in Settings to discover nearby devices."
+  },
+  {
+    "zh": "设置",
+    "en": "Settings"
+  },
+  {
+    "zh": "App已解除配对\n请在系统设置中忽略设备",
+    "en": "App has unpaired\nplease ignore the device in system settings"
+  },
+  {
+    "zh": "前往设置",
+    "en": "Go to Settings"
+  },
+  {
+    "zh": "确认要断开眼镜与手机的配对吗？",
+    "en": "Are you sure you want to disconnect the glasses from your phone?"
+  },
+  {
+    "zh": "确认",
+    "en": "Confirm"
+  },
+  {
+    "zh": "快使用眼镜拍摄吧",
+    "en": "Start using the glasses to shoot photos"
+  },
+  {
+    "zh": "选择文件",
+    "en": "Select File"
+  },
+  {
+    "zh": "暂无照片",
+    "en": "No photos available"
+  },
+  {
+    "zh": "导入设备文件",
+    "en": "Import Device Files"
+  },
+  {
+    "zh": "全部",
+    "en": "All"
+  },
+  {
+    "zh": "图片",
+    "en": "Image"
+  },
+  {
+    "zh": "视频",
+    "en": "Video"
+  },
+  {
+    "zh": "文档",
+    "en": "Document"
+  },
+  {
+    "zh": "音频",
+    "en": "Audio"
+  },
+  {
+    "zh": "选择图片",
+    "en": "Select Image"
+  },
+  {
+    "zh": "选择视频",
+    "en": "Select Video"
+  },
+  {
+    "zh": "选择文档",
+    "en": "Select Document"
+  },
+  {
+    "zh": "确定",
+    "en": "OK"
+  },
+  {
+    "zh": "提示",
+    "en": "Tip"
+  },
+  {
+    "zh": "不支持的文件类型",
+    "en": "Unsupported file type"
+  },
+  {
+    "zh": "无法访问文件，请检查权限",
+    "en": "Cannot access file, please check permissions"
+  },
+  {
+    "zh": "文件不存在",
+    "en": "File not found"
+  },
+  {
+    "zh": "存储空间不足",
+    "en": "Insufficient storage space"
+  },
+  {
+    "zh": "外部设备已断开连接",
+    "en": "External device disconnected"
+  },
+  {
+    "zh": "操作已取消",
+    "en": "Operation cancelled"
+  },
+  {
+    "zh": "文件操作失败",
+    "en": "File operation failed"
+  },
+  {
+    "zh": "创建日期",
+    "en": "Creation Date"
+  },
+  {
+    "zh": "修改日期",
+    "en": "Modification Date"
+  },
+  {
+    "zh": "文件名",
+    "en": "File Name"
+  },
+  {
+    "zh": "文件大小",
+    "en": "File Size"
+  },
+  {
+    "zh": "正序",
+    "en": "Ascending"
+  },
+  {
+    "zh": "倒序",
+    "en": "Descending"
+  },
+  {
+    "zh": "选择文件夹",
+    "en": "Select Folder"
+  },
+  {
+    "zh": "修改时间或大小不同",
+    "en": "Modified time or size differs"
+  },
+  {
+    "zh": "未变化",
+    "en": "No change"
+  },
+  {
+    "zh": "新增文件",
+    "en": "New file"
+  },
+  {
+    "zh": "文件已删除",
+    "en": "File deleted"
+  },
+  {
+    "zh": "新增: %@, 修改: %@, 删除: %@",
+    "en": "Added: %@, Modified: %@, Deleted: %@"
+  },
+  {
+    "zh": "=== 文件差异报告 ===",
+    "en": "=== File Diff Report ==="
+  },
+  {
+    "zh": "生成时间: %@",
+    "en": "Generated: %@"
+  },
+  {
+    "zh": "【新增文件】",
+    "en": "[New Files]"
+  },
+  {
+    "zh": "【修改文件】",
+    "en": "[Modified Files]"
+  },
+  {
+    "zh": "【删除文件】",
+    "en": "[Deleted Files]"
+  },
+  {
+    "zh": "按%@%@",
+    "en": "By %@ %@"
+  },
+  {
+    "zh": "yyyy年MM月dd日",
+    "en": "yyyy-MM-dd"
+  },
+  {
+    "zh": "删除",
+    "en": "Delete"
+  },
+  {
+    "zh": "全选",
+    "en": "Select All"
+  },
+  {
+    "zh": "确认删除选中的项目？",
+    "en": "Confirm delete selected items?"
+  },
+  {
+    "zh": "确认删除此项目？",
+    "en": "Confirm delete this item?"
+  },
+  {
+    "zh": "删除失败",
+    "en": "Delete failed"
+  },
+  {
+    "zh": "导入完成，共导入 %d 个文件",
+    "en": "Import completed, %d files imported"
+  },
+  {
+    "zh": "保存到相册成功",
+    "en": "Saved to album successfully"
+  },
+  {
+    "zh": "保存到相册失败",
+    "en": "Failed to save to album"
+  },
+  {
+    "zh": "设备未连接",
+    "en": "Device not connected"
+  },
+  {
+    "zh": "%@ 当前未连接，请重新扫描连接",
+    "en": "%@ is not connected, please rescan"
+  },
+  {
+    "zh": "前往扫描",
+    "en": "Go to Scan"
+  },
+  {
+    "zh": "连接眼镜",
+    "en": "Connect Glasses"
+  },
+  {
+    "zh": "连接中...",
+    "en": "Connecting..."
+  },
+  {
+    "zh": "已连接",
+    "en": "Connected"
+  },
+  {
+    "zh": "连接失败",
+    "en": "Connection Failed"
+  },
+  {
+    "zh": "连接超时",
+    "en": "Connection Timeout"
+  },
+  {
+    "zh": "未找到设备",
+    "en": "No target device"
+  },
+  {
+    "zh": "确认删除",
+    "en": "Confirm Delete"
+  },
+  {
+    "zh": "确定要删除此设备吗？",
+    "en": "Are you sure you want to delete this device?"
+  },
+  {
+    "zh": "%d个文件已传输完成",
+    "en": "%dfiles transferred"
+  },
+  {
+    "zh": "文件传输失败",
+    "en": "File transfer failed"
+  },
+  {
+    "zh": "传输中",
+    "en": "Transfering"
+  },
+  {
+    "zh": "正在传输的文件与相册中的文件同名，覆盖将替换原有内容，请选择覆盖或者跳过",
+    "en": "The file being transferred has the same name as a file in the album. Overwriting will replace the original content. Please choose to overwrite or skip."
+  },
+  {
+    "zh": "全部覆盖",
+    "en": "Cover All"
+  },
+  {
+    "zh": "全部跳过",
+    "en": "Skip All"
+  },
+  {
+    "zh": "可用",
+    "en": "Available"
+  },
+  {
+    "zh": "关于",
+    "en": "About"
+  },
+  {
+    "zh": "版本：",
+    "en": "Version:"
+  },
+  {
+    "zh": "用户服务协议",
+    "en": "User Service Agreement"
+  },
+  {
+    "zh": "隐私政策",
+    "en": "Privacy Policy"
+  },
+  {
+    "zh": "智享生活焕新新视界",
+    "en": "Enjoy a New Vision of Smart Living"
+  },
+  {
+    "zh": "摇滚",
+    "en": "Rock"
+  },
+  {
+    "zh": "流行",
+    "en": "Pop"
+  },
+  {
+    "zh": "古典",
+    "en": "Classical"
+  },
+  {
+    "zh": "爵士",
+    "en": "Jazz"
+  },
+  {
+    "zh": "乡村",
+    "en": "Country"
+  },
+  {
+    "zh": "自定义",
+    "en": "Custom"
+  },
+  {
+    "zh": "自然",
+    "en": "Natural"
+  },
+  {
+    "zh": "重置",
+    "en": "Reset"
+  },
+  {
+    "zh": "杰理 AI 眼镜",
+    "en": "Jieli Smart Glasses"
+  },
+  {
+    "zh": "智享生活焕新视界",
+    "en": "Smart Life, New Vision"
+  },
+  {
+    "zh": "快速上手导入文件",
+    "en": "Quick Start Import Files"
+  },
+  {
+    "zh": "观看引导视频，了解如何从设备导入文件到相册",
+    "en": "Import Guidance Message"
+  },
+  {
+    "zh": "我知道了",
+    "en": "Got It"
+  },
+  {
+    "zh": "不再显示",
+    "en": "Don't Show Again"
+  },
+  {
+    "zh": "您好，",
+    "en": "Hello,"
+  },
+  {
+    "zh": "未注册的手机号将自动创建账号",
+    "en": "Unregistered mobile number will automatically create an account"
+  },
+  {
+    "zh": "请输入手机号码",
+    "en": "Please enter mobile number"
+  },
+  {
+    "zh": "请输入密码",
+    "en": "Please enter password"
+  },
+  {
+    "zh": "登录",
+    "en": "Login"
+  },
+  {
+    "zh": "验证码登录/注册",
+    "en": "SMS Login/Register"
+  },
+  {
+    "zh": "密码登录",
+    "en": "Password Login"
+  },
+  {
+    "zh": "忘记密码？",
+    "en": "Forgot password?"
+  },
+  {
+    "zh": "我已阅读并同意",
+    "en": "I have read and agree to"
+  },
+  {
+    "zh": "与",
+    "en": "and"
+  },
+  {
+    "zh": "获取验证码",
+    "en": "Get Verification Code"
+  },
+  {
+    "zh": "请输入验证码",
+    "en": "Please enter verification code"
+  },
+  {
+    "zh": "我们已为您的尾号为 %@ 的手机发送验证码",
+    "en": "We have sent a verification code to your phone ending with %@"
+  },
+  {
+    "zh": "重新发送验证码",
+    "en": "Resend verification code"
+  },
+  {
+    "zh": "验证码已发送",
+    "en": "Verification code sent"
+  },
+  {
+    "zh": "验证码错误，请重试",
+    "en": "Incorrect verification code, please try again"
+  },
+  {
+    "zh": "请输入图片验证码",
+    "en": "Please enter captcha"
+  },
+  {
+    "zh": "登录成功",
+    "en": "Login successful"
+  },
+  {
+    "zh": "登录失败",
+    "en": "Login failed"
+  },
+  {
+    "zh": "请同意用户协议与隐私政策",
+    "en": "Please agree to the user agreement and privacy policy"
+  },
+  {
+    "zh": "请先输入手机号码",
+    "en": "Please enter mobile number first"
+  },
+  {
+    "zh": "刷新",
+    "en": "Refresh"
+  },
+  {
+    "zh": "相机",
+    "en": "Camera"
+  },
+  {
+    "zh": "AI录音",
+    "en": "AI Recording"
+  },
+  {
+    "zh": "录音记录",
+    "en": "Recording History"
+  },
+  {
+    "zh": "AI对话",
+    "en": "AI Talk"
+  },
+  {
+    "zh": "对话记录",
+    "en": "Chat History"
+  },
+  {
+    "zh": "AI翻译",
+    "en": "AI Translate"
+  },
+  {
+    "zh": "翻译记录",
+    "en": "Translation History"
+  },
+  {
+    "zh": "准备录音",
+    "en": "Ready to Record"
+  },
+  {
+    "zh": "现场录音",
+    "en": "Recording in Progress"
+  },
+  {
+    "zh": "已暂停",
+    "en": "Paused"
+  },
+  {
+    "zh": "录音完成 · %@",
+    "en": "Recording completed · %@"
+  },
+  {
+    "zh": "发送验证码",
+    "en": "Send Verification Code"
+  },
+  {
+    "zh": "重置密码",
+    "en": "Reset Password"
+  },
+  {
+    "zh": "新密码",
+    "en": "New Password"
+  },
+  {
+    "zh": "请先输入短信验证码",
+    "en": "Please enter SMS code first"
+  },
+  {
+    "zh": "请先输入新密码",
+    "en": "Please enter new password first"
+  },
+  {
+    "zh": "手机号",
+    "en": "Mobile Number"
+  },
+  {
+    "zh": "确认密码",
+    "en": "Confirm Password"
+  },
+  {
+    "zh": "两次密码不一致",
+    "en": "Passwords do not match"
+  },
+  {
+    "zh": "再次输入新密码",
+    "en": "Enter new password again"
+  },
+  {
+    "zh": "请设置6-12位字母和数字组合的新密码",
+    "en": "Set a new password with 6-12 letters and numbers"
+  },
+  {
+    "zh": "重新获取",
+    "en": "Resend"
+  },
+  {
+    "zh": "完善资料",
+    "en": "Complete Profile"
+  },
+  {
+    "zh": "完善基础信息，为你带来更贴心更完整体验",
+    "en": "Complete basic info, bring you a more caring and complete experience"
+  },
+  {
+    "zh": "用户名",
+    "en": "Username"
+  },
+  {
+    "zh": "请填写用户名",
+    "en": "Please enter username"
+  },
+  {
+    "zh": "性别",
+    "en": "Gender"
+  },
+  {
+    "zh": "男",
+    "en": "Male"
+  },
+  {
+    "zh": "女",
+    "en": "Female"
+  },
+  {
+    "zh": "生日",
+    "en": "Birthday"
+  },
+  {
+    "zh": "请选择",
+    "en": "Please select"
+  },
+  {
+    "zh": "跳过",
+    "en": "Skip"
+  },
+  {
+    "zh": "选择你的生日",
+    "en": "Select your birthday"
+  },
+  {
+    "zh": "完成",
+    "en": "Complete"
+  },
+  {
+    "zh": "用户名不能超过20个字符",
+    "en": "Username cannot exceed 20 characters"
+  },
+  {
+    "zh": "年",
+    "en": "Year"
+  },
+  {
+    "zh": "月",
+    "en": "Month"
+  },
+  {
+    "zh": "日",
+    "en": "Day"
+  },
+  {
+    "zh": "语音助手",
+    "en": "Voice Assistant"
+  },
+  {
+    "zh": "手势设置",
+    "en": "Gesture Settings"
+  },
+  {
+    "zh": "翻译交流",
+    "en": "Translate"
+  },
+  {
+    "zh": "日程提醒",
+    "en": "Schedule"
+  },
+  {
+    "zh": "步数",
+    "en": "Steps"
+  },
+  {
+    "zh": "系统音量",
+    "en": "System Volume"
+  },
+  {
+    "zh": "检查更新",
+    "en": "Check for Updates"
+  },
+  {
+    "zh": "立即更新",
+    "en": "Update Now"
+  },
+  {
+    "zh": "已经是最新版本",
+    "en": "Already Latest Version"
+  },
+  {
+    "zh": "最新版本",
+    "en": "Latest Version"
+  },
+  {
+    "zh": "更新大小",
+    "en": "Update Size"
+  },
+  {
+    "zh": "更新内容：",
+    "en": "Update Content:"
+  },
+  {
+    "zh": "正在下载…",
+    "en": "Downloading..."
+  },
+  {
+    "zh": "升级过程中，请保持设备和网络打开，并确保电量充足",
+    "en": "Keep device powered on with network connected during upgrade, and ensure sufficient battery"
+  },
+  {
+    "zh": "升级失败",
+    "en": "Upgrade Failed"
+  },
+  {
+    "zh": "升级成功",
+    "en": "Upgrade Successful"
+  },
+  {
+    "zh": "错误原因：",
+    "en": "Error:"
+  },
+  {
+    "zh": "升级内容：",
+    "en": "Changelog:"
+  },
+  {
+    "zh": "当前版本",
+    "en": "Current Version"
+  },
+  {
+    "zh": "发现新版本",
+    "en": "New Version Available"
+  },
+  {
+    "zh": "图形验证码",
+    "en": "Graphic captcha"
+  },
+  {
+    "zh": "看不清？换一张",
+    "en": "Cannot read? Try another"
+  },
+  {
+    "zh": "眼镜声音",
+    "en": "Glasses Sound"
+  },
+  {
+    "zh": "通话音量",
+    "en": "Call Volume"
+  },
+  {
+    "zh": "媒体音量",
+    "en": "Media Volume"
+  },
+  {
+    "zh": "视频录制时长",
+    "en": "Video Recording Duration"
+  },
+  {
+    "zh": "账号与安全",
+    "en": "Account & Security"
+  },
+  {
+    "zh": "体验改进计划",
+    "en": "Experience Improvement Plan"
+  },
+  {
+    "zh": "意见反馈",
+    "en": "Feedback"
+  },
+  {
+    "zh": "修改手机号",
+    "en": "Modify Phone Number"
+  },
+  {
+    "zh": "登录密码",
+    "en": "Login Password"
+  },
+  {
+    "zh": "注销账号",
+    "en": "Delete Account"
+  },
+  {
+    "zh": "退出登录",
+    "en": "Logout"
+  },
+  {
+    "zh": "更换绑定的手机号？",
+    "en": "Change Bound Phone Number?"
+  },
+  {
+    "zh": "当前绑定的手机号码为",
+    "en": "The currently bound mobile number is"
+  },
+  {
+    "zh": "更换",
+    "en": "Change"
+  },
+  {
+    "zh": "身份验证",
+    "en": "Identity Verification"
+  },
+  {
+    "zh": "为确认是您本人操作，请进行身份验证。",
+    "en": "To confirm this is your operation, please verify your identity."
+  },
+  {
+    "zh": "绑定新手机号",
+    "en": "Bind New Phone Number"
+  },
+  {
+    "zh": "输入验证码",
+    "en": "Enter Verification Code"
+  },
+  {
+    "zh": "新手机号绑定成功",
+    "en": "New mobile number bound successfully"
+  },
+  {
+    "zh": "注销后账号不可恢复，是否继续？",
+    "en": "Account cannot be recovered after deletion. Continue?"
+  },
+  {
+    "zh": "继续",
+    "en": "Continue"
+  },
+  {
+    "zh": "为了您的账号安全，请先进行身份验证",
+    "en": "For your account safety, please verify your identity first"
+  },
+  {
+    "zh": "确认退出登录？",
+    "en": "Confirm logout?"
+  },
+  {
+    "zh": "编辑资料",
+    "en": "Edit Profile"
+  },
+  {
+    "zh": "头像",
+    "en": "Avatar"
+  },
+  {
+    "zh": "拍照",
+    "en": "Take Photo"
+  },
+  {
+    "zh": "从手机相册选择",
+    "en": "Choose from Album"
+  },
+  {
+    "zh": "选择你的性别",
+    "en": "Select Your Gender"
+  },
+  {
+    "zh": "用户体验计划",
+    "en": "User Experience Plan"
+  },
+  {
+    "zh": "分享你如何使用APP功能，帮助杰理为你提供更好的产品服务，所有的分析均遵循",
+    "en": "Share how you use app features to help JL provide better services. All analysis follows the"
+  },
+  {
+    "zh": "JL AI 改进计划",
+    "en": "JL AI Improvement Plan"
+  },
+  {
+    "zh": "开启意味着分享你如何使用语言助手功能的交互录音与转写文本，帮助杰理为你提供更好的服务，所有的分析均遵循",
+    "en": "Enabling means sharing recordings and transcripts of your voice assistant interactions to help JL provide better services. All analysis follows the"
+  },
+  {
+    "zh": "设备",
+    "en": "Device"
+  },
+  {
+    "zh": "问题分类",
+    "en": "Category"
+  },
+  {
+    "zh": "眼镜系统",
+    "en": "Glasses System"
+  },
+  {
+    "zh": "眼镜功能",
+    "en": "Glasses Functions"
+  },
+  {
+    "zh": "App功能",
+    "en": "App Features"
+  },
+  {
+    "zh": "眼镜盒功能",
+    "en": "Charging Case"
+  },
+  {
+    "zh": "硬件问题",
+    "en": "Hardware Issue"
+  },
+  {
+    "zh": "交互问题",
+    "en": "Interaction Issue"
+  },
+  {
+    "zh": "其他",
+    "en": "Other"
+  },
+  {
+    "zh": "详细说明",
+    "en": "Detailed Description"
+  },
+  {
+    "zh": "请详细描述您当前反馈的故障问题，写明问题发生的具体路径，描述不清晰或者信息不完整可能会影响问题处理进度。",
+    "en": "Feedback Description Placeholder"
+  },
+  {
+    "zh": "添加图片/视频",
+    "en": "Add Image/Video"
+  },
+  {
+    "zh": "提交",
+    "en": "Submit"
+  },
+  {
+    "zh": "录制视频",
+    "en": "Record Video"
+  },
+  {
+    "zh": "现场录音",
+    "en": "On-site Recording"
+  },
+  {
+    "zh": "录制小型会议室、面对面场景的现场声音。开始录音时，若未在进行通话，会自动启动\"现场录音\"。",
+    "en": "Records ambient sound from face-to-face conversations and small meetings. When recording starts without active call, On-site Recording activates automatically."
+  },
+  {
+    "zh": "通话录音",
+    "en": "Phone Call Recording"
+  },
+  {
+    "zh": "录制系统通话和网络通话（如飞书、微信等）的声音。开始录音时，若正在进行通话，会自动启动\"通话录音\"。",
+    "en": "Records system calls and VoIP calls (e.g. Feishu, WeChat). When recording starts during active call, Phone Call Recording activates automatically."
+  },
+  {
+    "zh": "不再提示",
+    "en": "Don't Remind Again"
+  },
+  {
+    "zh": "开始录音",
+    "en": "Start Recording"
+  },
+  {
+    "zh": "已用",
+    "en": "Used"
+  },
+  {
+    "zh": "剩余",
+    "en": "Remaining"
+  },
+  {
+    "zh": "更改眼镜名称",
+    "en": "Change Glasses Name"
+  },
+  {
+    "zh": "名称修改失败",
+    "en": "Rename Failed"
+  },
+  {
+    "zh": "已使用",
+    "en": "Storage Used"
+  },
+  {
+    "zh": "设备名称",
+    "en": "Device Name"
+  },
+  {
+    "zh": "设备型号",
+    "en": "Device Model"
+  },
+  {
+    "zh": "型号号码",
+    "en": "Model Number"
+  },
+  {
+    "zh": "序列号",
+    "en": "Serial Number"
+  },
+  {
+    "zh": "SN 码",
+    "en": "SN Code"
+  },
+  {
+    "zh": "系统名称",
+    "en": "System Name"
+  },
+  {
+    "zh": "系统版本号",
+    "en": "System Version"
+  },
+  {
+    "zh": "存储空间",
+    "en": "Storage Space"
+  },
+  {
+    "zh": "将清除以下数据，所有数据不可恢复",
+    "en": "The following data will be cleared and cannot be recovered"
+  },
+  {
+    "zh": "眼镜功能设置记录",
+    "en": "Glasses function settings"
+  },
+  {
+    "zh": "本地使用记录",
+    "en": "Local usage records"
+  },
+  {
+    "zh": "账号登录记录",
+    "en": "Account login history"
+  },
+  {
+    "zh": "眼镜配对记录",
+    "en": "Glasses pairing records"
+  },
+  {
+    "zh": "开始恢复出厂",
+    "en": "Start Factory Reset"
+  },
+  {
+    "zh": "是否确认恢复出厂设置？",
+    "en": "Restore factory settings? This cannot be undone."
+  },
+  {
+    "zh": "恢复中...",
+    "en": "Restoring..."
+  },
+  {
+    "zh": "恢复出厂设置失败，请重试",
+    "en": "Factory reset failed, please try again"
+  },
+  {
+    "zh": "需要%@权限",
+    "en": "%@ Permission Required"
+  },
+  {
+    "zh": "请在设置中允许访问您的%@以使用此功能",
+    "en": "Please allow access to %@ in Settings to use this feature"
+  },
+  {
+    "zh": "面对面翻译",
+    "en": "Face-to-Face Translation"
+  },
+  {
+    "zh": "一人持手机，一人佩戴眼镜，可双向翻译",
+    "en": "One holds phone, another wears glasses for bidirectional translation"
+  },
+  {
+    "zh": "同声传译",
+    "en": "Simultaneous Interpretation"
+  },
+  {
+    "zh": "将手机靠近音源，眼镜将会播放翻译后的声音",
+    "en": "Put phone near audio, glasses play translation"
+  },
+  {
+    "zh": "播放",
+    "en": "Play"
+  },
+  {
+    "zh": "接收",
+    "en": "Receive"
+  },
+  {
+    "zh": "常用语种",
+    "en": "Common Languages"
+  },
+  {
+    "zh": "中文",
+    "en": "Chinese"
+  },
+  {
+    "zh": "英语",
+    "en": "English"
+  },
+  {
+    "zh": "葡萄牙语",
+    "en": "Portuguese"
+  },
+  {
+    "zh": "西班牙语",
+    "en": "Spanish"
+  },
+  {
+    "zh": "日语",
+    "en": "Japanese"
+  },
+  {
+    "zh": "印尼语",
+    "en": "Indonesian"
+  },
+  {
+    "zh": "德语",
+    "en": "German"
+  },
+  {
+    "zh": "法语",
+    "en": "French"
+  },
+  {
+    "zh": "收藏",
+    "en": "Favorite"
+  },
+  {
+    "zh": "保存",
+    "en": "Save"
+  },
+  {
+    "zh": "分享",
+    "en": "Share"
+  },
+  {
+    "zh": "取消收藏",
+    "en": "Unlike"
+  },
+  {
+    "zh": "已选 %d 项",
+    "en": "Selected %d items"
+  },
+  {
+    "zh": "%d 个文件保存成功",
+    "en": "%d files saved"
+  },
+  {
+    "zh": "收藏成功",
+    "en": "Favorited"
+  },
+  {
+    "zh": "取消收藏成功",
+    "en": "Unfavorited"
+  },
+  {
+    "zh": "单次仅支持分享一个视频",
+    "en": "Only one video can be shared at a time"
+  },
+  {
+    "zh": "%d 个文件已删除",
+    "en": "%d items deleted"
+  },
+  {
+    "zh": "相册设置",
+    "en": "Album Settings"
+  },
+  {
+    "zh": "自动保存",
+    "en": "Auto Save"
+  },
+  {
+    "zh": "照片/视频同步到APP时，将自动保存至手机系统相册",
+    "en": "Auto-save to device album when photos/videos are synced to the app"
+  },
+  {
+    "zh": "手机端",
+    "en": "Mobile Side"
+  },
+  {
+    "zh": "眼镜端",
+    "en": "Glasses Side"
+  },
+  {
+    "zh": "按住说话",
+    "en": "Hold to Speak"
+  },
+  {
+    "zh": "控制眼镜",
+    "en": "Control Glasses"
+  },
+  {
+    "zh": "语言",
+    "en": "Language"
+  },
+  {
+    "zh": "松开取消",
+    "en": "Release to Cancel"
+  },
+  {
+    "zh": "松开发送/上滑取消",
+    "en": "Release to Send/Swipe Up to Cancel"
+  },
+  {
+    "zh": "面对面翻译",
+    "en": "Face-to-Face Translation"
+  },
+  {
+    "zh": "您是否确定退出面对面翻译？",
+    "en": "Are you sure you want to exit face-to-face translation?"
+  },
+  {
+    "zh": "暂无翻译记录",
+    "en": "No Translation Records"
+  },
+  {
+    "zh": "全不选",
+    "en": "Select None"
+  },
+  {
+    "zh": "未选中项目",
+    "en": "No items selected"
+  },
+  {
+    "zh": "暂停",
+    "en": "Pause"
+  },
+  {
+    "zh": "触控板手势",
+    "en": "Touchpad Gesture"
+  },
+  {
+    "zh": "按键手势",
+    "en": "Button Gesture"
+  },
+  {
+    "zh": "镜腿展开状态",
+    "en": "Temple Unfolded"
+  },
+  {
+    "zh": "(通话状态下不支持录像)",
+    "en": "(Video recording not supported during calls)"
+  },
+  {
+    "zh": "短按",
+    "en": "Short Press"
+  },
+  {
+    "zh": "拍照",
+    "en": "Take Photo"
+  },
+  {
+    "zh": "长按1s",
+    "en": "Long Press 1s"
+  },
+  {
+    "zh": "开始录像/结束录像",
+    "en": "Start/Stop Recording"
+  },
+  {
+    "zh": "镜腿折叠状态",
+    "en": "Temple Folded"
+  },
+  {
+    "zh": "长按8s",
+    "en": "Long Press 8s"
+  },
+  {
+    "zh": "进入配对模式",
+    "en": "Enter Pairing Mode"
+  },
+  {
+    "zh": "连按 5 次，再长按 3s",
+    "en": "Press 5 Times, Then Long Press 3s"
+  },
+  {
+    "zh": "恢复出厂设置",
+    "en": "Restore Factory Settings"
+  },
+  {
+    "zh": "媒体控制",
+    "en": "Media Control"
+  },
+  {
+    "zh": "通话控制",
+    "en": "Call Control"
+  },
+  {
+    "zh": "单指-双击",
+    "en": "Single-Finger Double Tap"
+  },
+  {
+    "zh": "单指-三击",
+    "en": "Single-Finger Triple Tap"
+  },
+  {
+    "zh": "单指-长按",
+    "en": "Single-Finger Long Press"
+  },
+  {
+    "zh": "双指-长按",
+    "en": "Two-Finger Long Press"
+  },
+  {
+    "zh": "单指-前后滑动",
+    "en": "Single-Finger Swipe Forward/Backward"
+  },
+  {
+    "zh": "播放/暂停",
+    "en": "Play/Pause"
+  },
+  {
+    "zh": "下一首",
+    "en": "Next Track"
+  },
+  {
+    "zh": "唤起语音助手",
+    "en": "Wake Voice Assistant"
+  },
+  {
+    "zh": "播放“推荐歌单”",
+    "en": "Play Recommended Playlist"
+  },
+  {
+    "zh": "在线音乐播放时，双指长按可以退出音乐",
+    "en": "While online music is playing, two-finger long press can exit music"
+  },
+  {
+    "zh": "调整音量",
+    "en": "Adjust Volume"
+  },
+  {
+    "zh": "往前滑动增加音量，往后滑动减小音量",
+    "en": "Swipe forward increases volume, backward decreases volume"
+  },
+  {
+    "zh": "电话呼入",
+    "en": "Incoming Call"
+  },
+  {
+    "zh": "接听",
+    "en": "Answer"
+  },
+  {
+    "zh": "拒接",
+    "en": "Reject"
+  },
+  {
+    "zh": "通话状态",
+    "en": "Call in Progress"
+  },
+  {
+    "zh": "挂断",
+    "en": "Hang Up"
+  },
+  {
+    "zh": "暂无录音",
+    "en": "No recordings yet"
+  },
+  {
+    "zh": "转文字",
+    "en": "Transcribe"
+  },
+  {
+    "zh": "%d 条录音已删除",
+    "en": "%d Recordings Deleted"
+  },
+  {
+    "zh": "导入设备录音文件",
+    "en": "Import Device Recording Files"
+  },
+  {
+    "zh": "加入网络失败，导入失败",
+    "en": "Failed to join network, import failed"
+  },
+  {
+    "zh": "%d个音频文件已传输完成",
+    "en": "%d Audio Files Transferred"
+  },
+  {
+    "zh": "选择音频的语言",
+    "en": "Select Audio Language"
+  },
+  {
+    "zh": "翻译转写内容",
+    "en": "Translate Transcription Content"
+  },
+  {
+    "zh": "将音频翻译为",
+    "en": "Translate Audio To"
+  },
+  {
+    "zh": "提交转写并翻译",
+    "en": "Submit Transcription and Translation"
+  },
+  {
+    "zh": "翻译语言",
+    "en": "Translation Language"
+  },
+  {
+    "zh": "粤语",
+    "en": "Cantonese"
+  },
+  {
+    "zh": "韩语",
+    "en": "Korean"
+  },
+  {
+    "zh": "自动",
+    "en": "Auto"
+  },
+  {
+    "zh": "中文   英语",
+    "en": "Chinese  English"
+  },
+  {
+    "zh": "中文   日语",
+    "en": "Chinese  Japanese"
+  },
+  {
+    "zh": "中文→韩语",
+    "en": "Chinese-Korean"
+  },
+  {
+    "zh": "中文→德语",
+    "en": "Chinese-German"
+  },
+  {
+    "zh": "中文→法语",
+    "en": "Chinese-French"
+  },
+  {
+    "zh": "中文→俄语",
+    "en": "Chinese-Russian"
+  },
+  {
+    "zh": "俄语",
+    "en": "Russian"
+  },
+  {
+    "zh": "音频文件不存在",
+    "en": "Audio file not found"
+  },
+  {
+    "zh": "播放器初始化失败",
+    "en": "Player initialization failed"
+  },
+  {
+    "zh": "音频加载失败",
+    "en": "Audio loading failed"
+  },
+  {
+    "zh": "导出",
+    "en": "Export"
+  },
+  {
+    "zh": "重命名",
+    "en": "Rename"
+  },
+  {
+    "zh": "请输入新名称",
+    "en": "Please enter a new name"
+  },
+  {
+    "zh": "导出失败",
+    "en": "Export failed"
+  },
+  {
+    "zh": "名称已存在",
+    "en": "Name already exists"
+  },
+  {
+    "zh": "上传录音文件",
+    "en": "Upload recording file"
+  },
+  {
+    "zh": "正在上传录音文件，转文字将在云端完成",
+    "en": "Uploading the recording file, transcription will be completed in the cloud"
+  },
+  {
+    "zh": "预计需要 %d 秒，上传过程中请勿离开",
+    "en": "Estimated %d seconds, please stay on this page during upload"
+  },
+  {
+    "zh": "保存失败",
+    "en": "Save failed"
+  },
+  {
+    "zh": "转写失败",
+    "en": "Transcription failed"
+  },
+  {
+    "zh": "录音转写成功",
+    "en": "Recording transcribed successfully"
+  },
+  {
+    "zh": "说话人%d",
+    "en": "Speaker %d"
+  },
+  {
+    "zh": "音频已完成转写！",
+    "en": "Audio transcription already completed"
+  },
+  {
+    "zh": "重新转写会覆盖已转写的内容，已经完成的翻译将会被清空。",
+    "en": "Re-transcribing will overwrite the existing transcription and clear all completed translations"
+  },
+  {
+    "zh": "重新转写",
+    "en": "Re-transcribe"
+  },
+  {
+    "zh": "删除录音",
+    "en": "Delete recording"
+  },
+  {
+    "zh": "录音记录删除后将无法恢复，是否删除？",
+    "en": "Recording records cannot be recovered after deletion. Delete?"
+  },
+  {
+    "zh": "音频文件",
+    "en": "Audio file"
+  },
+  {
+    "zh": "音频文件和文档（zip）",
+    "en": "Audio and document (zip)"
+  },
+  {
+    "zh": "未进行转写",
+    "en": "Not transcribed yet"
+  },
+  {
+    "zh": "仅包含音频文件",
+    "en": "Audio only"
+  },
+  {
+    "zh": "%d条音频文件可导入",
+    "en": "%d Audio Files Can Be Imported"
+  },
+  {
+    "zh": "导入",
+    "en": "Import Audio Files"
+  },
+  {
+    "zh": "计划中",
+    "en": "Planned"
+  },
+  {
+    "zh": "已过期",
+    "en": "Expired"
+  },
+  {
+    "zh": "线上会议",
+    "en": "Online Meeting"
+  },
+  {
+    "zh": "健身提醒",
+    "en": "Workout Reminder"
+  },
+  {
+    "zh": "项目评审",
+    "en": "Project Review"
+  },
+  {
+    "zh": "今日无日程",
+    "en": "No Schedule Today"
+  },
+  {
+    "zh": "佩戴眼镜试着说",
+    "en": "Try saying to your glasses"
+  },
+  {
+    "zh": "“小杰，添加下午3点健身提醒”",
+    "en": "\"Xiaojie, add a workout reminder at 3 PM\""
+  },
+  {
+    "zh": "请通过眼镜语音添加日程",
+    "en": "Add Schedules Via Glasses Voice"
+  },
+  {
+    "zh": "新建日程",
+    "en": "Create Schedule"
+  },
+  {
+    "zh": "事件名",
+    "en": "Event Name"
+  },
+  {
+    "zh": "请输入事件名",
+    "en": "Enter Event Name"
+  },
+  {
+    "zh": "提醒设置",
+    "en": "Reminder Setting"
+  },
+  {
+    "zh": "时间",
+    "en": "Time"
+  },
+  {
+    "zh": "重复",
+    "en": "Repeat"
+  },
+  {
+    "zh": "不重复",
+    "en": "No Repeat"
+  },
+  {
+    "zh": "每小时",
+    "en": "Hourly"
+  },
+  {
+    "zh": "每天",
+    "en": "Daily"
+  },
+  {
+    "zh": "每周",
+    "en": "Weekly"
+  },
+  {
+    "zh": "每月",
+    "en": "Monthly"
+  },
+  {
+    "zh": "还没有对话记录哦",
+    "en": "No chat history yet"
+  },
+  {
+    "zh": "戴上眼镜可以对小杰AI说",
+    "en": "Put on your glasses and talk to Xiaojie AI"
+  },
+  {
+    "zh": "“今天天气怎么样”",
+    "en": "How is the weather today?"
+  },
+  {
+    "zh": "“我面前的是什么植物”",
+    "en": "What plant is in front of me?"
+  },
+  {
+    "zh": "“播放一首林俊杰的歌”",
+    "en": "Play a song by JJ Lin"
+  },
+  {
+    "zh": "“给我讲个笑话吧”",
+    "en": "Tell me a joke"
+  },
+  {
+    "zh": "“森林里面有什么”",
+    "en": "What is in the forest?"
+  },
+  {
+    "zh": "加载中…",
+    "en": "Loading..."
+  },
+  {
+    "zh": "内容由AI生成",
+    "en": "Content generated by AI"
+  },
+  {
+    "zh": "已复制至剪切板",
+    "en": "Copied to clipboard"
+  },
+  {
+    "zh": "已点赞",
+    "en": "Liked"
+  },
+  {
+    "zh": "已取消点赞",
+    "en": "Like cancelled"
+  },
+  {
+    "zh": "已点踩",
+    "en": "Disliked"
+  },
+  {
+    "zh": "已取消点踩",
+    "en": "Dislike cancelled"
+  },
+  {
+    "zh": "空状态",
+    "en": "Empty State"
+  },
+  {
+    "zh": "演示",
+    "en": "Preview Mode"
+  },
+  {
+    "zh": "AI认证扫码",
+    "en": "AI Auth Scan"
+  },
+  {
+    "zh": "将二维码对准框内即可自动扫描",
+    "en": "Align the QR code inside the frame to scan automatically"
+  },
+  {
+    "zh": "扫码成功，认证信息已保存",
+    "en": "Scan succeeded, auth info saved"
+  },
+  {
+    "zh": "二维码内容无法识别",
+    "en": "QR code content cannot be recognized"
+  },
+  {
+    "zh": "二维码无效",
+    "en": "Invalid QR code"
+  },
+  {
+    "zh": "二维码已过期",
+    "en": "QR code expired"
+  },
+  {
+    "zh": "请获取新的认证二维码后重新扫描",
+    "en": "Please obtain a new auth QR code and scan again"
+  },
+  {
+    "zh": "认证信息保存失败",
+    "en": "Failed to save auth info"
+  },
+  {
+    "zh": "请重试",
+    "en": "Please try again"
+  },
+  {
+    "zh": "相机权限未开启，无法扫码",
+    "en": "Camera permission is disabled, scanning unavailable"
+  },
+  {
+    "zh": "AI认证凭证不可用",
+    "en": "AI Auth Required"
+  },
+  {
+    "zh": "AI 认证凭证缺失或已过期，请扫描二维码重新写入后再使用",
+    "en": "Your AI auth credential is missing or expired. Scan the QR code to activate."
+  },
+  {
+    "zh": "已打断",
+    "en": "Interrupted"
+  },
+  {
+    "zh": "对话已结束",
+    "en": "Chat ended"
+  },
+  {
+    "zh": "思考中…",
+    "en": "Thinking..."
+  },
+  {
+    "zh": "可以说话了",
+    "en": "You can speak now"
+  },
+  {
+    "zh": "正在聆听…",
+    "en": "Listening..."
+  },
+  {
+    "zh": "正在准备拍照…",
+    "en": "Preparing to take a photo"
+  },
+  {
+    "zh": "正在等待设备响应…",
+    "en": "Waiting for the device to respond"
+  },
+  {
+    "zh": "正在等待设备回传照片…",
+    "en": "Waiting for the photo from the device"
+  },
+  {
+    "zh": "正在读取照片…",
+    "en": "Retrieving the photo from the device"
+  },
+  {
+    "zh": "正在分析照片…",
+    "en": "Analyzing the photo"
+  },
+  {
+    "zh": "未找到可导入的照片或视频",
+    "en": "No importable photos or videos found"
+  },
+  {
+    "zh": "无法访问所选文件夹",
+    "en": "Unable to access the selected folder"
+  },
+  {
+    "zh": "文件正在导入，中止导入并离开？",
+    "en": "Files are still importing. Stop importing and leave?"
+  },
+  {
+    "zh": "中止并离开",
+    "en": "Stop and Leave"
+  },
+  {
+    "zh": "继续导入",
+    "en": "Continue Importing"
+  },
+  {
+    "zh": "请先停止录音",
+    "en": "Please stop recording first"
+  },
+  {
+    "zh": "请先停止录像",
+    "en": "Please stop video recording first"
+  },
+  {
+    "zh": "设备不支持录音",
+    "en": "Recording is not supported on this device"
+  },
+  {
+    "zh": "设备不支持录像",
+    "en": "Video recording is not supported on this device"
+  },
+  {
+    "zh": "录音启动失败，请重试",
+    "en": "Failed to start recording. Please try again"
+  },
+  {
+    "zh": "录像启动失败，请重试",
+    "en": "Failed to start video recording. Please try again"
+  },
+  {
+    "zh": "停止录音失败，请重试",
+    "en": "Failed to stop recording. Please try again"
+  },
+  {
+    "zh": "停止录像失败，请重试",
+    "en": "Failed to stop video recording. Please try again"
+  },
+  {
+    "zh": "停止录音",
+    "en": "Stop Recording"
+  },
+  {
+    "zh": "页面加载失败，请稍后重试",
+    "en": "Failed to load the page. Please try again later"
+  },
+  {
+    "zh": "蓝牙未开启",
+    "en": "Bluetooth is off"
+  },
+  {
+    "zh": "设备端/服务端发生错误，未能完成动作",
+    "en": "An error occurred on the device or server, so the action was not completed"
+  },
+  {
+    "zh": "麦克风",
+    "en": "Microphone"
+  },
+  {
+    "zh": "提醒事项",
+    "en": "Reminders"
+  },
+  {
+    "zh": "蓝牙",
+    "en": "Bluetooth"
+  },
+  {
+    "zh": "该权限已被系统限制，请联系设备管理员",
+    "en": "This permission is restricted. Please contact your device administrator."
+  },
+  {
+    "zh": "请填写问题描述",
+    "en": "Please enter a problem description"
+  },
+  {
+    "zh": "问题描述不能超过200字",
+    "en": "The problem description cannot exceed 200 characters"
+  },
+  {
+    "zh": "请添加图片或视频",
+    "en": "Please add a photo or video"
+  },
+  {
+    "zh": "提交成功",
+    "en": "Submitted successfully"
+  },
+  {
+    "zh": "设备拍照超时，请重试",
+    "en": "Device image capture timed out. Please try again."
+  },
+  {
+    "zh": "图片读取失败，请重试",
+    "en": "Failed to read the image. Please try again."
+  },
+  {
+    "zh": "图片过大，请重试",
+    "en": "The image is too large. Please try again."
+  },
+  {
+    "zh": "服务暂时不可用，请稍后重试",
+    "en": "The service is temporarily unavailable. Please try again later."
+  },
+  {
+    "zh": "删除所选对话？",
+    "en": "Delete selected messages?"
+  },
+  {
+    "zh": "删除后将无法恢复",
+    "en": "Deleted messages cannot be recovered"
+  },
+  {
+    "zh": "正在转写中，请等待当前任务完成",
+    "en": "Transcribing. Please wait for the current task to finish"
+  },
+  {
+    "zh": "转写已完成，是否更新当前页面内容？",
+    "en": "Transcription is complete. Update the current page?"
+  },
+  {
+    "zh": "未能识别语音中的文字",
+    "en": "No speech was recognized in the audio"
+  }
+]

@@ -1,0 +1,54 @@
+# Uncomment the next line to define a global platform for your project
+platform :ios, '15.0'
+
+target 'JL_AI_Glasses' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+  
+  # Pods for JL_AI_Glasses
+  pod 'Toast-Swift'
+  pod 'R.swift'
+  pod 'RxSwift'
+  pod 'RxCocoa'
+  pod 'SnapKit'
+  pod 'Alamofire'
+  pod 'FMDB'
+  pod 'Kingfisher'
+  pod 'SVProgressHUD'
+  pod 'BRPickerView'
+  pod 'Starscream'
+  pod 'SwiftyAttributes'
+  pod 'ZIPFoundation'
+
+  target 'JL_AI_GlassesTests' do
+    inherit! :search_paths
+    # Pods for testing
+  end
+  
+  target 'JL_AI_GlassesUITests' do
+    # Pods for testing
+  end
+  target 'AITranslateDemo' do
+    # Comment the next line if you don't want to use dynamic frameworks
+    use_frameworks!
+    
+    # Pods for JL_AI_Glasses
+    pod 'Toast-Swift'
+    pod 'R.swift'
+    pod 'RxSwift'
+    pod 'RxCocoa'
+    pod 'SnapKit'
+    pod 'Alamofire'
+    pod 'FMDB'
+    pod 'Kingfisher'
+    pod 'SVProgressHUD'
+    pod 'BRPickerView'
+    pod 'Starscream'
+    pod 'SwiftProtobuf'
+    
+  end
+
+  target 'AITranslateDemoTests' do
+    inherit! :search_paths
+  end
+end

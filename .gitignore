@@ -1,0 +1,130 @@
+# ============================================================
+# iOS-JL_AI_Glasses .gitignore
+#
+# 说明：本仓库为杰理 AI 眼镜 iOS 参考工程，以下目录必须入库，
+#      请勿在本文件中添加忽略规则：
+#        Libs/                       杰理核心库对外分发副本
+#        Code/**/Frameworks/         工程内嵌 XCFramework
+#        Docs/                       接入文档与 SDK 静态站点
+#        Podfile.lock                依赖版本锁定文件
+# ============================================================
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.apdisk
+
+# ---------- Windows ----------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# ---------- Xcode：构建产物 ----------
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.hmap
+*.xccheckout
+*.xcscmblueprint
+*.xccovarchive
+*.moved-aside
+
+# 注意：不要用通配的 *.dSYM —— 本仓库 Libs/ 与 Frameworks/ 内的
+#      *.xcframework/**/dSYMs/ 是分发库自带的调试符号，必须入库。
+#      仅忽略构建目录下的 dSYM（见下方 build/ 与 DerivedData/）。
+
+# ---------- Xcode：用户级配置 ----------
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+timeline.xctimeline
+playground.xcworkspace
+
+# 说明：*.xcodeproj/project.pbxproj 与 *.xcworkspace/contents.xcworkspacedata
+#      属于工程本身，必须入库；仅忽略其中的用户数据目录。
+
+# ---------- CocoaPods ----------
+# Pods 目录由 `pod install` 生成，不入库；Podfile.lock 位于 Pods 之外，
+# 不会被下面的规则命中，因此仍会正常入库以锁定依赖版本。
+Pods/
+
+# ---------- Swift Package Manager ----------
+.build/
+.swiftpm/
+Package.resolved
+
+# ---------- Carthage ----------
+Carthage/Build/
+Carthage/Checkouts/
+
+# ---------- 签名与证书（禁止入库） ----------
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keystore
+*.jks
+ExportOptions.plist
+
+# ---------- 敏感配置 ----------
+.env
+.env.*
+!.env.example
+Secrets.plist
+local.properties
+
+# ---------- 日志 ----------
+*.log
+JL_LOG-*.txt
+
+# ---------- 测试与覆盖率 ----------
+*.xctestrun
+TestResults/
+*.xcresult
+coverage/
+
+# ---------- fastlane ----------
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# ---------- 编辑器 ----------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.orig
+*.rej
+
+# ---------- 临时文件 ----------
+*.tmp
+*.bak
+*~
+
+# ---------- 本地工具与本地产物 ----------
+# .workbuddy/ 为本地工程记忆与工作区数据，属于个人环境产物，不入库
+.workbuddy/
+

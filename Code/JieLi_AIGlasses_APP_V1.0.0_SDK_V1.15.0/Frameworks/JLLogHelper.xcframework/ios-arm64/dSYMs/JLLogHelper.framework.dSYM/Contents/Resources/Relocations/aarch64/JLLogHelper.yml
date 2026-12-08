@@ -1,0 +1,68 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Volumes/O/AGit/iOS/JL_AI_Glasses/JL_BLEKit/TempBuild/JLLogHelper/iphoneos/Build/Products/Release-iphoneos/JLLogHelper.framework/JLLogHelper'
+relocations:
+  - { offset: 0x52E46, size: 0x8, addend: 0x0, symName: _JLLogHelperVersionString, symObjAddr: 0x0, symBinAddr: 0x6D70, symSize: 0x0 }
+  - { offset: 0x52E7B, size: 0x8, addend: 0x0, symName: _JLLogHelperVersionNumber, symObjAddr: 0x30, symBinAddr: 0x6DA0, symSize: 0x0 }
+  - { offset: 0x52EB8, size: 0x8, addend: 0x0, symName: '-[JLLogManager init]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xD8 }
+  - { offset: 0x52ED2, size: 0x8, addend: 0x0, symName: _kJLLogFileCountLimit, symObjAddr: 0x2118, symBinAddr: 0x6DA8, symSize: 0x0 }
+  - { offset: 0x52EF4, size: 0x8, addend: 0x0, symName: _log_custom_directory, symObjAddr: 0xBF08, symBinAddr: 0xC578, symSize: 0x0 }
+  - { offset: 0x52F0F, size: 0x8, addend: 0x0, symName: _log_custom_path, symObjAddr: 0xBF10, symBinAddr: 0xC580, symSize: 0x0 }
+  - { offset: 0x52F19, size: 0x8, addend: 0x0, symName: '+[JLLogManager share]', symObjAddr: 0x108, symBinAddr: 0x4108, symSize: 0x30 }
+  - { offset: 0x52F43, size: 0x8, addend: 0x0, symName: _share.share, symObjAddr: 0xBF18, symBinAddr: 0xC588, symSize: 0x0 }
+  - { offset: 0x52F59, size: 0x8, addend: 0x0, symName: _share.onceToken, symObjAddr: 0xBF20, symBinAddr: 0xC590, symSize: 0x0 }
+  - { offset: 0x530D7, size: 0x8, addend: 0x0, symName: _log_environment_enabled, symObjAddr: 0x2FB8, symBinAddr: 0xC558, symSize: 0x0 }
+  - { offset: 0x530F4, size: 0x8, addend: 0x0, symName: _log_environment_printed, symObjAddr: 0xBF28, symBinAddr: 0xC598, symSize: 0x0 }
+  - { offset: 0x53111, size: 0x8, addend: 0x0, symName: _log_enable, symObjAddr: 0x2FB9, symBinAddr: 0xC559, symSize: 0x0 }
+  - { offset: 0x53127, size: 0x8, addend: 0x0, symName: _log_save, symObjAddr: 0x2FBA, symBinAddr: 0xC55A, symSize: 0x0 }
+  - { offset: 0x5313D, size: 0x8, addend: 0x0, symName: _log_max_file_count, symObjAddr: 0x2FC0, symBinAddr: 0xC560, symSize: 0x0 }
+  - { offset: 0x53153, size: 0x8, addend: 0x0, symName: _log_timestamp, symObjAddr: 0x2FC8, symBinAddr: 0xC568, symSize: 0x0 }
+  - { offset: 0x53169, size: 0x8, addend: 0x0, symName: _log_more, symObjAddr: 0xBF29, symBinAddr: 0xC599, symSize: 0x0 }
+  - { offset: 0x5317F, size: 0x8, addend: 0x0, symName: _log_level, symObjAddr: 0x2FD0, symBinAddr: 0xC570, symSize: 0x0 }
+  - { offset: 0x531DA, size: 0x8, addend: 0x0, symName: '-[JLLogManager init]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xD8 }
+  - { offset: 0x53211, size: 0x8, addend: 0x0, symName: '-[JLLogManager setLogBlock:]', symObjAddr: 0xD8, symBinAddr: 0x40D8, symSize: 0x30 }
+  - { offset: 0x53281, size: 0x8, addend: 0x0, symName: '+[JLLogManager share].cold.1', symObjAddr: 0x2028, symBinAddr: 0x6028, symSize: 0x14 }
+  - { offset: 0x5329D, size: 0x8, addend: 0x0, symName: '+[JLLogManager share].cold.1', symObjAddr: 0x2028, symBinAddr: 0x6028, symSize: 0x14 }
+  - { offset: 0x532AF, size: 0x8, addend: 0x0, symName: '___21+[JLLogManager share]_block_invoke', symObjAddr: 0x138, symBinAddr: 0x4138, symSize: 0x2C }
+  - { offset: 0x532D6, size: 0x8, addend: 0x0, symName: '+[JLLogManager sdkVersion]', symObjAddr: 0x164, symBinAddr: 0x4164, symSize: 0x48 }
+  - { offset: 0x53305, size: 0x8, addend: 0x0, symName: '+[JLLogManager setEnvironmentLogEnabled:]', symObjAddr: 0x1AC, symBinAddr: 0x41AC, symSize: 0x18 }
+  - { offset: 0x533E8, size: 0x8, addend: 0x0, symName: '+[JLLogManager environmentDescription]', symObjAddr: 0x1C4, symBinAddr: 0x41C4, symSize: 0x54C }
+  - { offset: 0x536F6, size: 0x8, addend: 0x0, symName: _JLLogFormatBytes, symObjAddr: 0x710, symBinAddr: 0x4710, symSize: 0x3C }
+  - { offset: 0x53721, size: 0x8, addend: 0x0, symName: '+[JLLogManager logEnvironment]', symObjAddr: 0x74C, symBinAddr: 0x474C, symSize: 0xB0 }
+  - { offset: 0x53784, size: 0x8, addend: 0x0, symName: '+[JLLogManager logEnvironmentIfNeeded]', symObjAddr: 0x7FC, symBinAddr: 0x47FC, symSize: 0x30 }
+  - { offset: 0x537B6, size: 0x8, addend: 0x0, symName: '+[JLLogManager clearLog]', symObjAddr: 0x82C, symBinAddr: 0x482C, symSize: 0x84 }
+  - { offset: 0x53826, size: 0x8, addend: 0x0, symName: '-[JLLogManager currentLogFilePath]', symObjAddr: 0x8B0, symBinAddr: 0x48B0, symSize: 0x2DC }
+  - { offset: 0x538E4, size: 0x8, addend: 0x0, symName: '-[JLLogManager logDirectoryPath]', symObjAddr: 0xB8C, symBinAddr: 0x4B8C, symSize: 0x108 }
+  - { offset: 0x5399A, size: 0x8, addend: 0x0, symName: '-[JLLogManager resetLogFilePath]', symObjAddr: 0xC94, symBinAddr: 0x4C94, symSize: 0x48 }
+  - { offset: 0x539CE, size: 0x8, addend: 0x0, symName: '-[JLLogManager isCurrentLogFilePath:]', symObjAddr: 0xCDC, symBinAddr: 0x4CDC, symSize: 0x94 }
+  - { offset: 0x53A17, size: 0x8, addend: 0x0, symName: '-[JLLogManager createFileIfNeededAtPath:]', symObjAddr: 0xD70, symBinAddr: 0x4D70, symSize: 0xC8 }
+  - { offset: 0x53A7A, size: 0x8, addend: 0x0, symName: '-[JLLogManager trimLogFilesInDirectory:keepCount:reservedForNewFile:]', symObjAddr: 0xE38, symBinAddr: 0x4E38, symSize: 0x270 }
+  - { offset: 0x53B57, size: 0x8, addend: 0x0, symName: '+[JLLogManager setMaxLogFileCount:]', symObjAddr: 0x10A8, symBinAddr: 0x50A8, symSize: 0xA4 }
+  - { offset: 0x53BBE, size: 0x8, addend: 0x0, symName: '+[JLLogManager currentLogFilePath]', symObjAddr: 0x114C, symBinAddr: 0x514C, symSize: 0x44 }
+  - { offset: 0x53BF6, size: 0x8, addend: 0x0, symName: '+[JLLogManager logFilePaths]', symObjAddr: 0x1190, symBinAddr: 0x5190, symSize: 0x220 }
+  - { offset: 0x53C68, size: 0x8, addend: 0x0, symName: '___28+[JLLogManager logFilePaths]_block_invoke', symObjAddr: 0x13B0, symBinAddr: 0x53B0, symSize: 0x84 }
+  - { offset: 0x53CB7, size: 0x8, addend: 0x0, symName: '+[JLLogManager clearAllLogFiles]', symObjAddr: 0x1434, symBinAddr: 0x5434, symSize: 0x14C }
+  - { offset: 0x53D03, size: 0x8, addend: 0x0, symName: '-[JLLogManager saveLog:]', symObjAddr: 0x1580, symBinAddr: 0x5580, symSize: 0x1E0 }
+  - { offset: 0x53D7E, size: 0x8, addend: 0x0, symName: '+[JLLogManager openLogTextFile]', symObjAddr: 0x1760, symBinAddr: 0x5760, symSize: 0xB8 }
+  - { offset: 0x53E60, size: 0x8, addend: 0x0, symName: '+[JLLogManager redirectLogPath:]', symObjAddr: 0x1818, symBinAddr: 0x5818, symSize: 0x64 }
+  - { offset: 0x53EA5, size: 0x8, addend: 0x0, symName: '+[JLLogManager redirectLogDirectory:]', symObjAddr: 0x187C, symBinAddr: 0x587C, symSize: 0x64 }
+  - { offset: 0x53EEA, size: 0x8, addend: 0x0, symName: '+[JLLogManager removeLogFileAtPath:]', symObjAddr: 0x18E0, symBinAddr: 0x58E0, symSize: 0xB4 }
+  - { offset: 0x53F44, size: 0x8, addend: 0x0, symName: '+[JLLogManager collectLog:]', symObjAddr: 0x1994, symBinAddr: 0x5994, symSize: 0x50 }
+  - { offset: 0x53F89, size: 0x8, addend: 0x0, symName: '+[JLLogManager logWithTimestamp:]', symObjAddr: 0x19E4, symBinAddr: 0x59E4, symSize: 0xC }
+  - { offset: 0x53FC6, size: 0x8, addend: 0x0, symName: '+[JLLogManager saveLogAsFile:]', symObjAddr: 0x19F0, symBinAddr: 0x59F0, symSize: 0xC }
+  - { offset: 0x54003, size: 0x8, addend: 0x0, symName: '+[JLLogManager setLog:IsMore:Level:]', symObjAddr: 0x19FC, symBinAddr: 0x59FC, symSize: 0x30 }
+  - { offset: 0x5405E, size: 0x8, addend: 0x0, symName: '+[JLLogManager logLevel:funcName:line:format:]', symObjAddr: 0x1A2C, symBinAddr: 0x5A2C, symSize: 0x170 }
+  - { offset: 0x54136, size: 0x8, addend: 0x0, symName: '+[JLLogManager logSomething:]', symObjAddr: 0x1B9C, symBinAddr: 0x5B9C, symSize: 0x24 }
+  - { offset: 0x54177, size: 0x8, addend: 0x0, symName: '+[JLLogManager logLevel:content:]', symObjAddr: 0x1BC0, symBinAddr: 0x5BC0, symSize: 0x1C }
+  - { offset: 0x541C7, size: 0x8, addend: 0x0, symName: '+[JLLogManager logType:]', symObjAddr: 0x1BDC, symBinAddr: 0x5BDC, symSize: 0x28 }
+  - { offset: 0x5420A, size: 0x8, addend: 0x0, symName: '+[JLLogManager saveLog:]', symObjAddr: 0x1C04, symBinAddr: 0x5C04, symSize: 0x64 }
+  - { offset: 0x5424F, size: 0x8, addend: 0x0, symName: '+[JLLogManager logObject:]', symObjAddr: 0x1C68, symBinAddr: 0x5C68, symSize: 0x328 }
+  - { offset: 0x545E4, size: 0x8, addend: 0x0, symName: '-[JLLogManager logFilePath]', symObjAddr: 0x1F90, symBinAddr: 0x5F90, symSize: 0x8 }
+  - { offset: 0x5461B, size: 0x8, addend: 0x0, symName: '-[JLLogManager setLogFilePath:]', symObjAddr: 0x1F98, symBinAddr: 0x5F98, symSize: 0xC }
+  - { offset: 0x5465C, size: 0x8, addend: 0x0, symName: '-[JLLogManager logDirectory]', symObjAddr: 0x1FA4, symBinAddr: 0x5FA4, symSize: 0x8 }
+  - { offset: 0x54693, size: 0x8, addend: 0x0, symName: '-[JLLogManager setLogDirectory:]', symObjAddr: 0x1FAC, symBinAddr: 0x5FAC, symSize: 0xC }
+  - { offset: 0x546D4, size: 0x8, addend: 0x0, symName: '-[JLLogManager logFileNameFm]', symObjAddr: 0x1FB8, symBinAddr: 0x5FB8, symSize: 0x8 }
+  - { offset: 0x5470B, size: 0x8, addend: 0x0, symName: '-[JLLogManager setLogFileNameFm:]', symObjAddr: 0x1FC0, symBinAddr: 0x5FC0, symSize: 0xC }
+  - { offset: 0x5474C, size: 0x8, addend: 0x0, symName: '-[JLLogManager logBlock]', symObjAddr: 0x1FCC, symBinAddr: 0x5FCC, symSize: 0x8 }
+  - { offset: 0x54783, size: 0x8, addend: 0x0, symName: '-[JLLogManager .cxx_destruct]', symObjAddr: 0x1FD4, symBinAddr: 0x5FD4, symSize: 0x54 }
+...

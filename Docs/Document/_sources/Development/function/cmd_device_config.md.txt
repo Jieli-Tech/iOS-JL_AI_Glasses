@@ -1,0 +1,220 @@
+# 2.24 设备能力配置（JLDeviceConfig）
+
+## 2.24.1 功能描述
+
+`JLDeviceConfig` 用于查询设备的能力开关，按设备形态返回不同配置模型：
+
+- 手表：`JLDeviceConfigModel`
+- TWS 耳机：`JLDeviceConfigTws`
+- SoundBox：`JLDeviceConfigSoundBox`
+- Dongle：`JLDeviceConfigDongle`
+- 智能眼镜：`JLDeviceConfigAIGlasses`
+
+智能眼镜的能力位决定 AI 对话、翻译、视频、录音、文件管理等功能是否可用。
+
+> 所属层：模块参考 ｜ 前置阅读：[2.1 设备信息与系统信息](cmd_system_device_info.md)
+
+---
+
+## 2.24.2 核心类型
+
+| 类型 | 说明 |
+|------|------|
+| `JLDeviceConfig` | 配置查询入口（单例） |
+| `JLDeviceConfigAIGlasses` | 智能眼镜配置 |
+| `JLGlassesTwsFunc` | TWS 能力 |
+| `JLGlassesTranslationFunc` | 翻译能力 |
+| `JLGlassesVideoFunc` | 视频/拍照能力 |
+| `JLGlassesAudioFunc` | 音频/录音/EQ/ANC 能力 |
+| `JLGlassesFileManagerFunc` | 文件管理能力 |
+| `JLGlassesBigDataFunc` | 大数据能力 |
+| `JLGlassesAIFunc` | AI 能力 |
+| `JLGlassesChipInfo` | 芯片信息 |
+| `JLConfigPtl` | 配置回调协议 |
+
+---
+
+## 2.24.3 查询接口
+
+```objc
+/// 单例
++ (instancetype)share;
+
+/// 自动识别设备类型
+- (void)deviceConfigGet:(JL_ManagerM *)manager result:(JLConfigBasicRsp)result;
+
+/// 智能眼镜配置
+- (void)deviceAIGlassesGetConfig:(JL_ManagerM *)manager result:(JLConfigAIGlassesRsp)result;
+
+/// 按 UUID 取缓存
+- (JLDeviceConfigAIGlasses *_Nullable)deviceGetAIGlassesConfigWithUUID:(NSString *)uuidStr;
+
+/// 是否已获取到真实配置
+- (BOOL)deviceHasConfigWithUUID:(NSString *)uuidStr type:(JLDeviceConfigType)type;
+
+/// 按类型取缓存，未获取到返回 nil
+- (JLDeviceConfigBasic *_Nullable)deviceGetConfigWithUUID:(NSString *)uuidStr type:(JLDeviceConfigType)type;
+```
+
+配置类型：
+
+```objc
+typedef NS_ENUM(uint8_t, JLDeviceConfigType) {
+    JLDeviceConfigTypeWatch = 0,
+    JLDeviceConfigTypeTws = 1,
+    JLDeviceConfigTypeSoundBox = 2,
+    JLDeviceConfigTypeDongle = 3,
+    JLDeviceConfigTypeAIGlasses = 4,
+};
+```
+
+---
+
+## 2.24.4 智能眼镜能力位
+
+### TWS
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持 TWS（前置条件） |
+| `supportRename` | 是否支持改设备名 |
+| `supportFactoryReset` | 是否支持恢复出厂 |
+
+### 翻译
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持翻译 |
+| `useA2DP` | 是否 A2DP 播报 |
+| `supportOpusStereo` | 通话翻译 Opus 立体声 |
+| `sendAudioWithText` | 音视频翻译是否同时下发音频 |
+| `supportSimultaneous` | 是否支持同声翻译 |
+
+### 视频
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持视频（前置条件） |
+| `supportPhoto` | 拍照 |
+| `supportRecord` | 录像 |
+| `supportStreamMedia` | 流媒体 |
+
+### 音频
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持音频（前置条件） |
+| `supportEQ` | 音效调节 |
+| `supportRecord` | 录音 |
+| `supportKaraoke` | 魔音/卡拉 OK |
+| `supportANC` | 降噪 |
+| `supportHearingAssist` | 辅听 |
+| `supportAutoANC` | 自适应 ANC |
+| `supportSmartPickFree` | 智能免摘 |
+| `supportSceneNoiseReduction` | 场景降噪 |
+| `supportWindNoiseDetection` | 风噪检测 |
+| `supportVocalBoost` | 人声增强 |
+| `supportMultiSceneTuning` | 多场景调音 |
+| `supportRecordFile` | 录音文件 |
+
+### 文件管理
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持文件管理 |
+| `supportFileBrowse` | 文件浏览 |
+| `supportReadLrc` | 读取 LRC |
+| `supportLargeFileTransfer` | 大文件传输 |
+| `supportSmallFileTransfer` | 小文件传输 |
+| `supportResourceUpdate` | 资源更新 |
+| `supportReplaceTipsVoice` | 提示音替换 |
+
+### 大数据
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持大数据 |
+| `supportReadDeviceDesc` | 读取设备描述 |
+
+### AI
+
+| 字段 | 说明 |
+|------|------|
+| `supported` | 是否支持 AI（前置条件） |
+| `supportCloud` | AI 云服务 |
+| `supportDial` | AI 表盘 |
+| `supportChat` | AI 对话 |
+
+---
+
+## 2.24.5 使用示例
+
+```objc
+JLModel_Device *model = [manager getDeviceModel];
+if (model.isSupportDevConfigInfo) {
+    [[JLDeviceConfig share] deviceAIGlassesGetConfig:manager
+                                              result:^(JL_CMDStatus status,
+                                                       uint8_t sn,
+                                                       JLDeviceConfigAIGlasses *config) {
+        if (status == JL_CMDStatusSuccess && config) {
+            if (config.aiFunc.supported && config.aiFunc.supportChat) {
+                // 启用 AI 对话入口
+            }
+        }
+    }];
+}
+```
+
+Swift：
+
+```swift
+if manager.getDeviceModel().isSupportDevConfigInfo {
+    JLDeviceConfig.share().deviceAIGlassesGet(manager) { status, _, config in
+        guard status == .success, let config else { return }
+        let canChat = config.aiFunc?.supported == true && config.aiFunc?.supportChat == true
+    }
+}
+```
+
+> Swift 侧方法名可能因 Clang 导入规则省略 `Config` 后缀，以实际编译结果为准。
+
+---
+
+## 2.24.6 回调协议
+
+```objc
+@protocol JLConfigPtl <NSObject>
+@optional
+- (void)deviceConfigWith:(JLDeviceConfigModel *)configModel;
+- (void)deviceTwsConfigWith:(JLDeviceConfigTws *)configModel;
+- (void)deviceSoundBoxConfigWith:(JLDeviceConfigSoundBox *)configModel;
+- (void)deviceAuracastConfigWith:(JLDeviceConfigDongle *)configModel;
+- (void)deviceAIGlassesConfigWith:(JLDeviceConfigAIGlasses *)configModel;
+@end
+```
+
+注册：
+
+```objc
+[JLDeviceConfig share].delegate = self;
+```
+
+多设备场景用 `mbleIdentifyStr` 区分设备。
+
+---
+
+## 2.24.7 注意事项
+
+1. 查询前必须先完成 `cmdTargetFeatureResult` 与 `cmdGetSystemInfo`。
+2. 配置按 UUID 缓存，多设备必须使用带 UUID 的查询接口。
+3. `deviceGetAIGlassesConfigWithUUID:` 可能返回空对象，真实性用 `deviceHasConfigWithUUID:type:` 判断。
+4. 配置未返回时，入口可按“放行 + 命令回包兜底”处理，避免误拒设备请求。
+5. 能力位是**前置条件 + 子能力**两级判断，不能只看子能力。
+
+---
+
+## 2.24.8 相关文档
+
+- [2.1 设备信息与系统信息](cmd_system_device_info.md)
+- [2.3 设备音乐控制](cmd_device_media_controller.md)
+- [2.4 均衡器调试](cmd_device_eq.md)

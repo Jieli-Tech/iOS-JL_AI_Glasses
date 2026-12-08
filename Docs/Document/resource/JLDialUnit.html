@@ -1,0 +1,424 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6. 存储与表盘库 (JLDialUnit) &mdash; 杰理之家（iOS）SDK 说明 1.15.0 文档</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="https://doc.zh-jieli.com/Apps/static/css/custom.css" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=c021dca2"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/translations.js?v=540d3cec"></script>
+      <script src="https://doc.zh-jieli.com/Apps/static/js/custom.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../genindex.html" />
+    <link rel="search" title="搜索" href="../search.html" />
+    <link rel="next" title="测试调试" href="../Other/debug.html" />
+    <link rel="prev" title="5. 音频处理框架 (JLAudioUnitKit)" href="JLAudioUnitKit.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">开发框架</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../Framework/framework.html">SDK架构</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开发说明</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../Development/import_desc.html">1. 接入流程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/index.html">2.功能模块开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_system_device_info.html">2.1. 设备信息与系统信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_volume.html">2.2. 音量控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_media_controller.html">2.3 设备音乐控制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_eq.html">2.4 均衡器调试功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_alarm.html">2.5 闹钟功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_linein.html">2.6 外接设备控制功能（LineIn）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_fm.html">2.7 FM 控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_light.html">2.8 灯光控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_id3.html">2.9 ID3 信息控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_tws.html">2.10 TWS 耳机功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_soundcard.html">2.11 声卡功能配置</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_find.html">2.12 查找设备功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_custom.html">2.13 用户自定义命令功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_ota.html">2.14 OTA 升级功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_tips_voice.html">2.15 设备提示音替换</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_screen.html">2.16 彩屏充电仓功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_spdif.html">2.17 SPDIF/PC 模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_pc_server.html">2.18 PC 从机模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_record.html">2.19 设备录音传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_file_transport.html">2.20 普通文件传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_dial_transport.html">2.21  表盘文件（资源文件）传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_popup.html">2.22 弹窗逻辑接口使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_pid_vid.html">2.23 PID/VID 设备产品图与配置接口</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_config.html">2.24 设备能力配置（JLDeviceConfig）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_ai_chat.html">2.25 AI 对话（JLAIChatManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_dev_audio.html">2.26 设备实时录音（JLDevAudioManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/browse_desc.html">3. 目录浏览</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/translation_desc.html">4. 翻译传输功能使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/auracast_desc.html">5. Auracast 设备广播与发射设置交互</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/gatt_over_edr_desc.html">6. GATT Over Edr 连接</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/JLStreamTransfer.html">7. 流媒体传输(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/av_control_desc.html">8. 音视频控制（拍照 / 录像 / 录音）</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程介绍</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">1. SDK开发包介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html#id1">2. 功能实现参考</a></li>
+<li class="toctree-l1"><a class="reference internal" href="JLBmpConvertKit.html">3. 资源处理框架 (JLBmpConvertKit)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="JLVideoTool.html">4. 图片处理与视频编码工具库 (JLVideoTool)<span class="xref std std-ref">🌟BETA🌟</span></a></li>
+<li class="toctree-l1"><a class="reference internal" href="JLAudioUnitKit.html">5. 音频处理框架 (JLAudioUnitKit)</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">6. 存储与表盘库 (JLDialUnit)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">6.1 框架简介</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">6.2 初始化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">6.3 存储空间</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#flash">6.3.1 Flash 信息</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id4">6.3.2 剩余空间</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id5">6.4 文件列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id6">6.5 上传与删除</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id7">上传</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id8">删除</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id9">6.6 表盘操作</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id10">6.7 Flash 底层操作</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id11">6.8 注意事项</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id12">6.9 相关文档</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../Other/debug.html">测试调试</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Other/faq.html">常见问题（FAQ）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Other/AccessorySetupKit.html">AccessorySetupKit 接入指南(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Other/version.html">发布记录</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Other/openSourceCommunity.html">开源社区</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">杰理之家（iOS）SDK 说明</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">6. 存储与表盘库 (JLDialUnit)</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section class="tex2jax_ignore mathjax_ignore" id="jldialunit">
+<h1>6. 存储与表盘库 (JLDialUnit)<a class="headerlink" href="#jldialunit" title="链接到此标题。"></a></h1>
+<section id="id1">
+<h2>6.1 框架简介<a class="headerlink" href="#id1" title="链接到此标题。"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">JLDialUnit.xcframework</span></code> 面向带存储分区的设备，提供：</p>
+<ul class="simple">
+<li><p>文件列表、上传、删除；</p></li>
+<li><p>剩余空间查询；</p></li>
+<li><p>Flash 信息与底层操作；</p></li>
+<li><p>表盘查询、切换、背景设置。</p></li>
+</ul>
+<p>依赖 <code class="docutils literal notranslate"><span class="pre">JL_BLEKit</span></code>、<code class="docutils literal notranslate"><span class="pre">JLLogHelper</span></code>、<code class="docutils literal notranslate"><span class="pre">JL_HashPair</span></code>。</p>
+</section>
+<hr class="docutils" />
+<section id="id2">
+<h2>6.2 初始化<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="n">JLDialUnitMgr</span><span class="w"> </span><span class="o">*</span><span class="n">mgr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[[</span><span class="n">JLDialUnitMgr</span><span class="w"> </span><span class="n">alloc</span><span class="p">]</span><span class="w"> </span><span class="n">initWithManager</span><span class="o">:</span><span class="n">manager</span>
+<span class="w">                                                </span><span class="nl">completion</span><span class="p">:</span><span class="o">^</span><span class="p">(</span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c1">// 初始化结果</span>
+<span class="p">}];</span>
+</pre></div>
+</div>
+<p>属性：</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>属性</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">fileArray</span></code></p></td>
+<td><p>设备文件列表</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">currentFlaghOpMgr</span></code></p></td>
+<td><p>当前 Flash 操作对象</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">currentFileSource</span></code></p></td>
+<td><p>当前表盘</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">currentBackground</span></code></p></td>
+<td><p>当前表盘背景</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<hr class="docutils" />
+<section id="id3">
+<h2>6.3 存储空间<a class="headerlink" href="#id3" title="链接到此标题。"></a></h2>
+<section id="flash">
+<h3>6.3.1 Flash 信息<a class="headerlink" href="#flash" title="链接到此标题。"></a></h3>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">flashGetInfoMode:</span><span class="p">(</span><span class="n">JL_ManagerM</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">managerM</span>
+<span class="w">                  </span><span class="nl">Result</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="n">JLModel_Flash</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="w"> </span><span class="n">model</span><span class="p">,</span>
+<span class="w">                                   </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="n">result</span><span class="p">;</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">JLModel_Flash</span></code>：</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashSize</span></code></p></td>
+<td><p>Flash 总大小</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mFatfsSize</span></code></p></td>
+<td><p>FAT 系统大小</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashType</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">FATFS</span></code> / <code class="docutils literal notranslate"><span class="pre">RCSP</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashStatus</span></code></p></td>
+<td><p>0 正常 / 1 异常</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashVersion</span></code></p></td>
+<td><p>版本</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashReadMtu</span></code> / <code class="docutils literal notranslate"><span class="pre">mFlashWriteMtu</span></code></p></td>
+<td><p>读写 MTU</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mFlashCluster</span></code></p></td>
+<td><p>扇区大小</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mScreenWidth</span></code> / <code class="docutils literal notranslate"><span class="pre">mScreenHeight</span></code></p></td>
+<td><p>屏幕尺寸</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id4">
+<h3>6.3.2 剩余空间<a class="headerlink" href="#id4" title="链接到此标题。"></a></h3>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">getRemainingSpace:</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">int</span><span class="w"> </span><span class="n">freeSize</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="nv">completion</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">getFlashRemainingSpace:</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">int</span><span class="w"> </span><span class="n">freeSize</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="nv">completion</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>示例：</p>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="n">mgr</span><span class="p">.</span><span class="n">currentFlaghOpMgr</span><span class="w"> </span><span class="n">flashGetInfoMode</span><span class="o">:</span><span class="n">manager</span>
+<span class="w">                                 </span><span class="nl">Result</span><span class="p">:</span><span class="o">^</span><span class="p">(</span><span class="n">JLModel_Flash</span><span class="w"> </span><span class="o">*</span><span class="n">model</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">error</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="n">model</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="kt">uint64_t</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">model</span><span class="p">.</span><span class="n">mFlashSize</span><span class="p">;</span>
+<span class="w">    </span><span class="p">[</span><span class="n">mgr</span><span class="w"> </span><span class="n">getRemainingSpace</span><span class="o">:^</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">freeSize</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">uint64_t</span><span class="w"> </span><span class="n">free</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">freeSize</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">uint64_t</span><span class="w"> </span><span class="n">used</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">free</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">free</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="c1">// 展示总/已用/剩余</span>
+<span class="w">    </span><span class="p">}];</span>
+<span class="p">}];</span>
+</pre></div>
+</div>
+</section>
+</section>
+<hr class="docutils" />
+<section id="id5">
+<h2>6.4 文件列表<a class="headerlink" href="#id5" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">getFileList:</span><span class="p">(</span><span class="n">JL_CardType</span><span class="p">)</span><span class="nv">cardType</span>
+<span class="w">              </span><span class="nl">count</span><span class="p">:(</span><span class="n">NSInteger</span><span class="p">)</span><span class="nv">count</span>
+<span class="w">         </span><span class="nl">completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="bp">NSArray</span><span class="o">&lt;</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*&gt;</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">,</span>
+<span class="w">                              </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="n">completion</span><span class="p">;</span>
+
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">cleanFileList</span><span class="p">;</span>
+
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">updateFileSources:</span><span class="p">(</span><span class="bp">NSArray</span><span class="o">&lt;</span><span class="n">JLModel_File</span><span class="w"> </span><span class="o">*&gt;</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">fileSources</span>
+<span class="w">               </span><span class="nl">completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="bp">NSArray</span><span class="o">&lt;</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*&gt;</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">,</span>
+<span class="w">                                    </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="n">completion</span><span class="p">;</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>返回值为累计数量；</p></li>
+<li><p>切换卡或重新进入页面时先 <code class="docutils literal notranslate"><span class="pre">cleanFileList</span></code>；</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JLDialSourceModel</span></code> 包含文件路径、簇号、大小等。</p></li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="id6">
+<h2>6.5 上传与删除<a class="headerlink" href="#id6" title="链接到此标题。"></a></h2>
+<section id="id7">
+<h3>上传<a class="headerlink" href="#id7" title="链接到此标题。"></a></h3>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">updateFileToDevice:</span><span class="p">(</span><span class="n">JL_FileHandleType</span><span class="p">)</span><span class="nv">fileHandleType</span>
+<span class="w">                      </span><span class="nl">Data</span><span class="p">:(</span><span class="bp">NSData</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">fileData</span>
+<span class="w">                  </span><span class="nl">FilePath</span><span class="p">:(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">filePath</span>
+<span class="w">                </span><span class="nl">completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">int</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">progress</span><span class="p">,</span>
+<span class="w">                                     </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="n">completion</span><span class="p">;</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">state</span></code>：<code class="docutils literal notranslate"><span class="pre">0</span></code> 成功 / <code class="docutils literal notranslate"><span class="pre">1</span></code> 传输中 / <code class="docutils literal notranslate"><span class="pre">-1</span></code> 失败；<code class="docutils literal notranslate"><span class="pre">progress</span></code> 为 0~100。</p>
+</section>
+<section id="id8">
+<h3>删除<a class="headerlink" href="#id8" title="链接到此标题。"></a></h3>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deleteFile:</span><span class="p">(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">filePath</span>
+<span class="w">       </span><span class="nl">getFileList</span><span class="p">:(</span><span class="kt">BOOL</span><span class="p">)</span><span class="nv">isGet</span>
+<span class="w">        </span><span class="nl">Completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">BOOL</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="nv">resultCompletion</span><span class="p">;</span>
+
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deleteFiles:</span><span class="p">(</span><span class="bp">NSArray</span><span class="o">&lt;</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*&gt;</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">filePathList</span>
+<span class="w">         </span><span class="nl">Completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">BOOL</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="w"> </span><span class="n">error</span><span class="p">))</span><span class="nv">resultCompletion</span><span class="p">;</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p>批量删除只回调一次；删除后按 <code class="docutils literal notranslate"><span class="pre">getFileList</span></code> 决定是否自动刷新。</p>
+</div></blockquote>
+</section>
+</section>
+<hr class="docutils" />
+<section id="id9">
+<h2>6.6 表盘操作<a class="headerlink" href="#id9" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">dialGetCurrent:</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="nv">completion</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">dialSetCurrent:</span><span class="p">(</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">model</span>
+<span class="w">            </span><span class="nl">Completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">BOOL</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="nv">resultCompletion</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">dialActiveCustomBackground:</span><span class="p">(</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">model</span>
+<span class="w">                        </span><span class="nl">Completion</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">BOOL</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="nv">resultCompletion</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">dialResetCustomBackground:</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="kt">BOOL</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="nv">resultCompletion</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">dialGetDial:</span><span class="p">(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">path</span>
+<span class="w">     </span><span class="nl">BackgroundInfo</span><span class="p">:(</span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">^</span><span class="p">)(</span><span class="n">JLDialSourceModel</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">,</span>
+<span class="w">                              </span><span class="bp">NSError</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">))</span><span class="n">resultCompletion</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>AI 眼镜当前不涉及表盘，保留给带显示能力的设备。</p>
+</section>
+<hr class="docutils" />
+<section id="id10">
+<h2>6.7 Flash 底层操作<a class="headerlink" href="#id10" title="链接到此标题。"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">JLFlashOpMgr</span></code>（<code class="docutils literal notranslate"><span class="pre">currentFlaghOpMgr</span></code>）提供：</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>方法</p></th>
+<th class="head"><p>用途</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">flashGetInfoMode:Result:</span></code></p></td>
+<td><p>Flash 信息</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">flashGetRemainingSpace:</span></code></p></td>
+<td><p>剩余空间</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">flashGetFileInfo:</span></code></p></td>
+<td><p>文件信息</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">flashGetResourceSpace:</span></code></p></td>
+<td><p>资源空间</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">flashWriteData:Offset:Data:IsLast:Result:</span></code></p></td>
+<td><p>写数据</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">flashInsertFile:...</span></code></p></td>
+<td><p>插入文件</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">flashDeleteFile:...</span></code></p></td>
+<td><p>删除</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">flashEraseData:...</span></code></p></td>
+<td><p>擦除</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">flashRestoreSystem:</span></code></p></td>
+<td><p>恢复系统</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">flashSetUpgradeFlag:</span></code></p></td>
+<td><p>升级标记</p></td>
+</tr>
+</tbody>
+</table>
+<p>业务层优先使用 <code class="docutils literal notranslate"><span class="pre">JLDialUnitMgr</span></code> 封装，避免直接操作 Flash。</p>
+</section>
+<hr class="docutils" />
+<section id="id11">
+<h2>6.8 注意事项<a class="headerlink" href="#id11" title="链接到此标题。"></a></h2>
+<ol class="arabic simple">
+<li><p>容量单位为字节，展示前换算；</p></li>
+<li><p>剩余空间为 0 时先重试，设备可能未挂载；</p></li>
+<li><p>上传前检查空间；</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JLDialUnitMgr</span></code> 绑定单设备，切换设备需重建；</p></li>
+<li><p>删除/格式化后清理本地缓存；</p></li>
+<li><p>不要与 <code class="docutils literal notranslate"><span class="pre">JL_FileManager</span></code> 的目录缓存混用。</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="id12">
+<h2>6.9 相关文档<a class="headerlink" href="#id12" title="链接到此标题。"></a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="../Development/browse_desc.html"><span class="std std-doc">3. 目录浏览</span></a></p></li>
+<li><p><a class="reference internal" href="../Development/function/cmd_device_dial_transport.html"><span class="std std-doc">2.21 表盘文件传输</span></a></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="JLAudioUnitKit.html" class="btn btn-neutral float-left" title="5. 音频处理框架 (JLAudioUnitKit)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="../Other/debug.html" class="btn btn-neutral float-right" title="测试调试" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2026, 珠海市杰理科技股份有限公司。
+      <span class="lastupdated">最后更新于 12月 08, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

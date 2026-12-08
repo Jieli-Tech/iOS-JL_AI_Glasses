@@ -1,0 +1,210 @@
+# 发布记录
+
+> **重要提示**
+> 请根据 SDK 版本来确认修改内容
+
+## 版本历史
+
+| 版本 | 更新日期 | 描述 |
+|------|----------|------|
+| V1.15.0 | 2026/11/09 | [V1.15.0 发布记录](#杰理之家-sdk_ios_v1150) |
+| V1.14.0 | 2026/01/27 | [V1.14.0 发布记录](#杰理之家-sdk_ios_v1140) |
+| V1.13.0 | 2025/07/18 | [V1.13.0 发布记录](#杰理之家-sdk_ios_v1130) |
+| V1.12.0 | 2024/06/28 | - |
+
+---
+
+## 1. 等级说明
+
+- **A类**: 问题修复，客户必须修复
+- **B类**: 性能优化，客户可选择修复
+- **C类**: 功能增加，客户可选择修复
+
+---
+
+## 2. 发布记录
+
+### 杰理之家 SDK_IOS_V1.15.0
+
+#### 补丁描述
+
+- **日期**: 2026/11/09
+- **SDK 版本**: V1.15.0
+- **说明**: 本记录为 V1.15.0 发布记录，汇总其相对 V1.14.0 的**对外接口变化**及在开发文档中的同步情况；
+  未涉及的模块（EQ、灯光、FM、闹钟、声卡、表盘等）接口未变动，文档保持原样。
+
+#### 补丁等级
+
+**C**
+
+#### 修改内容
+
+**1. 环境与接入**
+
+- 最低系统版本由 iOS 10.0 调整为 **iOS 15.0**；Xcode 建议 15.0 及以上（见《1. 接入流程》）
+- 新增可选依赖库 `IMGKit`（随 `JLBmpConvertKit` 导入）与 `JLVideoTool`（JPEG 编解码 / JPEG→H264）
+- `JL_BLEMultiple.BLE_PAIR_ENABLE` / `pairKey` 弃用，改用 `authEnable` / `authKey`
+
+**2. 连接与设备管理**
+
+- 新增 `refreshSystemAttDevices`：主动刷新系统当前已连接的 BLE / GATT Over BR/EDR 设备列表
+- 新增 GATT Over BR/EDR 链路恢复后的自动补发连接（约 500ms 等待，每连接周期一次，不计入连接超时）
+- 修复设备改名后回连仍显示旧名的问题（改名结果优先于广播名）
+- 补充 `scanContinue` / `scanStop` / `connectingEntity` / `getEntityWithSearchUUID:SearchStatus:Result:` 等接口说明
+
+**3. 翻译**
+
+- 新增 BLE 发送流控接口：`translatQueueCanSendNow:`（出队前询问发送窗口，50ms 轮询）
+- 新增缓存额度接口：`continueSendByDeviceNotify:cacheSize:`（设备主动推送，权威值）、
+  `continueSendByQueryResponse:cacheSize:`（查询应答，需扣减已发送字节）
+- 新增 `translateNoteCacheInfo:cacheSize:fromManager:`：主从双链路缓存隔离
+- 新增只读属性 `slaveManager`（从机命令管理器）、`isSlaveReconnecting`（从机自动回连状态）、
+  `JLTranslateCentralManager.isReconnectingSlave`
+- 明确 `maxMtu` 语义为单包 payload 上限，并按编码帧（OPUS 40 / JLA_V2 42 字节）对齐切包
+
+**4. 设备信息与音量**
+
+- 设备模型新增/补充 `pcSlaveUSBOnline`、`usbVid`、`usbPid`、`isBatteryCharging`、`mediaVol`、`callVol`、
+  `typeSupport`、`customizeInfo`、`isSupportGOE`、`isUseGOE`、`isSupportMultiChannelVolume` 说明
+- 新增 `JL_SystemVolume.supportMultiChannelVolume` 与 `cmdSetMediaVolume:Result:` / `cmdSetCallVolume:Result:`
+- 补充 `JLModel_Device.cleanMe` / `deviceInfoData:` / `deviceModeInfoData:` 说明
+
+**5. OTA**
+
+- 新增 `otaTransportType`（BLE / SPP / HID 通道）与 `bleOnly` 属性说明，支持 HID 方式升级
+- 标注 `setOTARelink:` 仅供内部使用（已弃用）
+- 新增《2.14.8.4 单备份为什么必须回连》：说明只有单备份需要回连的原因、
+  9 / 252 / 254 三种回连回调与续传纪律
+- OTA 排障内容（结果码十进制 ↔ 十六进制对照、单备份回连、失败分阶段分析、自查清单、求助材料）
+  统一迁移到《常见问题（FAQ）》第 5 章，OTA 章节只保留结论与链接，避免两处维护
+
+**6. TWS**
+
+- 补充 `JL_TwsManager` 只读属性表：`linkTime`、`earEntryDection`、`deviceLanguage`、`ancModels`、
+  `mAncModeCurrent`、`headSetInfoDict`、`supports`、`electricity` 等
+
+**7. 音视频控制与目录浏览**
+
+- `JLAVControlManager` 新增多订阅者（`addDelegate:` / `removeDelegate:`）与共享实例 `sharedManagerWithManager:`
+- `JL_FileManager` 新增目录增量刷新与指定目录缓存清理（详见《3. 目录浏览》）
+
+**8. 图像转换**
+
+- `JLBmpConvertKit` 芯片适配由「380N」统一更名为「681N」（`JLBmpConvertType681N_IMAGE`，取值仍为 `10`），
+  `IMGKit` 同步更新
+
+#### 文档结构
+
+- **新增《常见问题（FAQ）》**（`Other/faq.md`），共 7 章：连接与配对 / 设备信息与音量 / 翻译 /
+  文件与目录浏览 / OTA / 图像转换 / 问题反馈。
+  每条按「现象 → 原因 → 处理方式 → 相关接口」组织，并在标题标注引入或修复的版本。
+- **分工约定**：各接口章节的「注意事项」**保留在原页**，开发者不必跳页就能看到；
+  FAQ 只收录真实发生过、需要「现象 → 原因 → 处理」排查路径的问题，
+  正文用一行链接指过去，不重复展开。
+- 后续每次版本更新：新确认的问题**追加到 FAQ 对应分类末尾**，正文注意事项按需同步补充一句。
+
+#### 注意事项
+
+> ⚠️ **警告**
+> 1. V1.15.0 框架最低支持 iOS 15.0，仍需兼容更低系统的工程请继续使用 V1.14.x。
+> 2. 翻译队列新增的流控接口均为**可选实现**，未实现时行为与旧版本完全一致，存量代码无需改动。
+> 3. 设备信息、音量章节新增的是**字段与只读能力**，未改变既有接口签名。
+
+---
+
+### 杰理之家 SDK_IOS_V1.14.0
+
+#### 补丁描述
+
+- **日期**: 2026/01/27
+- **APP 版本**: V1.6.0
+- **SDK 版本**: V1.14.0
+- **说明**: 该 SDK 在 RCSP 协议基础上实现，需要配合对应功能 SDK 使用
+
+#### 补丁等级
+
+**C**
+
+#### 修改内容
+
+**1. 新增功能**
+
+- 增加 LE Audio 与 RCSP 并存功能
+- 增加 AI 翻译功能
+- 增加 Auracast Broadcast 功能
+- 增加 Gatt Over BR/EDR 连接方式的支持
+
+**2. 修复功能**
+
+- 修改彩屏仓本地资源
+
+#### 注意事项
+
+> ⚠️ **警告**
+> 1. 需保证设备连接成功后再初始化 JLTranslationManager 并下发配置参数。
+> 2. 需根据场景正确设置 JLTranslateSetMode（采样率/通道数/编码类型）。
+> 3. OPUS/JLA_V2 编解码与语音识别/翻译/TTS 需按示例接入第三方服务，并在合成后通过 trWriteAudio 写回设备。
+> 4. GATT Over BR/EDR 连接方式下，需在用户先在系统蓝牙搜索页面进行设备的 BR/EDR 连接，才可发现设备。
+
+---
+
+### 杰理之家 SDK_IOS_V1.13.0
+
+#### 补丁描述
+
+- **日期**: 2025/07/18
+- **APP 版本**: V1.5.0
+- **SDK 版本**: V1.13.0
+- **说明**: 该 SDK 在 RCSP 协议基础上实现，需要配合对应功能 SDK 使用
+- **适用芯片范围**: AC707N-SDK 和 JL701N-SDK、AC697N、AC696N、AC695N、AC692N
+
+| 芯片 | 版本 | 备注 |
+|------|------|------|
+| JL701N-SDK | V1.0.0_patch06 | - |
+| AC707N-SDK | V1.0.0_patch04 | - |
+| AC697N、AC696N、AC695N、AC692N 等 | ALL | - |
+
+#### 补丁等级
+
+**C**
+
+#### 修改内容
+
+**1. 新增彩屏充电仓功能**
+
+- 支持屏幕亮度设置/获取
+- 手电筒设置/获取
+- 支持屏幕保护程序设置/获取
+- 支持天气信息同步
+
+**2. 新增 SPDIF 同轴切换模式**
+
+**3. 新增 PC 从机模式**
+
+#### 注意事项
+
+> ⚠️ **警告**
+> 需要替换新的 SDK 开发，接口有增加，部分接口弃用，建议用新接口开发。
+
+#### SDK 功能概览
+
+1. 蓝牙连接部分
+2. 基础功能
+3. 音量控制功能
+4. 设备音乐控制
+5. 均衡器调试功能
+6. 时钟功能
+7. 外接设备控制功能
+8. FM 控制功能
+9. 灯光控制功能
+10. ID 信息控制功能
+11. TWS 功能
+12. 声卡功能配置
+13. 查找设备功能
+14. 用户自定义命令功能
+15. OTA 功能
+16. 目录浏览功能
+17. 彩屏充电仓功能
+18. SPDIF 模式
+19. PC 从机模式
+20. 翻译传输功能

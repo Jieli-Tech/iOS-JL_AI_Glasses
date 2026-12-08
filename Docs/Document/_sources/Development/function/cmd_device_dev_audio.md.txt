@@ -1,0 +1,241 @@
+# 2.26 设备实时录音（JLDevAudioManager）
+
+## 2.26.1 功能描述
+
+`JLDevAudioManager` 负责设备端实时录音（麦克风上行），用于：
+
+- AI 对话拾音；
+- 面对面翻译的设备侧音频；
+- 语音助手/唤醒后的实时音频；
+- 设备主动发起的录音请求。
+
+它与 [2.19 设备录音传输](cmd_device_record.md) 中的旧 `JL_SpeexManager` 是替代关系；后者已弃用。
+
+> 所属层：业务流程层 ｜ 前置阅读：[2.25 AI 对话](cmd_device_ai_chat.md)
+
+---
+
+## 2.26.2 初始化
+
+```objc
+/// 推荐：每个设备独立实例
+- (instancetype)initWithManager:(JL_ManagerM *_Nullable)manager;
+
+/// 兼容旧代码：单例
++ (JLDevAudioManager *)shareDevAudioManager:(id<JLDevAudioManagerDelegate>)delegate
+                                WithManager:(JL_ManagerM *)manager;
+```
+
+| 方式 | 适用 |
+|------|------|
+| `initWithManager:` | 多设备、AI 对话、翻译 |
+| `shareDevAudioManager:WithManager:` | 单设备旧代码 |
+
+> 多设备使用单例会串音，必须用独立实例。
+
+---
+
+## 2.26.3 代理
+
+```objc
+@protocol JLDevAudioManagerDelegate <NSObject>
+- (void)devAudioManager:(JLDevAudioManager *)manager Audio:(NSData *)data;
+- (void)devAudioManager:(JLDevAudioManager *)manager StartByDeviceWithParam:(JLRecordParams *)param;
+- (void)devAudioManager:(JLDevAudioManager *)manager StopByDeviceWithParam:(JLSpeechRecognition *)param;
+- (void)devAudioManager:(JLDevAudioManager *)manager Status:(JL_SpeakType)status;
+@end
+```
+
+| 回调 | 说明 |
+|------|------|
+| `Audio:` | 实时音频数据（OPUS/PCM 等） |
+| `StartByDeviceWithParam:` | 设备主动开始录音 |
+| `StopByDeviceWithParam:` | 设备主动结束录音 |
+| `Status:` | 录音状态变化 |
+
+---
+
+## 2.26.4 录音参数
+
+```objc
+@interface JLRecordParams : NSObject
+@property (assign) JL_SpeakDataType mDataType;
+@property (assign) JLSpeakDownReason mVadWay;
+@property (assign) JLRecordSampleRate mSampleRate;
+@property (strong) JLSpeechRecognition *speechRecognit;
+@end
+```
+
+`JL_SpeakDataType`：
+
+| 类型 | 说明 |
+|------|------|
+| `PCM` | 原始 PCM |
+| `SPEEX` | Speex |
+| `OPUS` | 推荐 |
+| `MSBC` | mSBC |
+| `JLA_V2` | 杰理压缩格式 |
+
+`JLRecordSampleRate`：
+
+| 类型 | 采样率 |
+|------|--------|
+| `JLRecordSampleRate8K` | 8000 |
+| `JLRecordSampleRate16K` | 16000 |
+
+`JLSpeechRecognition`：
+
+```objc
+@interface JLSpeechRecognition : NSObject
+@property (assign) BOOL sendText;    // 下发识别文本
+@property (assign) BOOL sendAIText;  // 下发 AI 文本
+@property (assign) BOOL needPlayTTS; // 播放 TTS
+@end
+```
+
+---
+
+## 2.26.5 控制接口
+
+```objc
+/// 当前录音状态
+- (JL_SpeakType)cmdCheckRecordStatus;
+
+/// 开始录音
+- (void)cmdStartRecord:(JL_ManagerM *)manager
+                Params:(JLRecordParams *)params
+                Result:(JL_CMD_RESPOND __nullable)result;
+
+/// 停止录音
+- (void)cmdStopRecord:(JL_ManagerM *)manager
+               Reason:(JLSpeakDownReason)reason
+               Result:(JL_CMD_RESPOND __nullable)result;
+
+/// 停止并携带语音助手配置
+- (void)cmdStopRecord:(JL_ManagerM *)manager
+               Reason:(JLSpeakDownReason)reason
+          SpeechHelper:(JLSpeechRecognition *)schr
+               Result:(JL_CMD_RESPOND __nullable)result;
+
+/// 设备主动发起时：同意/拒绝
+- (void)cmdAllowSpeak;
+- (void)cmdRejectSpeak;
+```
+
+---
+
+## 2.26.6 使用示例
+
+```objc
+JLDevAudioManager *audio = [[JLDevAudioManager alloc] initWithManager:manager];
+audio.delegate = self;
+
+JLRecordParams *params = [[JLRecordParams alloc] init];
+params.mDataType = JL_SpeakDataTypeOPUS;
+params.mSampleRate = JLRecordSampleRate16K;
+params.mVadWay = JLSpeakDownNormal;
+
+JLSpeechRecognition *speech = [[JLSpeechRecognition alloc] init];
+speech.sendText = YES;
+speech.sendAIText = YES;
+speech.needPlayTTS = YES;
+params.speechRecognit = speech;
+
+[audio cmdStartRecord:manager Params:params Result:^(JL_CMDStatus status,
+                                                     uint8_t sn,
+                                                     NSData *data) {
+    // 命令结果
+}];
+```
+
+停止：
+
+```objc
+[audio cmdStopRecord:manager Reason:JLSpeakDownNormal Result:nil];
+```
+
+---
+
+## 2.26.7 设备主动录音
+
+```mermaid
+sequenceDiagram
+    participant Dev as 设备
+    participant SDK as JLDevAudioManager
+    participant App
+
+    Dev->>SDK: 开始录音
+    SDK->>App: StartByDeviceWithParam
+    App->>SDK: cmdAllowSpeak / cmdRejectSpeak
+    Dev->>SDK: 实时音频
+    SDK->>App: Audio
+    Dev->>SDK: 结束录音
+    SDK->>App: StopByDeviceWithParam
+    SDK->>App: Status(.done)
+```
+
+规则：
+
+1. 收到 `StartByDeviceWithParam` 后必须调用 `cmdAllowSpeak` 或 `cmdRejectSpeak`；
+2. 允许后设备才播放提示音并开始上行；
+3. 不要重复调用 `cmdStartRecord`；
+4. 状态以 `Status:` 回调收敛。
+
+---
+
+## 2.26.8 音频处理
+
+设备音频通常是 **无头 OPUS**：
+
+```objc
+JLOpusDecoder *decoder = [[JLOpusDecoder alloc] initDecoder:[JLOpusFormat defaultFormats]
+                                                   delegate:self];
+[decoder opusDecoderInputData:data];
+```
+
+输出 PCM 后：
+
+- AI 对话：送 ASR；
+- 面对面翻译：送翻译服务/字幕；
+- 本地播放：`JLAudioUnitPlayer`。
+
+音频编解码与播放见 [5. 音频与视频工具库](../../resource/JLAudioUnitKit.md)。
+
+---
+
+## 2.26.9 状态
+
+`JL_SpeakType`：
+
+| 状态 | 说明 |
+|------|------|
+| `Do` | 开始录音 |
+| `Done` | 结束录音 |
+| `Doing` | 正在录音 |
+| `DoneFail` | 结束失败 |
+
+`JLSpeakDownReason`：
+
+| 原因 | 说明 |
+|------|------|
+| `JLSpeakDownNormal` | 正常结束 |
+| `JLSpeakDownByDevice` | 设备取消 |
+
+---
+
+## 2.26.10 注意事项
+
+1. **一设备一实例**，避免多设备串音。
+2. `OPUS + 16K` 是 AI 对话/翻译推荐组合。
+3. 设备主动开麦时不要重复下发开始命令。
+4. 停止后释放解码器与 ASR 会话。
+5. 录音与设备录音文件（`JLAVControlManager`）不是同一通道，不要混用。
+6. 断开设备时置空 delegate，防止回调持有已释放对象。
+
+---
+
+## 2.26.11 相关文档
+
+- [2.19 设备录音传输](cmd_device_record.md)
+- [2.25 AI 对话](cmd_device_ai_chat.md)
+- [4. 翻译传输功能](../translation_desc.md)

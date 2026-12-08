@@ -1,0 +1,464 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>发布记录 &mdash; 杰理之家（iOS）SDK 说明 1.15.0 文档</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="https://doc.zh-jieli.com/Apps/static/css/custom.css" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=c021dca2"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/translations.js?v=540d3cec"></script>
+      <script src="https://doc.zh-jieli.com/Apps/static/js/custom.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../genindex.html" />
+    <link rel="search" title="搜索" href="../search.html" />
+    <link rel="next" title="开源社区" href="openSourceCommunity.html" />
+    <link rel="prev" title="AccessorySetupKit 接入指南(🌟BETA🌟)" href="AccessorySetupKit.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">开发框架</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../Framework/framework.html">SDK架构</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开发说明</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../Development/import_desc.html">1. 接入流程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/index.html">2.功能模块开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_system_device_info.html">2.1. 设备信息与系统信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_volume.html">2.2. 音量控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_media_controller.html">2.3 设备音乐控制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_eq.html">2.4 均衡器调试功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_alarm.html">2.5 闹钟功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_linein.html">2.6 外接设备控制功能（LineIn）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_fm.html">2.7 FM 控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_light.html">2.8 灯光控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_id3.html">2.9 ID3 信息控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_tws.html">2.10 TWS 耳机功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_soundcard.html">2.11 声卡功能配置</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_find.html">2.12 查找设备功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_custom.html">2.13 用户自定义命令功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_ota.html">2.14 OTA 升级功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_tips_voice.html">2.15 设备提示音替换</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_screen.html">2.16 彩屏充电仓功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_spdif.html">2.17 SPDIF/PC 模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_pc_server.html">2.18 PC 从机模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_record.html">2.19 设备录音传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_file_transport.html">2.20 普通文件传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_dial_transport.html">2.21  表盘文件（资源文件）传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_popup.html">2.22 弹窗逻辑接口使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_pid_vid.html">2.23 PID/VID 设备产品图与配置接口</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_config.html">2.24 设备能力配置（JLDeviceConfig）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_ai_chat.html">2.25 AI 对话（JLAIChatManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/function/cmd_device_dev_audio.html">2.26 设备实时录音（JLDevAudioManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/browse_desc.html">3. 目录浏览</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/translation_desc.html">4. 翻译传输功能使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/auracast_desc.html">5. Auracast 设备广播与发射设置交互</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/gatt_over_edr_desc.html">6. GATT Over Edr 连接</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/JLStreamTransfer.html">7. 流媒体传输(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Development/av_control_desc.html">8. 音视频控制（拍照 / 录像 / 录音）</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程介绍</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../resource/index.html">1. SDK开发包介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../resource/index.html#id1">2. 功能实现参考</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../resource/JLBmpConvertKit.html">3. 资源处理框架 (JLBmpConvertKit)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../resource/JLVideoTool.html">4. 图片处理与视频编码工具库 (JLVideoTool)<span class="xref std std-ref">🌟BETA🌟</span></a></li>
+<li class="toctree-l1"><a class="reference internal" href="../resource/JLAudioUnitKit.html">5. 音频处理框架 (JLAudioUnitKit)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../resource/JLDialUnit.html">6. 存储与表盘库 (JLDialUnit)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="debug.html">测试调试</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html">常见问题（FAQ）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="AccessorySetupKit.html">AccessorySetupKit 接入指南(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">发布记录</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id2">版本历史</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">1. 等级说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">2. 发布记录</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#sdk-ios-v1-15-0">杰理之家 SDK_IOS_V1.15.0</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id5">补丁描述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id6">补丁等级</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id7">修改内容</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id8">文档结构</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id9">注意事项</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#sdk-ios-v1-14-0">杰理之家 SDK_IOS_V1.14.0</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id10">补丁描述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id11">补丁等级</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id12">修改内容</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id13">注意事项</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#sdk-ios-v1-13-0">杰理之家 SDK_IOS_V1.13.0</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id14">补丁描述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id15">补丁等级</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id16">修改内容</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id17">注意事项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#sdk">SDK 功能概览</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="openSourceCommunity.html">开源社区</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">杰理之家（iOS）SDK 说明</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">发布记录</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>发布记录<a class="headerlink" href="#id1" title="链接到此标题。"></a></h1>
+<blockquote>
+<div><p><strong>重要提示</strong>
+请根据 SDK 版本来确认修改内容</p>
+</div></blockquote>
+<section id="id2">
+<h2>版本历史<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>版本</p></th>
+<th class="head"><p>更新日期</p></th>
+<th class="head"><p>描述</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>V1.15.0</p></td>
+<td><p>2026/11/09</p></td>
+<td><p><a class="reference internal" href="#sdk-ios-v1-15-0">V1.15.0 发布记录</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>V1.14.0</p></td>
+<td><p>2026/01/27</p></td>
+<td><p><a class="reference internal" href="#sdk-ios-v1-14-0">V1.14.0 发布记录</a></p></td>
+</tr>
+<tr class="row-even"><td><p>V1.13.0</p></td>
+<td><p>2025/07/18</p></td>
+<td><p><a class="reference internal" href="#sdk-ios-v1-13-0">V1.13.0 发布记录</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>V1.12.0</p></td>
+<td><p>2024/06/28</p></td>
+<td><p>-</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<hr class="docutils" />
+<section id="id3">
+<h2>1. 等级说明<a class="headerlink" href="#id3" title="链接到此标题。"></a></h2>
+<ul class="simple">
+<li><p><strong>A类</strong>: 问题修复，客户必须修复</p></li>
+<li><p><strong>B类</strong>: 性能优化，客户可选择修复</p></li>
+<li><p><strong>C类</strong>: 功能增加，客户可选择修复</p></li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="id4">
+<h2>2. 发布记录<a class="headerlink" href="#id4" title="链接到此标题。"></a></h2>
+<section id="sdk-ios-v1-15-0">
+<h3>杰理之家 SDK_IOS_V1.15.0<a class="headerlink" href="#sdk-ios-v1-15-0" title="链接到此标题。"></a></h3>
+<section id="id5">
+<h4>补丁描述<a class="headerlink" href="#id5" title="链接到此标题。"></a></h4>
+<ul class="simple">
+<li><p><strong>日期</strong>: 2026/11/09</p></li>
+<li><p><strong>SDK 版本</strong>: V1.15.0</p></li>
+<li><p><strong>说明</strong>: 本记录为 V1.15.0 发布记录，汇总其相对 V1.14.0 的<strong>对外接口变化</strong>及在开发文档中的同步情况；
+未涉及的模块（EQ、灯光、FM、闹钟、声卡、表盘等）接口未变动，文档保持原样。</p></li>
+</ul>
+</section>
+<section id="id6">
+<h4>补丁等级<a class="headerlink" href="#id6" title="链接到此标题。"></a></h4>
+<p><strong>C</strong></p>
+</section>
+<section id="id7">
+<h4>修改内容<a class="headerlink" href="#id7" title="链接到此标题。"></a></h4>
+<p><strong>1. 环境与接入</strong></p>
+<ul class="simple">
+<li><p>最低系统版本由 iOS 10.0 调整为 <strong>iOS 15.0</strong>；Xcode 建议 15.0 及以上（见《1. 接入流程》）</p></li>
+<li><p>新增可选依赖库 <code class="docutils literal notranslate"><span class="pre">IMGKit</span></code>（随 <code class="docutils literal notranslate"><span class="pre">JLBmpConvertKit</span></code> 导入）与 <code class="docutils literal notranslate"><span class="pre">JLVideoTool</span></code>（JPEG 编解码 / JPEG→H264）</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JL_BLEMultiple.BLE_PAIR_ENABLE</span></code> / <code class="docutils literal notranslate"><span class="pre">pairKey</span></code> 弃用，改用 <code class="docutils literal notranslate"><span class="pre">authEnable</span></code> / <code class="docutils literal notranslate"><span class="pre">authKey</span></code></p></li>
+</ul>
+<p><strong>2. 连接与设备管理</strong></p>
+<ul class="simple">
+<li><p>新增 <code class="docutils literal notranslate"><span class="pre">refreshSystemAttDevices</span></code>：主动刷新系统当前已连接的 BLE / GATT Over BR/EDR 设备列表</p></li>
+<li><p>新增 GATT Over BR/EDR 链路恢复后的自动补发连接（约 500ms 等待，每连接周期一次，不计入连接超时）</p></li>
+<li><p>修复设备改名后回连仍显示旧名的问题（改名结果优先于广播名）</p></li>
+<li><p>补充 <code class="docutils literal notranslate"><span class="pre">scanContinue</span></code> / <code class="docutils literal notranslate"><span class="pre">scanStop</span></code> / <code class="docutils literal notranslate"><span class="pre">connectingEntity</span></code> / <code class="docutils literal notranslate"><span class="pre">getEntityWithSearchUUID:SearchStatus:Result:</span></code> 等接口说明</p></li>
+</ul>
+<p><strong>3. 翻译</strong></p>
+<ul class="simple">
+<li><p>新增 BLE 发送流控接口：<code class="docutils literal notranslate"><span class="pre">translatQueueCanSendNow:</span></code>（出队前询问发送窗口，50ms 轮询）</p></li>
+<li><p>新增缓存额度接口：<code class="docutils literal notranslate"><span class="pre">continueSendByDeviceNotify:cacheSize:</span></code>（设备主动推送，权威值）、
+<code class="docutils literal notranslate"><span class="pre">continueSendByQueryResponse:cacheSize:</span></code>（查询应答，需扣减已发送字节）</p></li>
+<li><p>新增 <code class="docutils literal notranslate"><span class="pre">translateNoteCacheInfo:cacheSize:fromManager:</span></code>：主从双链路缓存隔离</p></li>
+<li><p>新增只读属性 <code class="docutils literal notranslate"><span class="pre">slaveManager</span></code>（从机命令管理器）、<code class="docutils literal notranslate"><span class="pre">isSlaveReconnecting</span></code>（从机自动回连状态）、
+<code class="docutils literal notranslate"><span class="pre">JLTranslateCentralManager.isReconnectingSlave</span></code></p></li>
+<li><p>明确 <code class="docutils literal notranslate"><span class="pre">maxMtu</span></code> 语义为单包 payload 上限，并按编码帧（OPUS 40 / JLA_V2 42 字节）对齐切包</p></li>
+</ul>
+<p><strong>4. 设备信息与音量</strong></p>
+<ul class="simple">
+<li><p>设备模型新增/补充 <code class="docutils literal notranslate"><span class="pre">pcSlaveUSBOnline</span></code>、<code class="docutils literal notranslate"><span class="pre">usbVid</span></code>、<code class="docutils literal notranslate"><span class="pre">usbPid</span></code>、<code class="docutils literal notranslate"><span class="pre">isBatteryCharging</span></code>、<code class="docutils literal notranslate"><span class="pre">mediaVol</span></code>、<code class="docutils literal notranslate"><span class="pre">callVol</span></code>、
+<code class="docutils literal notranslate"><span class="pre">typeSupport</span></code>、<code class="docutils literal notranslate"><span class="pre">customizeInfo</span></code>、<code class="docutils literal notranslate"><span class="pre">isSupportGOE</span></code>、<code class="docutils literal notranslate"><span class="pre">isUseGOE</span></code>、<code class="docutils literal notranslate"><span class="pre">isSupportMultiChannelVolume</span></code> 说明</p></li>
+<li><p>新增 <code class="docutils literal notranslate"><span class="pre">JL_SystemVolume.supportMultiChannelVolume</span></code> 与 <code class="docutils literal notranslate"><span class="pre">cmdSetMediaVolume:Result:</span></code> / <code class="docutils literal notranslate"><span class="pre">cmdSetCallVolume:Result:</span></code></p></li>
+<li><p>补充 <code class="docutils literal notranslate"><span class="pre">JLModel_Device.cleanMe</span></code> / <code class="docutils literal notranslate"><span class="pre">deviceInfoData:</span></code> / <code class="docutils literal notranslate"><span class="pre">deviceModeInfoData:</span></code> 说明</p></li>
+</ul>
+<p><strong>5. OTA</strong></p>
+<ul class="simple">
+<li><p>新增 <code class="docutils literal notranslate"><span class="pre">otaTransportType</span></code>（BLE / SPP / HID 通道）与 <code class="docutils literal notranslate"><span class="pre">bleOnly</span></code> 属性说明，支持 HID 方式升级</p></li>
+<li><p>标注 <code class="docutils literal notranslate"><span class="pre">setOTARelink:</span></code> 仅供内部使用（已弃用）</p></li>
+<li><p>新增《2.14.8.4 单备份为什么必须回连》：说明只有单备份需要回连的原因、
+9 / 252 / 254 三种回连回调与续传纪律</p></li>
+<li><p>OTA 排障内容（结果码十进制 ↔ 十六进制对照、单备份回连、失败分阶段分析、自查清单、求助材料）
+统一迁移到《常见问题（FAQ）》第 5 章，OTA 章节只保留结论与链接，避免两处维护</p></li>
+</ul>
+<p><strong>6. TWS</strong></p>
+<ul class="simple">
+<li><p>补充 <code class="docutils literal notranslate"><span class="pre">JL_TwsManager</span></code> 只读属性表：<code class="docutils literal notranslate"><span class="pre">linkTime</span></code>、<code class="docutils literal notranslate"><span class="pre">earEntryDection</span></code>、<code class="docutils literal notranslate"><span class="pre">deviceLanguage</span></code>、<code class="docutils literal notranslate"><span class="pre">ancModels</span></code>、
+<code class="docutils literal notranslate"><span class="pre">mAncModeCurrent</span></code>、<code class="docutils literal notranslate"><span class="pre">headSetInfoDict</span></code>、<code class="docutils literal notranslate"><span class="pre">supports</span></code>、<code class="docutils literal notranslate"><span class="pre">electricity</span></code> 等</p></li>
+</ul>
+<p><strong>7. 音视频控制与目录浏览</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">JLAVControlManager</span></code> 新增多订阅者（<code class="docutils literal notranslate"><span class="pre">addDelegate:</span></code> / <code class="docutils literal notranslate"><span class="pre">removeDelegate:</span></code>）与共享实例 <code class="docutils literal notranslate"><span class="pre">sharedManagerWithManager:</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JL_FileManager</span></code> 新增目录增量刷新与指定目录缓存清理（详见《3. 目录浏览》）</p></li>
+</ul>
+<p><strong>8. 图像转换</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">JLBmpConvertKit</span></code> 芯片适配由「380N」统一更名为「681N」（<code class="docutils literal notranslate"><span class="pre">JLBmpConvertType681N_IMAGE</span></code>，取值仍为 <code class="docutils literal notranslate"><span class="pre">10</span></code>），
+<code class="docutils literal notranslate"><span class="pre">IMGKit</span></code> 同步更新</p></li>
+</ul>
+</section>
+<section id="id8">
+<h4>文档结构<a class="headerlink" href="#id8" title="链接到此标题。"></a></h4>
+<ul class="simple">
+<li><p><strong>新增《常见问题（FAQ）》</strong>（<code class="docutils literal notranslate"><span class="pre">Other/faq.md</span></code>），共 7 章：连接与配对 / 设备信息与音量 / 翻译 /
+文件与目录浏览 / OTA / 图像转换 / 问题反馈。
+每条按「现象 → 原因 → 处理方式 → 相关接口」组织，并在标题标注引入或修复的版本。</p></li>
+<li><p><strong>分工约定</strong>：各接口章节的「注意事项」<strong>保留在原页</strong>，开发者不必跳页就能看到；
+FAQ 只收录真实发生过、需要「现象 → 原因 → 处理」排查路径的问题，
+正文用一行链接指过去，不重复展开。</p></li>
+<li><p>后续每次版本更新：新确认的问题<strong>追加到 FAQ 对应分类末尾</strong>，正文注意事项按需同步补充一句。</p></li>
+</ul>
+</section>
+<section id="id9">
+<h4>注意事项<a class="headerlink" href="#id9" title="链接到此标题。"></a></h4>
+<blockquote>
+<div><p>⚠️ <strong>警告</strong></p>
+<ol class="arabic simple">
+<li><p>V1.15.0 框架最低支持 iOS 15.0，仍需兼容更低系统的工程请继续使用 V1.14.x。</p></li>
+<li><p>翻译队列新增的流控接口均为<strong>可选实现</strong>，未实现时行为与旧版本完全一致，存量代码无需改动。</p></li>
+<li><p>设备信息、音量章节新增的是<strong>字段与只读能力</strong>，未改变既有接口签名。</p></li>
+</ol>
+</div></blockquote>
+</section>
+</section>
+<hr class="docutils" />
+<section id="sdk-ios-v1-14-0">
+<h3>杰理之家 SDK_IOS_V1.14.0<a class="headerlink" href="#sdk-ios-v1-14-0" title="链接到此标题。"></a></h3>
+<section id="id10">
+<h4>补丁描述<a class="headerlink" href="#id10" title="链接到此标题。"></a></h4>
+<ul class="simple">
+<li><p><strong>日期</strong>: 2026/01/27</p></li>
+<li><p><strong>APP 版本</strong>: V1.6.0</p></li>
+<li><p><strong>SDK 版本</strong>: V1.14.0</p></li>
+<li><p><strong>说明</strong>: 该 SDK 在 RCSP 协议基础上实现，需要配合对应功能 SDK 使用</p></li>
+</ul>
+</section>
+<section id="id11">
+<h4>补丁等级<a class="headerlink" href="#id11" title="链接到此标题。"></a></h4>
+<p><strong>C</strong></p>
+</section>
+<section id="id12">
+<h4>修改内容<a class="headerlink" href="#id12" title="链接到此标题。"></a></h4>
+<p><strong>1. 新增功能</strong></p>
+<ul class="simple">
+<li><p>增加 LE Audio 与 RCSP 并存功能</p></li>
+<li><p>增加 AI 翻译功能</p></li>
+<li><p>增加 Auracast Broadcast 功能</p></li>
+<li><p>增加 Gatt Over BR/EDR 连接方式的支持</p></li>
+</ul>
+<p><strong>2. 修复功能</strong></p>
+<ul class="simple">
+<li><p>修改彩屏仓本地资源</p></li>
+</ul>
+</section>
+<section id="id13">
+<h4>注意事项<a class="headerlink" href="#id13" title="链接到此标题。"></a></h4>
+<blockquote>
+<div><p>⚠️ <strong>警告</strong></p>
+<ol class="arabic simple">
+<li><p>需保证设备连接成功后再初始化 JLTranslationManager 并下发配置参数。</p></li>
+<li><p>需根据场景正确设置 JLTranslateSetMode（采样率/通道数/编码类型）。</p></li>
+<li><p>OPUS/JLA_V2 编解码与语音识别/翻译/TTS 需按示例接入第三方服务，并在合成后通过 trWriteAudio 写回设备。</p></li>
+<li><p>GATT Over BR/EDR 连接方式下，需在用户先在系统蓝牙搜索页面进行设备的 BR/EDR 连接，才可发现设备。</p></li>
+</ol>
+</div></blockquote>
+</section>
+</section>
+<hr class="docutils" />
+<section id="sdk-ios-v1-13-0">
+<h3>杰理之家 SDK_IOS_V1.13.0<a class="headerlink" href="#sdk-ios-v1-13-0" title="链接到此标题。"></a></h3>
+<section id="id14">
+<h4>补丁描述<a class="headerlink" href="#id14" title="链接到此标题。"></a></h4>
+<ul class="simple">
+<li><p><strong>日期</strong>: 2025/07/18</p></li>
+<li><p><strong>APP 版本</strong>: V1.5.0</p></li>
+<li><p><strong>SDK 版本</strong>: V1.13.0</p></li>
+<li><p><strong>说明</strong>: 该 SDK 在 RCSP 协议基础上实现，需要配合对应功能 SDK 使用</p></li>
+<li><p><strong>适用芯片范围</strong>: AC707N-SDK 和 JL701N-SDK、AC697N、AC696N、AC695N、AC692N</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>芯片</p></th>
+<th class="head"><p>版本</p></th>
+<th class="head"><p>备注</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>JL701N-SDK</p></td>
+<td><p>V1.0.0_patch06</p></td>
+<td><p>-</p></td>
+</tr>
+<tr class="row-odd"><td><p>AC707N-SDK</p></td>
+<td><p>V1.0.0_patch04</p></td>
+<td><p>-</p></td>
+</tr>
+<tr class="row-even"><td><p>AC697N、AC696N、AC695N、AC692N 等</p></td>
+<td><p>ALL</p></td>
+<td><p>-</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id15">
+<h4>补丁等级<a class="headerlink" href="#id15" title="链接到此标题。"></a></h4>
+<p><strong>C</strong></p>
+</section>
+<section id="id16">
+<h4>修改内容<a class="headerlink" href="#id16" title="链接到此标题。"></a></h4>
+<p><strong>1. 新增彩屏充电仓功能</strong></p>
+<ul class="simple">
+<li><p>支持屏幕亮度设置/获取</p></li>
+<li><p>手电筒设置/获取</p></li>
+<li><p>支持屏幕保护程序设置/获取</p></li>
+<li><p>支持天气信息同步</p></li>
+</ul>
+<p><strong>2. 新增 SPDIF 同轴切换模式</strong></p>
+<p><strong>3. 新增 PC 从机模式</strong></p>
+</section>
+<section id="id17">
+<h4>注意事项<a class="headerlink" href="#id17" title="链接到此标题。"></a></h4>
+<blockquote>
+<div><p>⚠️ <strong>警告</strong>
+需要替换新的 SDK 开发，接口有增加，部分接口弃用，建议用新接口开发。</p>
+</div></blockquote>
+</section>
+<section id="sdk">
+<h4>SDK 功能概览<a class="headerlink" href="#sdk" title="链接到此标题。"></a></h4>
+<ol class="arabic simple">
+<li><p>蓝牙连接部分</p></li>
+<li><p>基础功能</p></li>
+<li><p>音量控制功能</p></li>
+<li><p>设备音乐控制</p></li>
+<li><p>均衡器调试功能</p></li>
+<li><p>时钟功能</p></li>
+<li><p>外接设备控制功能</p></li>
+<li><p>FM 控制功能</p></li>
+<li><p>灯光控制功能</p></li>
+<li><p>ID 信息控制功能</p></li>
+<li><p>TWS 功能</p></li>
+<li><p>声卡功能配置</p></li>
+<li><p>查找设备功能</p></li>
+<li><p>用户自定义命令功能</p></li>
+<li><p>OTA 功能</p></li>
+<li><p>目录浏览功能</p></li>
+<li><p>彩屏充电仓功能</p></li>
+<li><p>SPDIF 模式</p></li>
+<li><p>PC 从机模式</p></li>
+<li><p>翻译传输功能</p></li>
+</ol>
+</section>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="AccessorySetupKit.html" class="btn btn-neutral float-left" title="AccessorySetupKit 接入指南(🌟BETA🌟)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="openSourceCommunity.html" class="btn btn-neutral float-right" title="开源社区" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2026, 珠海市杰理科技股份有限公司。
+      <span class="lastupdated">最后更新于 12月 08, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

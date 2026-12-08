@@ -1,0 +1,89 @@
+PODS:
+  - Alamofire (5.11.2)
+  - BRPickerView (3.0.0):
+    - BRPickerView/Default (= 3.0.0)
+  - BRPickerView/Core (3.0.0)
+  - BRPickerView/DatePicker (3.0.0):
+    - BRPickerView/Core
+  - BRPickerView/Default (3.0.0):
+    - BRPickerView/DatePicker
+    - BRPickerView/TextPicker
+  - BRPickerView/TextPicker (3.0.0):
+    - BRPickerView/Core
+  - FMDB (2.7.12):
+    - FMDB/standard (= 2.7.12)
+  - FMDB/Core (2.7.12)
+  - FMDB/standard (2.7.12):
+    - FMDB/Core
+  - Kingfisher (8.9.0)
+  - R.swift (7.8.0)
+  - RxCocoa (6.9.0):
+    - RxRelay (= 6.9.0)
+    - RxSwift (= 6.9.0)
+  - RxRelay (6.9.0):
+    - RxSwift (= 6.9.0)
+  - RxSwift (6.9.0)
+  - SnapKit (5.7.1)
+  - Starscream (4.0.8)
+  - SVProgressHUD (2.3.1):
+    - SVProgressHUD/Core (= 2.3.1)
+  - SVProgressHUD/Core (2.3.1)
+  - SwiftProtobuf (1.38.1)
+  - SwiftyAttributes (5.4.0)
+  - Toast-Swift (5.1.1)
+  - ZIPFoundation (0.9.20)
+
+DEPENDENCIES:
+  - Alamofire
+  - BRPickerView
+  - FMDB
+  - Kingfisher
+  - R.swift
+  - RxCocoa
+  - RxSwift
+  - SnapKit
+  - Starscream
+  - SVProgressHUD
+  - SwiftProtobuf
+  - SwiftyAttributes
+  - Toast-Swift
+  - ZIPFoundation
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - BRPickerView
+    - FMDB
+    - Kingfisher
+    - R.swift
+    - RxCocoa
+    - RxRelay
+    - RxSwift
+    - SnapKit
+    - Starscream
+    - SVProgressHUD
+    - SwiftProtobuf
+    - SwiftyAttributes
+    - Toast-Swift
+    - ZIPFoundation
+
+SPEC CHECKSUMS:
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  BRPickerView: cd2e0e3aa87af062bc7a1b6f78d3dfd5f04f04bb
+  FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+  Kingfisher: 90f3a3c2871a71e01d5493c1c196fc2d3ff132cf
+  R.swift: f573269ca45b2ab066c082e363dd4c2b297b0d71
+  RxCocoa: ac16414696ae706516be3e1ab00fcce5bdc9be8a
+  RxRelay: 6b0c930e5cef57d5fe2032571e5e65b78e3cbdb1
+  RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  Starscream: 19b5533ddb925208db698f0ac508a100b884a1b9
+  SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
+  SwiftProtobuf: 409d3aaec90e51b1705b1dd8065b56893450e77c
+  SwiftyAttributes: 45fae22b22a246a0b7f0a8d2157a02bf89fb2e9a
+  Toast-Swift: 7a03a532afe3a560d4044bc7c237e2864d295173
+  ZIPFoundation: dfd3d681c4053ff7e2f7350bc4e53b5dba3f5351
+
+PODFILE CHECKSUM: da6ad3759443fcd0bb74311ca1bc5af82c75eda2
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,187 @@
+# 6. 存储与表盘库 (JLDialUnit)
+
+## 6.1 框架简介
+
+`JLDialUnit.xcframework` 面向带存储分区的设备，提供：
+
+- 文件列表、上传、删除；
+- 剩余空间查询；
+- Flash 信息与底层操作；
+- 表盘查询、切换、背景设置。
+
+依赖 `JL_BLEKit`、`JLLogHelper`、`JL_HashPair`。
+
+
+---
+
+## 6.2 初始化
+
+```objc
+JLDialUnitMgr *mgr = [[JLDialUnitMgr alloc] initWithManager:manager
+                                                completion:^(NSError * _Nullable error) {
+    // 初始化结果
+}];
+```
+
+属性：
+
+| 属性 | 说明 |
+|------|------|
+| `fileArray` | 设备文件列表 |
+| `currentFlaghOpMgr` | 当前 Flash 操作对象 |
+| `currentFileSource` | 当前表盘 |
+| `currentBackground` | 当前表盘背景 |
+
+---
+
+## 6.3 存储空间
+
+### 6.3.1 Flash 信息
+
+```objc
+- (void)flashGetInfoMode:(JL_ManagerM *)managerM
+                  Result:(void (^)(JLModel_Flash *_Nullable model,
+                                   NSError *_Nullable error))result;
+```
+
+`JLModel_Flash`：
+
+| 字段 | 说明 |
+|------|------|
+| `mFlashSize` | Flash 总大小 |
+| `mFatfsSize` | FAT 系统大小 |
+| `mFlashType` | `FATFS` / `RCSP` |
+| `mFlashStatus` | 0 正常 / 1 异常 |
+| `mFlashVersion` | 版本 |
+| `mFlashReadMtu` / `mFlashWriteMtu` | 读写 MTU |
+| `mFlashCluster` | 扇区大小 |
+| `mScreenWidth` / `mScreenHeight` | 屏幕尺寸 |
+
+### 6.3.2 剩余空间
+
+```objc
+- (void)getRemainingSpace:(void (^)(int freeSize, NSError * _Nullable error))completion;
+- (void)getFlashRemainingSpace:(void (^)(int freeSize, NSError * _Nullable error))completion;
+```
+
+示例：
+
+```objc
+[mgr.currentFlaghOpMgr flashGetInfoMode:manager
+                                 Result:^(JLModel_Flash *model, NSError *error) {
+    if (error || !model) { return; }
+    uint64_t total = model.mFlashSize;
+    [mgr getRemainingSpace:^(int freeSize, NSError *error) {
+        uint64_t free = freeSize;
+        uint64_t used = total > free ? total - free : 0;
+        // 展示总/已用/剩余
+    }];
+}];
+```
+
+---
+
+## 6.4 文件列表
+
+```objc
+- (void)getFileList:(JL_CardType)cardType
+              count:(NSInteger)count
+         completion:(void (^)(NSArray<JLDialSourceModel *> *_Nullable,
+                              NSError *_Nullable))completion;
+
+- (void)cleanFileList;
+
+- (void)updateFileSources:(NSArray<JLModel_File *> *)fileSources
+               completion:(void (^)(NSArray<JLDialSourceModel *> *_Nullable,
+                                    NSError *_Nullable))completion;
+```
+
+- 返回值为累计数量；
+- 切换卡或重新进入页面时先 `cleanFileList`；
+- `JLDialSourceModel` 包含文件路径、簇号、大小等。
+
+---
+
+## 6.5 上传与删除
+
+### 上传
+
+```objc
+- (void)updateFileToDevice:(JL_FileHandleType)fileHandleType
+                      Data:(NSData *)fileData
+                  FilePath:(NSString *)filePath
+                completion:(void (^)(int state, double progress,
+                                     NSError *_Nullable error))completion;
+```
+
+`state`：`0` 成功 / `1` 传输中 / `-1` 失败；`progress` 为 0~100。
+
+### 删除
+
+```objc
+- (void)deleteFile:(NSString *)filePath
+       getFileList:(BOOL)isGet
+        Completion:(void (^)(BOOL state, NSError *_Nullable error))resultCompletion;
+
+- (void)deleteFiles:(NSArray<NSString *> *)filePathList
+         Completion:(void (^)(BOOL state, NSError *_Nullable error))resultCompletion;
+```
+
+> 批量删除只回调一次；删除后按 `getFileList` 决定是否自动刷新。
+
+---
+
+## 6.6 表盘操作
+
+```objc
+- (void)dialGetCurrent:(void (^)(JLDialSourceModel *_Nullable))completion;
+- (void)dialSetCurrent:(JLDialSourceModel *)model
+            Completion:(void (^)(BOOL state, NSError *_Nullable))resultCompletion;
+- (void)dialActiveCustomBackground:(JLDialSourceModel *)model
+                        Completion:(void (^)(BOOL state, NSError *_Nullable))resultCompletion;
+- (void)dialResetCustomBackground:(void (^)(BOOL state, NSError *_Nullable))resultCompletion;
+- (void)dialGetDial:(NSString *)path
+     BackgroundInfo:(void (^)(JLDialSourceModel *_Nullable,
+                              NSError *_Nullable))resultCompletion;
+```
+
+AI 眼镜当前不涉及表盘，保留给带显示能力的设备。
+
+---
+
+## 6.7 Flash 底层操作
+
+`JLFlashOpMgr`（`currentFlaghOpMgr`）提供：
+
+| 方法 | 用途 |
+|------|------|
+| `flashGetInfoMode:Result:` | Flash 信息 |
+| `flashGetRemainingSpace:` | 剩余空间 |
+| `flashGetFileInfo:` | 文件信息 |
+| `flashGetResourceSpace:` | 资源空间 |
+| `flashWriteData:Offset:Data:IsLast:Result:` | 写数据 |
+| `flashInsertFile:...` | 插入文件 |
+| `flashDeleteFile:...` | 删除 |
+| `flashEraseData:...` | 擦除 |
+| `flashRestoreSystem:` | 恢复系统 |
+| `flashSetUpgradeFlag:` | 升级标记 |
+
+业务层优先使用 `JLDialUnitMgr` 封装，避免直接操作 Flash。
+
+---
+
+## 6.8 注意事项
+
+1. 容量单位为字节，展示前换算；
+2. 剩余空间为 0 时先重试，设备可能未挂载；
+3. 上传前检查空间；
+4. `JLDialUnitMgr` 绑定单设备，切换设备需重建；
+5. 删除/格式化后清理本地缓存；
+6. 不要与 `JL_FileManager` 的目录缓存混用。
+
+---
+
+## 6.9 相关文档
+
+- [3. 目录浏览](../Development/browse_desc.md)
+- [2.21 表盘文件传输](../Development/function/cmd_device_dial_transport.md)

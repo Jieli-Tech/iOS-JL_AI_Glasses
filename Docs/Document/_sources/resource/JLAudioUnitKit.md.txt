@@ -1,0 +1,251 @@
+# 5. 音频处理框架 (JLAudioUnitKit)
+
+## 5.1 框架简介
+
+`JLAudioUnitKit.xcframework` 提供 App 侧音频编解码与播放能力，与 `JL_BLEKit` 解耦，可独立使用。
+
+| 能力 | 类 |
+|------|----|
+| Opus 解码 | `JLOpusDecoder` |
+| Opus 编码 | `JLOpusEncoder` |
+| Opus 格式/配置 | `JLOpusFormat` / `JLOpusEncodeConfig` |
+| PCM/文件播放 | `JLAudioUnitPlayer` |
+| PCM 转 WAV/WTG | `JLPcmToWav` / `JLPcmToWtg` |
+| Opus 转 Ogg | `JLOpusToOgg` / `JLOpusToOggConfig` |
+| MP3 转 UMP3 | `JLAudioConverter` |
+| Speex 解码 | `JLSpeexDecoder` |
+
+接入：
+
+- 将 `JLAudioUnitKit.xcframework` 加入工程；
+- 勾选 **Embed & Sign**；
+- `import JLAudioUnitKit`。
+
+
+---
+
+## 5.2 Opus 格式
+
+### 5.2.1 解码格式
+
+```objc
+@interface JLOpusFormat : NSObject
+@property (assign) int sampleRate;
+@property (assign) int channels;
+@property (assign) int frameDuration;
+@property (assign) int bitRate;
+@property (readonly) int frameSize;
+@property (assign) int dataSize;
+@property (assign) BOOL hasDataHeader;
+@property (assign) BOOL usVoipSlik;
+@property (strong) dispatch_queue_t callBackQueue;
++ (JLOpusFormat *)defaultFormats;
+@end
+```
+
+`defaultFormats`：
+
+| 参数 | 值 |
+|------|----|
+| sampleRate | 16000 |
+| channels | 1 |
+| frameDuration | 20ms |
+| dataSize | 40 字节 |
+| frameSize | 320 字节 |
+| hasDataHeader | YES |
+| bitRate | 16000 |
+
+> 无头数据必须设置 `hasDataHeader = NO` 并给出正确的 `dataSize`，否则无法分包。
+
+### 5.2.2 编码配置
+
+```objc
+@interface JLOpusEncodeConfig : NSObject
+@property (assign) int sampleRate;
+@property (assign) int channels;
+@property (assign) int frameDuration;
+@property (assign) int frameSize;
+@property (assign) int bitRate;
+@property (assign) BOOL useVBR;
+@property (assign) BOOL constrainedVBR;
+@property (assign) int complexity;
+@property (assign) int forceChannels;
+@property (assign) BOOL useDTX;
+@property (assign) int packetLossPercent;
+@property (assign) int bandwidth;
+@property (assign) int lsbDepth;
+@property (assign) int expertFrameDuration;
+@property (strong) dispatch_queue_t callBackQueue;
+@property (assign) BOOL hasDataHeader;
++ (instancetype)defaultConfig;
++ (instancetype)defaultJL;
+@end
+```
+
+| 配置 | 用途 |
+|------|------|
+| `defaultConfig` | 标准带头部配置 |
+| `defaultJL` | 杰理无头配置，设备 TTS 下发使用 |
+
+---
+
+## 5.3 编码
+
+```objc
+@protocol JLOpusEncoderDelegate <NSObject>
+- (void)opusEncoder:(JLOpusEncoder *)encoder Data:(NSData *_Nullable)data
+              error:(NSError *_Nullable)error;
+@end
+
+- (instancetype)initFormat:(JLOpusEncodeConfig *)format
+                  delegate:(id<JLOpusEncoderDelegate>)delegate;
+
+- (void)opusEncodeData:(NSData *)data;
+
+- (void)opusEncodeFile:(NSString *)pcmPath
+                output:(NSString *_Nullable)output
+                result:(JLOpusEncoderConvertBlock _Nullable)result;
+
+- (void)opusEncodeFileEx:(NSString *)pcmPath
+                  output:(NSString *_Nullable)output
+              chunkBytes:(NSUInteger)chunkBytes
+       aggregateThreshold:(NSUInteger)aggregateThreshold
+                  result:(JLOpusEncoderConvertBlock _Nullable)result;
+
+- (void)opusOnRelease;
+```
+
+示例：
+
+```objc
+JLOpusEncoder *encoder = [[JLOpusEncoder alloc] initFormat:[JLOpusEncodeConfig defaultJL]
+                                                   delegate:self];
+[encoder opusEncodeData:pcm];
+```
+
+---
+
+## 5.4 解码
+
+```objc
+@protocol JLOpusDecoderDelegate <NSObject>
+- (void)opusDecoder:(JLOpusDecoder *)decoder Data:(NSData *_Nullable)data
+              error:(NSError *_Nullable)error;
+@optional
+- (void)opusDecoderStereo:(JLOpusDecoder *)decoder
+                     Left:(NSData *_Nullable)left
+                    Right:(NSData *_Nullable)right
+                    error:(NSError *_Nullable)error;
+@end
+
+- (instancetype)initDecoder:(JLOpusFormat *)format
+                   delegate:(id<JLOpusDecoderDelegate>)delegate;
+
+- (void)opusDecoderInputData:(NSData *)data;
+
+- (void)opusDecodeFile:(NSString *)input
+                outPut:(NSString *_Nullable)outPut
+               Resoult:(JLOpusDecoderConvertBlock _Nullable)result;
+
+- (void)opusDecodeLargeFileEx:(NSString *)input
+                       output:(NSString *_Nullable)output
+                   chunkBytes:(NSUInteger)chunkBytes
+           aggregateThreshold:(NSUInteger)aggregateThreshold
+                       result:(JLOpusDecoderConvertBlock _Nullable)result;
+
+- (void)resetOpusFramet:(JLOpusFormat *)format;
+- (void)opusOnRelease;
+```
+
+示例：
+
+```objc
+JLOpusDecoder *decoder = [[JLOpusDecoder alloc] initDecoder:[JLOpusFormat defaultFormats]
+                                                   delegate:self];
+[decoder opusDecoderInputData:opusData];
+```
+
+---
+
+## 5.5 播放
+
+```objc
+@interface JLAudioUnitPlayer : NSObject
+@property (weak) id<JLAudioPlayerDelegate> delegate;
+@property (readonly) NSTimeInterval duration;
+@property (readonly) NSTimeInterval currentTime;
+@property (readonly) BOOL isPlaying;
+
+- (instancetype)initWithAudioFile:(NSString *)filePath;
+- (instancetype)initWithPCMFormat:(AudioStreamBasicDescription)format;
+
+- (void)play;
+- (void)pause;
+- (void)stop;
+- (void)seekToTime:(NSTimeInterval)time;
+- (void)appendPCMData:(NSData *)pcmData;
+- (void)endPCMStream;
+@end
+```
+
+PCM 格式（16K/16bit/mono）：
+
+```objc
+AudioStreamBasicDescription fmt = {0};
+fmt.mSampleRate = 16000;
+fmt.mFormatID = kAudioFormatLinearPCM;
+fmt.mFormatFlags = kLinearPCMFormatFlagIsSignedInteger | kLinearPCMFormatFlagIsPacked;
+fmt.mBitsPerChannel = 16;
+fmt.mChannelsPerFrame = 1;
+fmt.mBytesPerFrame = 2;
+fmt.mBytesPerPacket = 2;
+fmt.mFramesPerPacket = 1;
+
+JLAudioUnitPlayer *player = [[JLAudioUnitPlayer alloc] initWithPCMFormat:fmt];
+[player play];
+[player appendPCMData:pcm];
+[player endPCMStream];
+```
+
+---
+
+## 5.6 格式转换
+
+| 类 | 接口 | 用途 |
+|----|------|------|
+| `JLPcmToWav` | `initWithOutputPath:sampleRate:channels:bitsPerSample:`、`appendPCMData:error:`、`finishWithError:` | PCM 写 WAV |
+| `JLPcmToWtg` | `initWithDelegate:`、`convertPcmToWtgDone:` | PCM 转 WTG |
+| `JLOpusToOgg` | `initWithConfiguration:`、`appendOpusData:`、`closeStream` | Opus 转 Ogg |
+| `JLAudioConverter` | `convertMP3ToUmp3:ump3Path:Result:` | MP3 转 UMP3 |
+| `JLSpeexDecoder` | `speexDecoder:Data:error:` | Speex 解码 |
+
+---
+
+## 5.7 性能与内存
+
+| 场景 | 建议 |
+|------|------|
+| 实时编解码 | 默认回调队列，避免主线程阻塞 |
+| 大文件 | 使用 `...Ex` 流式接口 |
+| 低内存 | `chunkBytes = 0` 让库自适应 |
+| 释放 | 必须 `opusOnRelease` |
+| 长时间运行 | 定期检查错误，必要时重置格式 |
+
+---
+
+## 5.8 常见问题
+
+| 现象 | 原因 | 处理 |
+|------|------|------|
+| 解码无声 | 格式/头部不匹配 | 检查 `hasDataHeader` 与 `dataSize` |
+| 设备 TTS 杂音 | 用了带头部编码 | 改用 `defaultJL` |
+| 大文件 OOM | 一次性读文件 | 用 `...Ex` |
+| 播放卡顿 | 主线程编解码 | 移到串行队列 |
+| 立体声异常 | 未实现立体声回调 | 使用 `opusDecoderStereo` |
+
+---
+
+## 5.9 相关文档
+
+- [2.25 AI 对话](../Development/function/cmd_device_ai_chat.md)
+- [4. 翻译传输功能](../Development/translation_desc.md)

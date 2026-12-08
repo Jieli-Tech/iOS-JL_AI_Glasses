@@ -1,0 +1,550 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2.24 设备能力配置（JLDeviceConfig） &mdash; 杰理之家（iOS）SDK 说明 1.15.0 文档</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="https://doc.zh-jieli.com/Apps/static/css/custom.css" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=c021dca2"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../../_static/translations.js?v=540d3cec"></script>
+      <script src="https://doc.zh-jieli.com/Apps/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../genindex.html" />
+    <link rel="search" title="搜索" href="../../search.html" />
+    <link rel="next" title="2.25 AI 对话（JLAIChatManager）" href="cmd_device_ai_chat.html" />
+    <link rel="prev" title="2.23 PID/VID 设备产品图与配置接口" href="cmd_device_pid_vid.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">开发框架</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../Framework/framework.html">SDK架构</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开发说明</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../import_desc.html">1. 接入流程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2.功能模块开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_system_device_info.html">2.1. 设备信息与系统信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_volume.html">2.2. 音量控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_media_controller.html">2.3 设备音乐控制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_eq.html">2.4 均衡器调试功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_alarm.html">2.5 闹钟功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_linein.html">2.6 外接设备控制功能（LineIn）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_fm.html">2.7 FM 控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_light.html">2.8 灯光控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_id3.html">2.9 ID3 信息控制功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_tws.html">2.10 TWS 耳机功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_soundcard.html">2.11 声卡功能配置</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_find.html">2.12 查找设备功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_custom.html">2.13 用户自定义命令功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_ota.html">2.14 OTA 升级功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_tips_voice.html">2.15 设备提示音替换</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_screen.html">2.16 彩屏充电仓功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_spdif.html">2.17 SPDIF/PC 模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_pc_server.html">2.18 PC 从机模式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_record.html">2.19 设备录音传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_file_transport.html">2.20 普通文件传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_dial_transport.html">2.21  表盘文件（资源文件）传输</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_popup.html">2.22 弹窗逻辑接口使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_pid_vid.html">2.23 PID/VID 设备产品图与配置接口</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">2.24 设备能力配置（JLDeviceConfig）</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">2.24.1 功能描述</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">2.24.2 核心类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">2.24.3 查询接口</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">2.24.4 智能眼镜能力位</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#tws">TWS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id5">翻译</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id6">视频</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id7">音频</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id8">文件管理</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id9">大数据</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ai">AI</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id10">2.24.5 使用示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id11">2.24.6 回调协议</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id12">2.24.7 注意事项</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id13">2.24.8 相关文档</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_ai_chat.html">2.25 AI 对话（JLAIChatManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmd_device_dev_audio.html">2.26 设备实时录音（JLDevAudioManager）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../browse_desc.html">3. 目录浏览</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../translation_desc.html">4. 翻译传输功能使用</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../auracast_desc.html">5. Auracast 设备广播与发射设置交互</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gatt_over_edr_desc.html">6. GATT Over Edr 连接</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../JLStreamTransfer.html">7. 流媒体传输(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../av_control_desc.html">8. 音视频控制（拍照 / 录像 / 录音）</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程介绍</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/index.html">1. SDK开发包介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/index.html#id1">2. 功能实现参考</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/JLBmpConvertKit.html">3. 资源处理框架 (JLBmpConvertKit)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/JLVideoTool.html">4. 图片处理与视频编码工具库 (JLVideoTool)<span class="xref std std-ref">🌟BETA🌟</span></a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/JLAudioUnitKit.html">5. 音频处理框架 (JLAudioUnitKit)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../resource/JLDialUnit.html">6. 存储与表盘库 (JLDialUnit)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../Other/debug.html">测试调试</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Other/faq.html">常见问题（FAQ）</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Other/AccessorySetupKit.html">AccessorySetupKit 接入指南(<span class="xref std std-ref">🌟BETA🌟</span>)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Other/version.html">发布记录</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Other/openSourceCommunity.html">开源社区</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">杰理之家（iOS）SDK 说明</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">2.24 设备能力配置（JLDeviceConfig）</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section class="tex2jax_ignore mathjax_ignore" id="jldeviceconfig">
+<h1>2.24 设备能力配置（JLDeviceConfig）<a class="headerlink" href="#jldeviceconfig" title="链接到此标题。"></a></h1>
+<section id="id1">
+<h2>2.24.1 功能描述<a class="headerlink" href="#id1" title="链接到此标题。"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">JLDeviceConfig</span></code> 用于查询设备的能力开关，按设备形态返回不同配置模型：</p>
+<ul class="simple">
+<li><p>手表：<code class="docutils literal notranslate"><span class="pre">JLDeviceConfigModel</span></code></p></li>
+<li><p>TWS 耳机：<code class="docutils literal notranslate"><span class="pre">JLDeviceConfigTws</span></code></p></li>
+<li><p>SoundBox：<code class="docutils literal notranslate"><span class="pre">JLDeviceConfigSoundBox</span></code></p></li>
+<li><p>Dongle：<code class="docutils literal notranslate"><span class="pre">JLDeviceConfigDongle</span></code></p></li>
+<li><p>智能眼镜：<code class="docutils literal notranslate"><span class="pre">JLDeviceConfigAIGlasses</span></code></p></li>
+</ul>
+<p>智能眼镜的能力位决定 AI 对话、翻译、视频、录音、文件管理等功能是否可用。</p>
+<blockquote>
+<div><p>所属层：模块参考 ｜ 前置阅读：<a class="reference internal" href="cmd_system_device_info.html"><span class="std std-doc">2.1 设备信息与系统信息</span></a></p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id2">
+<h2>2.24.2 核心类型<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>类型</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLDeviceConfig</span></code></p></td>
+<td><p>配置查询入口（单例）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">JLDeviceConfigAIGlasses</span></code></p></td>
+<td><p>智能眼镜配置</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesTwsFunc</span></code></p></td>
+<td><p>TWS 能力</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesTranslationFunc</span></code></p></td>
+<td><p>翻译能力</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesVideoFunc</span></code></p></td>
+<td><p>视频/拍照能力</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesAudioFunc</span></code></p></td>
+<td><p>音频/录音/EQ/ANC 能力</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesFileManagerFunc</span></code></p></td>
+<td><p>文件管理能力</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesBigDataFunc</span></code></p></td>
+<td><p>大数据能力</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesAIFunc</span></code></p></td>
+<td><p>AI 能力</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">JLGlassesChipInfo</span></code></p></td>
+<td><p>芯片信息</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">JLConfigPtl</span></code></p></td>
+<td><p>配置回调协议</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<hr class="docutils" />
+<section id="id3">
+<h2>2.24.3 查询接口<a class="headerlink" href="#id3" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="c1">/// 单例</span>
+<span class="p">+</span> <span class="p">(</span><span class="kt">instancetype</span><span class="p">)</span><span class="nf">share</span><span class="p">;</span>
+
+<span class="c1">/// 自动识别设备类型</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceConfigGet:</span><span class="p">(</span><span class="n">JL_ManagerM</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">manager</span><span class="w"> </span><span class="nf">result:</span><span class="p">(</span><span class="n">JLConfigBasicRsp</span><span class="p">)</span><span class="nv">result</span><span class="p">;</span>
+
+<span class="c1">/// 智能眼镜配置</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceAIGlassesGetConfig:</span><span class="p">(</span><span class="n">JL_ManagerM</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">manager</span><span class="w"> </span><span class="nf">result:</span><span class="p">(</span><span class="n">JLConfigAIGlassesRsp</span><span class="p">)</span><span class="nv">result</span><span class="p">;</span>
+
+<span class="c1">/// 按 UUID 取缓存</span>
+<span class="p">-</span> <span class="p">(</span><span class="n">JLDeviceConfigAIGlasses</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">)</span><span class="nf">deviceGetAIGlassesConfigWithUUID:</span><span class="p">(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">uuidStr</span><span class="p">;</span>
+
+<span class="c1">/// 是否已获取到真实配置</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">BOOL</span><span class="p">)</span><span class="nf">deviceHasConfigWithUUID:</span><span class="p">(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">uuidStr</span><span class="w"> </span><span class="nf">type:</span><span class="p">(</span><span class="n">JLDeviceConfigType</span><span class="p">)</span><span class="nv">type</span><span class="p">;</span>
+
+<span class="c1">/// 按类型取缓存，未获取到返回 nil</span>
+<span class="p">-</span> <span class="p">(</span><span class="n">JLDeviceConfigBasic</span><span class="w"> </span><span class="o">*</span><span class="n">_Nullable</span><span class="p">)</span><span class="nf">deviceGetConfigWithUUID:</span><span class="p">(</span><span class="bp">NSString</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">uuidStr</span><span class="w"> </span><span class="nf">type:</span><span class="p">(</span><span class="n">JLDeviceConfigType</span><span class="p">)</span><span class="nv">type</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>配置类型：</p>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="n">NS_ENUM</span><span class="p">(</span><span class="kt">uint8_t</span><span class="p">,</span><span class="w"> </span><span class="n">JLDeviceConfigType</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">JLDeviceConfigTypeWatch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">JLDeviceConfigTypeTws</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">    </span><span class="n">JLDeviceConfigTypeSoundBox</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">    </span><span class="n">JLDeviceConfigTypeDongle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">    </span><span class="n">JLDeviceConfigTypeAIGlasses</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+</section>
+<hr class="docutils" />
+<section id="id4">
+<h2>2.24.4 智能眼镜能力位<a class="headerlink" href="#id4" title="链接到此标题。"></a></h2>
+<section id="tws">
+<h3>TWS<a class="headerlink" href="#tws" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持 TWS（前置条件）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportRename</span></code></p></td>
+<td><p>是否支持改设备名</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportFactoryReset</span></code></p></td>
+<td><p>是否支持恢复出厂</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id5">
+<h3>翻译<a class="headerlink" href="#id5" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持翻译</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">useA2DP</span></code></p></td>
+<td><p>是否 A2DP 播报</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportOpusStereo</span></code></p></td>
+<td><p>通话翻译 Opus 立体声</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">sendAudioWithText</span></code></p></td>
+<td><p>音视频翻译是否同时下发音频</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportSimultaneous</span></code></p></td>
+<td><p>是否支持同声翻译</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id6">
+<h3>视频<a class="headerlink" href="#id6" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持视频（前置条件）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportPhoto</span></code></p></td>
+<td><p>拍照</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportRecord</span></code></p></td>
+<td><p>录像</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportStreamMedia</span></code></p></td>
+<td><p>流媒体</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id7">
+<h3>音频<a class="headerlink" href="#id7" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持音频（前置条件）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportEQ</span></code></p></td>
+<td><p>音效调节</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportRecord</span></code></p></td>
+<td><p>录音</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportKaraoke</span></code></p></td>
+<td><p>魔音/卡拉 OK</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportANC</span></code></p></td>
+<td><p>降噪</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportHearingAssist</span></code></p></td>
+<td><p>辅听</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportAutoANC</span></code></p></td>
+<td><p>自适应 ANC</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportSmartPickFree</span></code></p></td>
+<td><p>智能免摘</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportSceneNoiseReduction</span></code></p></td>
+<td><p>场景降噪</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportWindNoiseDetection</span></code></p></td>
+<td><p>风噪检测</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportVocalBoost</span></code></p></td>
+<td><p>人声增强</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportMultiSceneTuning</span></code></p></td>
+<td><p>多场景调音</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportRecordFile</span></code></p></td>
+<td><p>录音文件</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id8">
+<h3>文件管理<a class="headerlink" href="#id8" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持文件管理</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportFileBrowse</span></code></p></td>
+<td><p>文件浏览</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportReadLrc</span></code></p></td>
+<td><p>读取 LRC</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportLargeFileTransfer</span></code></p></td>
+<td><p>大文件传输</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportSmallFileTransfer</span></code></p></td>
+<td><p>小文件传输</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportResourceUpdate</span></code></p></td>
+<td><p>资源更新</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportReplaceTipsVoice</span></code></p></td>
+<td><p>提示音替换</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id9">
+<h3>大数据<a class="headerlink" href="#id9" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持大数据</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportReadDeviceDesc</span></code></p></td>
+<td><p>读取设备描述</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ai">
+<h3>AI<a class="headerlink" href="#ai" title="链接到此标题。"></a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>字段</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supported</span></code></p></td>
+<td><p>是否支持 AI（前置条件）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportCloud</span></code></p></td>
+<td><p>AI 云服务</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">supportDial</span></code></p></td>
+<td><p>AI 表盘</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">supportChat</span></code></p></td>
+<td><p>AI 对话</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<hr class="docutils" />
+<section id="id10">
+<h2>2.24.5 使用示例<a class="headerlink" href="#id10" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="n">JLModel_Device</span><span class="w"> </span><span class="o">*</span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">manager</span><span class="w"> </span><span class="n">getDeviceModel</span><span class="p">];</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">model</span><span class="p">.</span><span class="n">isSupportDevConfigInfo</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">[[</span><span class="n">JLDeviceConfig</span><span class="w"> </span><span class="n">share</span><span class="p">]</span><span class="w"> </span><span class="n">deviceAIGlassesGetConfig</span><span class="o">:</span><span class="n">manager</span>
+<span class="w">                                              </span><span class="nl">result</span><span class="p">:</span><span class="o">^</span><span class="p">(</span><span class="n">JL_CMDStatus</span><span class="w"> </span><span class="n">status</span><span class="p">,</span>
+<span class="w">                                                       </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">sn</span><span class="p">,</span>
+<span class="w">                                                       </span><span class="n">JLDeviceConfigAIGlasses</span><span class="w"> </span><span class="o">*</span><span class="n">config</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">status</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">JL_CMDStatusSuccess</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">config</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">config</span><span class="p">.</span><span class="n">aiFunc</span><span class="p">.</span><span class="n">supported</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">config</span><span class="p">.</span><span class="n">aiFunc</span><span class="p">.</span><span class="n">supportChat</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="c1">// 启用 AI 对话入口</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}];</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Swift：</p>
+<div class="highlight-swift notranslate"><div class="highlight"><pre><span></span><span class="k">if</span><span class="w"> </span><span class="n">manager</span><span class="p">.</span><span class="n">getDeviceModel</span><span class="p">().</span><span class="n">isSupportDevConfigInfo</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">JLDeviceConfig</span><span class="p">.</span><span class="n">share</span><span class="p">().</span><span class="n">deviceAIGlassesGet</span><span class="p">(</span><span class="n">manager</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">status</span><span class="p">,</span><span class="w"> </span><span class="kc">_</span><span class="p">,</span><span class="w"> </span><span class="n">config</span><span class="w"> </span><span class="k">in</span>
+<span class="w">        </span><span class="k">guard</span><span class="w"> </span><span class="n">status</span><span class="w"> </span><span class="p">==</span><span class="w"> </span><span class="p">.</span><span class="n">success</span><span class="p">,</span><span class="w"> </span><span class="kd">let</span><span class="w"> </span><span class="nv">config</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="p">}</span>
+<span class="w">        </span><span class="kd">let</span><span class="w"> </span><span class="nv">canChat</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">config</span><span class="p">.</span><span class="n">aiFunc</span><span class="p">?.</span><span class="n">supported</span><span class="w"> </span><span class="p">==</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">config</span><span class="p">.</span><span class="n">aiFunc</span><span class="p">?.</span><span class="n">supportChat</span><span class="w"> </span><span class="p">==</span><span class="w"> </span><span class="kc">true</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<blockquote>
+<div><p>Swift 侧方法名可能因 Clang 导入规则省略 <code class="docutils literal notranslate"><span class="pre">Config</span></code> 后缀，以实际编译结果为准。</p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id11">
+<h2>2.24.6 回调协议<a class="headerlink" href="#id11" title="链接到此标题。"></a></h2>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="k">@protocol</span> <span class="nc">JLConfigPtl</span> <span class="o">&lt;</span><span class="bp">NSObject</span><span class="o">&gt;</span>
+<span class="k">@optional</span>
+<span class="o">-</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="n">deviceConfigWith</span><span class="o">:</span><span class="p">(</span><span class="n">JLDeviceConfigModel</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">configModel</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceTwsConfigWith:</span><span class="p">(</span><span class="n">JLDeviceConfigTws</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">configModel</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceSoundBoxConfigWith:</span><span class="p">(</span><span class="n">JLDeviceConfigSoundBox</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">configModel</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceAuracastConfigWith:</span><span class="p">(</span><span class="n">JLDeviceConfigDongle</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">configModel</span><span class="p">;</span>
+<span class="p">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">deviceAIGlassesConfigWith:</span><span class="p">(</span><span class="n">JLDeviceConfigAIGlasses</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="nv">configModel</span><span class="p">;</span>
+<span class="k">@end</span>
+</pre></div>
+</div>
+<p>注册：</p>
+<div class="highlight-objc notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="n">JLDeviceConfig</span><span class="w"> </span><span class="n">share</span><span class="p">].</span><span class="n">delegate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">self</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>多设备场景用 <code class="docutils literal notranslate"><span class="pre">mbleIdentifyStr</span></code> 区分设备。</p>
+</section>
+<hr class="docutils" />
+<section id="id12">
+<h2>2.24.7 注意事项<a class="headerlink" href="#id12" title="链接到此标题。"></a></h2>
+<ol class="arabic simple">
+<li><p>查询前必须先完成 <code class="docutils literal notranslate"><span class="pre">cmdTargetFeatureResult</span></code> 与 <code class="docutils literal notranslate"><span class="pre">cmdGetSystemInfo</span></code>。</p></li>
+<li><p>配置按 UUID 缓存，多设备必须使用带 UUID 的查询接口。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">deviceGetAIGlassesConfigWithUUID:</span></code> 可能返回空对象，真实性用 <code class="docutils literal notranslate"><span class="pre">deviceHasConfigWithUUID:type:</span></code> 判断。</p></li>
+<li><p>配置未返回时，入口可按“放行 + 命令回包兜底”处理，避免误拒设备请求。</p></li>
+<li><p>能力位是<strong>前置条件 + 子能力</strong>两级判断，不能只看子能力。</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="id13">
+<h2>2.24.8 相关文档<a class="headerlink" href="#id13" title="链接到此标题。"></a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="cmd_system_device_info.html"><span class="std std-doc">2.1 设备信息与系统信息</span></a></p></li>
+<li><p><a class="reference internal" href="cmd_device_media_controller.html"><span class="std std-doc">2.3 设备音乐控制</span></a></p></li>
+<li><p><a class="reference internal" href="cmd_device_eq.html"><span class="std std-doc">2.4 均衡器调试</span></a></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="cmd_device_pid_vid.html" class="btn btn-neutral float-left" title="2.23 PID/VID 设备产品图与配置接口" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="cmd_device_ai_chat.html" class="btn btn-neutral float-right" title="2.25 AI 对话（JLAIChatManager）" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2026, 珠海市杰理科技股份有限公司。
+      <span class="lastupdated">最后更新于 12月 08, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

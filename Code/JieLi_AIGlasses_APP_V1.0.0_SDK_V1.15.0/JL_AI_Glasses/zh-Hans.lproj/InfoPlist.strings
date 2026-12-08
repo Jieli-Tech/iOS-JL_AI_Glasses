@@ -1,0 +1,16 @@
+/*
+  InfoPlist.strings
+  JL_AI_Glasses
+
+  Created by EzioChan on 2026/10/19.
+  Copyright © 2026 www.zh-jieli.com. All rights reserved.
+*/
+
+"NSCameraUsageDescription" = "用于拍摄头像、意见反馈图片/视频及扫描 AI 认证二维码";
+"NSMicrophoneUsageDescription" = "用于录制意见反馈视频、语音翻译及 AI 语音对话";
+"NSPhotoLibraryUsageDescription" = "用于选择头像和意见反馈的图片/视频";
+"NSPhotoLibraryAddUsageDescription" = "用于将图片和视频保存到系统相册";
+"NSRemindersUsageDescription" = "需要访问您的提醒事项以同步 AI 生成的日程";
+"NSRemindersFullAccessUsageDescription" = "需要访问您的提醒事项以同步 AI 生成的日程";
+"NSBluetoothAlwaysUsageDescription" = "用于配对连接眼镜";
+"NSBluetoothPeripheralUsageDescription" = "用于配对连接眼镜";
