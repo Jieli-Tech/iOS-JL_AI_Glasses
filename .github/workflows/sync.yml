@@ -15,4 +15,4 @@ jobs:
           curl -sf -X POST \
             "https://gitee.com/api/v5/repos/Jieli-Tech/iOS-JL_AI_Glasses/sync" \
             -H "Content-Type: application/json" \
-            -d '{"access_token": "'"${{ secrets.GITEE_TOKEN }}"'"}'
+            -d '{"access_token": "'"${{ secrets.GTOKEN }}"'"}'
