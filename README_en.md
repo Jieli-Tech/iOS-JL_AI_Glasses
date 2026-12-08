@@ -1,4 +1,4 @@
-# iOS-JL_AI_Glasses ![Tag](https://img.shields.io/badge/Tag-V1.0.0__SDK__V1.15.0-informational?style=plastic&logo=apple&labelColor=ffffff&color=informational&logoColor=blue)
+# iOS-JL_AI_Glasses ![Tag](https://img.shields.io/badge/Tag-V1.0.0__SDK__V1.15.0-informational?style=plastic&logo=apple&labelColor=ffffff&color=informational&logoColor=blue) ![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=plastic&labelColor=ffffff)
 
 <div align="center">
 
@@ -417,7 +417,27 @@ JLLogManager.logLevel(.ERROR, content: "authentication failed")
 
 ## 9. License
 
-This project is a reference implementation provided by Jieli Technology. The repository root does not yet include a `LICENSE` file; please confirm the licensing terms with the maintainer before formal release or redistribution. Copyright in the code and documentation belongs to Zhuhai Jieli Technology Co., Ltd.
+This project is released under the **Apache License 2.0**. The full text is available in [LICENSE](./LICENSE) at the repository root.
+
+```
+Copyright 2026 Zhuhai Jieli Technology Co., Ltd.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+```
+
+Summary:
+
+- ✅ Commercial use, modification, distribution and private use are permitted, with an express patent grant;
+- 📌 Redistributions must retain the copyright notice and a copy of the license; modified files must carry prominent change notices;
+- 📌 Any `NOTICE` file shipped with the work must be preserved in redistributions;
+- ❌ Provided without warranties of any kind; contributors are not liable for consequential damages;
+- ❌ No trademark or trade name rights of Jieli Technology are granted.
+
+> `Libs/` and `Frameworks/` contain Jieli SDK binary distributions and remain subject to the Jieli SDK licensing terms; third-party CocoaPods dependencies follow their respective licenses.
 
 <div align="center">
 <strong>© Zhuhai Jieli Technology Co., Ltd.</strong>

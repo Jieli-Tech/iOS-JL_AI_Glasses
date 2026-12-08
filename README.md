@@ -1,4 +1,4 @@
-# iOS-JL_AI_Glasses ![Tag](https://img.shields.io/badge/Tag-V1.0.0__SDK__V1.15.0-informational?style=plastic&logo=apple&labelColor=ffffff&color=informational&logoColor=blue)
+# iOS-JL_AI_Glasses ![Tag](https://img.shields.io/badge/Tag-V1.0.0__SDK__V1.15.0-informational?style=plastic&logo=apple&labelColor=ffffff&color=informational&logoColor=blue) ![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=plastic&labelColor=ffffff)
 
 <div align="center">
 
@@ -417,7 +417,27 @@ JLLogManager.logLevel(.ERROR, content: "认证失败")
 
 ## 九、许可证
 
-本项目为杰理科技对外提供的参考工程。当前仓库根目录尚未附带 `LICENSE` 文件，正式发布或对外分发前请与维护方确认授权条款；代码与文档版权归珠海市杰理科技股份有限公司所有。
+本项目基于 **Apache License 2.0** 开源发布，完整协议文本见仓库根目录 [LICENSE](./LICENSE)。
+
+```
+Copyright 2026 Zhuhai Jieli Technology Co., Ltd.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+```
+
+简要说明：
+
+- ✅ 允许商用、修改、分发、私人使用，并可附加专利授权；
+- 📌 分发时需保留版权声明、许可证副本，修改过的文件需标注改动；
+- 📌 需在分发物中保留 `NOTICE` 文件（若存在）；
+- ❌ 不提供任何担保，作者不承担因使用产生的连带责任；
+- ❌ 不授予杰理科技商标、商号的使用权。
+
+> 仓库内的 `Libs/`、`Frameworks/` 为杰理科技提供的 SDK 二进制分发库，其使用仍受杰理 SDK 授权条款约束；第三方 CocoaPods 依赖遵循各自许可证。
 
 <div align="center">
 <strong>© 珠海市杰理科技股份有限公司</strong>
